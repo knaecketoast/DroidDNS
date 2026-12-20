@@ -12,6 +12,10 @@ import android.net.wifi.WifiInfo
 import android.net.wifi.WifiManager
 import android.os.Build
 import android.provider.Settings
+import java.io.ByteArrayOutputStream
+import java.io.DataOutputStream
+import javax.crypto.Mac
+import javax.crypto.SecretKey
 
 /** Volatile session identity. Never put this in an Intent, saved state or logs.
  * The Android connection handle may change on reconnect. The AP and route may not.
@@ -27,6 +31,28 @@ internal class WifiTrust private constructor(
     override fun equals(other: Any?) = other is WifiTrust && networkId == other.networkId &&
         ssid == other.ssid && bssid == other.bssid && security == other.security && route == other.route
     override fun hashCode() = java.util.Objects.hash(networkId, ssid, bssid, security, route)
+
+    /** Network handles and Android's saved network numbers are local to the
+     * current association/configuration. Keep the network number in equals()
+     * within a session. Across boots verify the same AP, security and route.
+     * Each string is length-prefixed. The raw identity never leaves this call.
+     */
+    internal fun bootTag(key: SecretKey): ByteArray {
+        val fields = ByteArrayOutputStream()
+        DataOutputStream(fields).use {
+            it.writeUTF("io.droiddns.app.wifi.v1")
+            it.writeUTF(ssid)
+            it.writeUTF(bssid)
+            it.writeInt(security)
+            it.writeUTF(route.iface)
+            it.writeUTF(route.address)
+            it.writeUTF(route.subnet)
+        }
+        return Mac.getInstance("HmacSHA256").run {
+            init(key)
+            doFinal(fields.toByteArray())
+        }
+    }
 
     companion object {
         private val mac = Regex("(?:[0-9a-f]{2}:){5}[0-9a-f]{2}")

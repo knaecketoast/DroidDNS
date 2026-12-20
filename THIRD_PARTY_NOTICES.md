@@ -1,6 +1,6 @@
 # Third-party notices
 
-**DroidDNS 0.4.12-dev · Changes dated 20 December 2026**
+**DroidDNS 0.4.13-dev · Changes dated 20 December 2026**
 
 Copyright © 2026 DroidDNS contributors. The project's own code is licensed under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only). The combined program is distributed under version 3 of the GPL. You may modify and redistribute it under those terms. There is no warranty to the extent permitted by applicable law. Individual components retain their own copyright notices and license terms.
 
@@ -9,6 +9,8 @@ DroidDNS is an independent community project offered free of charge. The GPL als
 This index is [AI-generated](AI_DISCLOSURE.md). Third-party works and original license texts are attributed to their respective authors.
 
 ## Modifications
+
+This development version adds opt-in autostart to the Android app. The shared introduction to the Android and web notices now uses the project name without a version number. The third-party components are unchanged from [0.4.12-dev](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev).
 
 - **AdGuard Home v1.0.2**, © 2018–2026 AdGuard Home. [Upstream source at f22b1d1](https://github.com/AdguardTeam/AdGuardHome/tree/f22b1d1a1418189d6d2b07742f25df6fc3c4b32b) is licensed under [GPL v3](https://github.com/AdguardTeam/AdGuardHome/blob/v1.0.2/LICENSE.txt). DroidDNS integrates the engine into Android, disables DHCP and self-updates, and adapts the web build, dependencies, authentication and network access controls. The [patches](patches/) record changes to the upstream tree.
 - **Graphics and product identification**. Generated text badges replace 142 service logos. Generic device outlines, a custom site icon and the project name replace other third-party graphics. Service names, blocking rules and copyright notices are preserved. The [graphics test](engine/Test-Graphics.mjs) checks the compiled files.
@@ -33,7 +35,7 @@ The following SHA-256 digests apply to the unmodified output of [Inventory.mjs](
 
 | File | SHA-256 |
 | --- | --- |
-| `engine/DEPENDENCIES.json` | `4f28b5d08e15311c7e7d06c6e7c86e258b6b47d66dfbb1b15ff8880ed932b728` |
+| `engine/DEPENDENCIES.json` | `5b1a631013b4ef0b71c0c48520c9fbcf3d85658c07ed455b2f09414c131732b0` |
 | `engine/THIRD_PARTY.txt` | `04705a979dd3541a12e16b95f73b6d6e3d099d8320a21d1c43f66d1823081ff2` |
 
 The [licensing review](docs/LICENSING.md) explains what remains to be checked before distributing an APK.

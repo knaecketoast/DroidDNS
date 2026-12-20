@@ -2,11 +2,13 @@
 
 > AI-generated DroidDNS documentation.
 
+**Historical review.** The link maps below cover 0.4.12-dev (version code 21). The 0.4.13-dev development build changes the license page embedded in the engine. Compare new binaries against the [current inventory](../../engine/DEPENDENCIES.json) and repeat the checks below for changed executables.
+
 **Findings for version code 21.** All six executables examined include Android startup code from the NDK. None of the six link maps shows a section pulled in from an NDK static archive. This includes `libclang_rt.builtins-*-android.a`, `libunwind.a`, `libc.a` and `libc++_static.a`. The [redistribution notices](NOTICES.txt) include the applicable copyright notices, conditions and disclaimers.
 
 ## Linked components
 
-The [port helper](../../scripts/Build-BindHelper.ps1) and [engine](../../scripts/Build-Engine.ps1) are position-independent executables (PIE) with a `.so` extension. The review covered the Windows build using [Android NDK r30](https://developer.android.com/ndk/downloads) 30.0.16248370, API 26, LLVM 21.0.0 and Go 1.27.5. The SHA-256 hashes of all six comparison builds with link maps match the regular builds and the `sha256` and `bindSha256` fields in the [inventory](../../engine/DEPENDENCIES.json).
+The [port helper](../../scripts/Build-BindHelper.ps1) and [engine](../../scripts/Build-Engine.ps1) are position-independent executables (PIE) with a `.so` extension. The review covered the Windows build using [Android NDK r30](https://developer.android.com/ndk/downloads) 30.0.16248370, API 26, LLVM 21.0.0 and Go 1.27.5. The SHA-256 hashes of all six comparison builds with link maps match the regular builds and the `sha256` and `bindSha256` fields in the [0.4.12-dev inventory](https://github.com/knaecketoast/DroidDNS/blob/v0.4.12-dev/engine/DEPENDENCIES.json).
 
 | ABI | `libadguardhome.so` inputs beyond startup code | `libdgbind.so` inputs beyond startup code | NDK archive members across both maps |
 |---|---|---|---|

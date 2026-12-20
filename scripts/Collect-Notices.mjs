@@ -38,7 +38,11 @@ assert(args.length === 0 || (args.length === 1 && args[0] === '--collect'),
 const files = new Map([...list, manifest].map(name => [name, read(name)]));
 const sums = list.map(name => sha(files.get(name)) + '  ' + name + '\n').join('');
 assert.equal(files.get(manifest), sums, 'Notice files changed. Review the texts before updating SHA256SUMS.');
-assert.match(read('app/build.gradle'), /versionName '0\.4\.12-dev'/, 'Review notices for this version');
+const gradle = read('app/build.gradle');
+assert.match(gradle, /^\s*versionName '0\.4\.13-dev'\s*$/m, 'Review notices for this version');
+assert.match(gradle, /^\s*versionCode 22\s*$/m, 'Review notices for this version code');
+assert.equal(files.get('licenses/APK-NOTICE.txt').split('\n')[0], 'DroidDNS', 'Shared Android and web notice title');
+assert.equal(JSON.parse(files.get('licenses/SOURCES.json')).version, '0.4.13-dev', 'Review the source index version');
 assert.equal(sha(readFileSync(join(root, 'gradle/wrapper/gradle-wrapper.jar'))),
     '3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98', 'Review wrapper notices');
 

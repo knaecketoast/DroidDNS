@@ -1,6 +1,8 @@
-# Source code for DroidDNS 0.4.12-dev
+# Source code for DroidDNS 0.4.13-dev
 
 > AI-generated DroidDNS documentation.
+
+**Unreleased development version.** For the [published 0.4.12-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev), use its [tagged source instructions](https://github.com/knaecketoast/DroidDNS/blob/v0.4.12-dev/docs/SOURCES.md) and matching release assets.
 
 The [source index](../licenses/SOURCES.json) lists 237 external files used to prepare this source tree. The [build instructions](BUILD.md) and [engine documentation](ENGINE.md) explain how DroidDNS uses them. The index helps you retrieve and verify the inputs. Before offering an APK for download, check that the source package covers that specific build.
 
@@ -16,7 +18,7 @@ The [source index](../licenses/SOURCES.json) lists 237 external files used to pr
 
 ## Verification and limits
 
-On December 20, 2026, the review retrieved all 237 files over HTTPS. They comprise 59 Android archives, 45 Go module archives, 130 npm packages and one file each for AdGuard Home, Go and the Public Suffix List. The Android source hashes came from the Android inventory. The review checked the Go modules against the local module cache and its Go checksums, and the npm packages against the integrity values in the patched lockfile.
+The 0.4.12-dev review retrieved all 237 files over HTTPS on December 20, 2026. Version 0.4.13-dev reuses the same external input list and digests. The download checks below refer to that earlier review. They comprise 59 Android archives, 45 Go module archives, 130 npm packages and one file each for AdGuard Home, Go and the Public Suffix List. The Android source hashes came from the Android inventory. The review checked the Go modules against the local module cache and its Go checksums, and the npm packages against the integrity values in the patched lockfile.
 
 The SHA-256 value for GitHub’s generated AdGuard Home archive records the file retrieved on that date. The Git commit and verified tree IDs define the build input. Investigate any change to the archive.
 

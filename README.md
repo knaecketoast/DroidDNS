@@ -1,7 +1,7 @@
 ![DroidDNS · Home DNS on rooted Android](docs/droiddns.svg)
 
 <p align="center">
-  <strong>0.4.12-dev</strong> &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Root required &nbsp;·&nbsp; English &amp; German &nbsp;·&nbsp; GPLv3
+  <strong>Release 0.4.12-dev</strong> &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Root required &nbsp;·&nbsp; English &amp; German &nbsp;·&nbsp; GPLv3
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 **DroidDNS turns an older, rooted Android phone into a DNS server for your home network.** Install one APK, set up filtering on the phone and enter its local IP address in your router’s DNS settings. The phone can sit beside your router and handle DNS for the devices that use it, without a computer running alongside it.
 
 > [!IMPORTANT]
-> **AI-generated project · First public development release**
+> **AI-generated project**
 >
 > [AI generated](AI_DISCLOSURE.md) all DroidDNS-specific code, integration changes, tests, documentation and artwork under human direction. [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome/tree/v1.0.2) and other [third-party components](THIRD_PARTY_NOTICES.md) remain the work of their respective authors. This development build has not been independently security-audited. Review the [root permissions](SECURITY.md) before trying it.
 
@@ -39,9 +39,11 @@ Only clients using this resolver receive its filtering. A different IPv6 resolve
 
 ## Get started
 
-**[Download the signed universal APK](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.12-dev/DroidDNS-0.4.12-dev-universal-release.apk)** · [Release notes, checksums and source code](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev)
+**[Download the signed 0.4.12-dev universal APK](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.12-dev/DroidDNS-0.4.12-dev-universal-release.apk)** · [Release notes, checksums and source code](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev)
 
-The first release is a development build. Test it on a spare device before using it as your network’s only resolver. Verify the APK against the published SHA-256 checksum. The [build and signing guide](docs/BUILD.md) explains how to build your own version.
+The published APK is a development build. Test it on a spare device before using it as your network’s only resolver. Verify the APK against the published SHA-256 checksum. The [build and signing guide](docs/BUILD.md) explains how to build your own version.
+
+**The development branch** targets 0.4.13-dev (version code 22) and adds [optional autostart](#autostart-after-reboot). This build is unreleased. See the [reboot checks on two phones](docs/BUILD.md#reboot-results). The download above requires a manual start after reboot.
 
 <details>
 <summary>Signing certificate for official builds</summary>
@@ -84,12 +86,26 @@ Both devices used Magisk 31.1 and ARM64. On **0.4.11-dev**, both passed DNS over
 
 **0.4.12-dev** adds neutral service graphics, expanded license notices and source references. It passed local build and host tests. The device results above belong to the preceding version. Support for other devices and CPU architectures still needs field testing.
 
+**0.4.13-dev** restored DNS and optional HTTPS administration on both phones after real Android reboots. Neither test phone had a PIN, password or pattern. Both remained on the lock screen during the [external checks](docs/BUILD.md#reboot-results).
+
+## Autostart after reboot
+
+**Unreleased · 0.4.13-dev only.** Autostart is off by default. Set it up separately on each phone.
+
+1. Start DNS on port 53 on your trusted Wi-Fi. Wait for a healthy server and successful UDP and TCP checks. You can set up autostart even if you left Wi-Fi recovery off for this session.
+2. Under **Autostart after reboot**, tap **Set up autostart**. Enable DNS notifications and Android location services. Allow precise location and, where required, choose **Allow all the time** in Android settings. Allow local network access if requested. DroidDNS uses location permission to [verify your Wi-Fi](SECURITY.md#saved-network-approval) in the background. It does not collect GPS coordinates.
+3. Tap **Review autostart**. To restore HTTPS too, select **Also start HTTPS administration on the LAN**. This separate option is off by default and requires HTTPS to be running and verified. Tap **Enable autostart**.
+
+After reboot, Android must first unlock the app’s storage. If you use a PIN, password or pattern, plan to unlock the phone once. DroidDNS then waits up to five minutes for the approved Wi-Fi connection. When Wi-Fi is enabled but disconnected, the app may briefly wake the display once to help Android discover the access point. The lock screen stays in place. The same one-time assistance is available after a Wi-Fi interruption during an approved session. If it times out, check the connection and start DNS manually. Once started, the server can recover from Wi-Fi loss on the same access point and address. A phone that only charges when power returns still needs someone to turn it on.
+
+**Disable autostart** cancels a pending start and leaves a running server active. **Stop and disable autostart** also stops the server. To use autostart again, approve it on the phone.
+
 ## Running it day to day
 
 - **Keep a fallback.** If the phone is unavailable, clients relying on it may lose name resolution. Keep a way to restore your previous DNS configuration.
-- **Plan for restarts.** Wi-Fi recovery lasts for the active session. After a reboot or manual stop, confirm a new server start on the phone.
+- **Plan for restarts.** In 0.4.12-dev, Wi-Fi recovery lasts for the active session. Confirm a new start on the phone after a reboot or manual stop.
 - **Look after the battery.** If the phone supports a charging limit, we recommend 80% for continuous use on external power. DroidDNS reports battery status and temperature and leaves charging controls to the device.
-- **Update deliberately.** Use a new APK signed with the same key. The bundled engine’s self-updater and DHCP server are disabled.
+- **Update deliberately.** Use a new APK signed with the same key. If you use autostart, approve it again after updating. The bundled engine’s self-updater and DHCP server are disabled.
 
 ## Contribute and fork
 

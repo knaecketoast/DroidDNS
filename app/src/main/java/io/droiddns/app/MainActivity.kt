@@ -46,6 +46,7 @@ class MainActivity : ComponentActivity() {
             LocalizedTheme(colors) { language, changeLanguage ->
                 val snapshot by ServerService.state.collectAsState()
                 val paused = snapshot.phase == Phase.PAUSED
+                val bootWait = snapshot.waitingForBoot || (snapshot.phase == Phase.STOPPING && snapshot.reason == "BOOT_WAIT")
                 var console by remember { mutableStateOf(false) }
                 var licenses by rememberSaveable { mutableStateOf(false) }
                 val pageScroll = rememberScrollState()
@@ -56,6 +57,8 @@ class MainActivity : ComponentActivity() {
                 }
                 val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { refresh++ }
                 val context = this@MainActivity
+                var approvalRevision by remember { mutableIntStateOf(0) }
+                val autostart = remember(refresh, approvalRevision, snapshot) { BootApproval.enabled(context) }
                 var account by remember(refresh) { mutableStateOf<AccountStatus?>(null) }
                 LaunchedEffect(refresh) {
                     account = withContext(Dispatchers.IO) {
@@ -66,8 +69,8 @@ class MainActivity : ComponentActivity() {
                         }.getOrElse { AccountStatus() }
                     }
                 }
-                val endpoints = remember(refresh,snapshot.active,paused) {
-                    if (paused) listOf(Endpoint.local) else Networks.list(context)
+                val endpoints = remember(refresh,snapshot.active,paused,bootWait) {
+                    if (paused || bootWait) listOf(Endpoint.local) else Networks.list(context)
                 }
                 var selection by remember { mutableStateOf(Endpoint.local) }
                 val selected = selection.takeIf { it in endpoints } ?: Endpoint.local
@@ -75,7 +78,7 @@ class MainActivity : ComponentActivity() {
                 var lanAdmin by remember(ep) { mutableStateOf(false) }
                 val activePort = snapshot.port.takeIf { snapshot.active }
                 val port = 8053
-                var compatibility by remember(ep,refresh,activePort,paused) { mutableStateOf<Compatibility?>(null) }
+                var compatibility by remember(ep,refresh,activePort,paused,bootWait) { mutableStateOf<Compatibility?>(null) }
                 var autoResume by remember(selected, activePort) { mutableStateOf(false) }
                 // Session-only opt-in. Never retain WLAN identifiers in saved state.
                 var pinned by remember(selected, autoResume, activePort) { mutableStateOf<WifiTrust?>(null) }
@@ -110,8 +113,8 @@ class MainActivity : ComponentActivity() {
                         notificationPermission.launch("android.permission.POST_NOTIFICATIONS")
                     }
                 }
-                LaunchedEffect(ep,refresh,activePort,paused) {
-                    if (paused) return@LaunchedEffect
+                LaunchedEffect(ep,refresh,activePort,paused,bootWait) {
+                    if (paused || bootWait) return@LaunchedEffect
                     if (selection !in endpoints) selection = Endpoint.local
                     compatibility = withContext(Dispatchers.IO) {
                         Compatibility.read(context,ep,endpoints,activePort)
@@ -168,11 +171,11 @@ class MainActivity : ComponentActivity() {
                         } else if (!snapshot.active && account != null && account?.username == null) Section {
                             Text(appString(R.string.account_locked), color=colors.error)
                         }
-                        CompatibilityCard(compatibility, ep, snapshot, reviewEnabled, reviewServerStart) { refresh++ }
+                        if (!bootWait) CompatibilityCard(compatibility, ep, snapshot, reviewEnabled, reviewServerStart) { refresh++ }
                         Section {
                             val label = when(snapshot.phase) {
                                 Phase.OFF -> R.string.off
-                                Phase.STARTING -> R.string.starting
+                                Phase.STARTING -> if (bootWait) R.string.boot_wait else R.string.starting
                                 Phase.CHECKING -> R.string.checking
                                 Phase.HEALTHY -> R.string.healthy
                                 Phase.DEGRADED -> R.string.degraded
@@ -191,16 +194,20 @@ class MainActivity : ComponentActivity() {
                                 "WIFI_UNVERIFIED" -> Text(appString(R.string.wifi_unverified))
                                 "WIFI_CHANGED" -> Text(appString(R.string.wifi_changed))
                                 "RESUME_FAILED" -> Text(appString(R.string.wifi_resume_failed))
-                                "", "BIND_WAIT", "WIFI_WAIT" -> Unit
+                                "", "BIND_WAIT", "WIFI_WAIT", "BOOT_WAIT" -> Unit
                                 else -> Text(appString(sessionMessage(snapshot.reason)))
                             }
                             if (snapshot.active) {
-                                Text("${ep.iface}  ·  ${ep.address}  ·  DNS ${snapshot.port}")
-                                if (snapshot.port == 53) Text(ep.subnet)
+                                if (!bootWait) {
+                                    Text("${ep.iface}  ·  ${ep.address}  ·  DNS ${snapshot.port}")
+                                    if (snapshot.port == 53) Text(ep.subnet)
+                                }
                                 if (snapshot.started > 0 && !paused) Value(R.string.uptime,
                                     appString(R.string.uptime_value, uptime / 60, uptime % 60))
                                 FlowRow(horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-                                    Button({ServerService.end(context)}) { Text(appString(R.string.stop)) }
+                                    Button({ServerService.end(context)}) {
+                                        Text(appString(if (autostart) R.string.boot_stop else R.string.stop))
+                                    }
                                     if (snapshot.port == port) {
                                         OutlinedButton({ServerService.begin(context,ep,snapshot.port,snapshot.lanAdmin)}) { Text(appString(R.string.restart)) }
                                     }
@@ -257,6 +264,9 @@ class MainActivity : ComponentActivity() {
                                     Text(appString(R.string.start))
                                 }
                             }
+                        }
+                        Section {
+                            AutostartCard(snapshot, autostart, refresh) { approvalRevision++ }
                         }
                         if (snapshot.liveSession) Section {
                             Text(appString(R.string.info),style=MaterialTheme.typography.titleMedium)
@@ -403,6 +413,8 @@ private fun Value(label: Int, value: String) {
 }
 
 internal fun sessionMessage(reason: String): Int = when {
+    reason == "BOOT_WAIT" -> R.string.boot_wait
+    reason.startsWith("BOOT_") -> R.string.boot_failed
     reason == "ENGINE_PRE_BIND" -> R.string.engine_pre_bind
     reason.startsWith("WIFI_") -> R.string.wifi_resume_failed
     reason.startsWith("LAN_HTTPS") -> R.string.lan_admin_unconfirmed

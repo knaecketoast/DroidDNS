@@ -14,8 +14,8 @@ android {
         applicationId 'io.droiddns.app'
         minSdk 26
         targetSdk 37
-        versionCode 21
-        versionName '0.4.12-dev'
+        versionCode 22
+        versionName '0.4.13-dev'
         buildConfigField 'String', 'RELEASE_SIGNER_SHA256', '"' + releaseSigner + '"'
         // Pin both installed executables as one ABI-matched pair. No runtime download.
         def binaries = new groovy.json.JsonSlurper().parse(file('../engine/DEPENDENCIES.json')).binaries

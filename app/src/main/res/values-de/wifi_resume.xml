@@ -1,6 +1,6 @@
 <resources>
     <string name="wifi_option">DNS auf Port 53 nach WLAN-Ausfall automatisch fortsetzen</string>
-    <string name="wifi_privacy">Nur für diese Sitzung. Android benötigt während der Nutzung Zugriff auf den genauen Standort, um WLAN und Zugangspunkt zu erkennen. Die Kennungen bleiben im Arbeitsspeicher. DroidDNS ermittelt deinen Standort nicht.</string>
+    <string name="wifi_privacy">Diese Option gilt für die aktuelle Sitzung. Android benötigt während der Nutzung Zugriff auf den genauen Standort, um den WLAN-Zugangspunkt zu erkennen. Den Autostart nach einem Neustart gibst du separat frei.</string>
     <string name="wifi_checking">WLAN und Zugangspunkt werden geprüft …</string>
     <string name="wifi_permission">Aktiviere den Standort und erlaube der App während der Nutzung den Zugriff auf den genauen Standort. Tippe danach auf „Neu prüfen“.</string>
     <string name="wifi_unverified">DroidDNS kann das WLAN nicht sicher erkennen. Prüfe die Standortfreigabe und die Verbindung. Verwende ein gespeichertes, verschlüsseltes WLAN.</string>

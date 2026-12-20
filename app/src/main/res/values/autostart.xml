@@ -1,0 +1,31 @@
+<resources>
+    <string name="boot_wait">Waiting for the approved Wi-Fi network</string>
+    <string name="boot_failed">Autostart failed. Check Wi-Fi, permissions and root access, then start the server manually.</string>
+    <string name="boot_stop">Stop and disable autostart</string>
+    <string name="boot_title">Autostart after reboot</string>
+    <string name="boot_requirement">Autostart requires a running DNS server on port 53 on trusted Wi-Fi. Both UDP and TCP checks must pass.</string>
+    <string name="boot_off">Off. DroidDNS can start DNS automatically on this Wi-Fi network after a reboot.</string>
+    <string name="boot_setup">Set up autostart</string>
+    <string name="boot_privacy">DroidDNS needs precise location access in the background to recognize this Wi-Fi access point. Keep location services and DNS notifications on. DroidDNS stores a keyed fingerprint of the network and route on this device. It does not collect coordinates.</string>
+    <string name="boot_precise">Allow precise location for DroidDNS. If asked, choose “While using the app” first.</string>
+    <string name="boot_grant">Allow precise location</string>
+    <string name="boot_location">Turn on location services in Android.</string>
+    <string name="boot_background">In Android settings, open Permissions → Location and select “Allow all the time”. Keep precise location on.</string>
+    <string name="boot_notifications">Allow notifications for DroidDNS and turn on the DNS notification channel.</string>
+    <string name="boot_unverified">Could not verify this connection. Use a saved, encrypted Wi-Fi network and check location access.</string>
+    <string name="boot_review">Review autostart</string>
+    <string name="boot_confirm">Enable autostart?</string>
+    <string name="boot_scope">After each reboot, DroidDNS may use root to open port 53 on %1$s at this Wi-Fi access point. All devices on %2$s can send DNS queries.</string>
+    <string name="boot_unlock">If you use a secure screen lock, Android requires you to unlock the device once after each reboot.</string>
+    <string name="boot_consent">Keep root access enabled only on a trusted device. Stopping the server or updating DroidDNS disables autostart. If Wi-Fi is slow to connect, the screen may briefly light up once.</string>
+    <string name="boot_include_https">Also start HTTPS administration on the LAN</string>
+    <string name="boot_https_warning">Devices on the subnet will be able to reach the HTTPS login page on port 8443.</string>
+    <string name="boot_dns_only">After a reboot, administration will be available only on this device.</string>
+    <string name="boot_enable">Enable autostart</string>
+    <string name="boot_on_dns">On · DNS only on the approved Wi-Fi network</string>
+    <string name="boot_on_https">On · DNS and LAN HTTPS on the approved Wi-Fi network</string>
+    <string name="boot_blocked">Autostart is blocked until you restore access.</string>
+    <string name="boot_disable">Disable autostart</string>
+    <string name="boot_save_failed">Could not save autostart. Check the connection, permissions and server status, then try again.</string>
+    <string name="boot_clear_failed">Could not confirm removal. Check autostart again before rebooting.</string>
+</resources>

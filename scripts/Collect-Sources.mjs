@@ -17,7 +17,8 @@ const text = read('licenses/SOURCES.json');
 assert(read('licenses/SHA256SUMS').split('\n').includes(digest(text) + '  licenses/SOURCES.json'),
     'Unreviewed source manifest');
 const { files, version } = JSON.parse(text);
-assert(read('app/build.gradle').includes("versionName '" + version + "'"));
+const appVersion = read('app/build.gradle').match(/^\s*versionName '([^']+)'\s*$/m)?.[1];
+assert.equal(version, appVersion, 'Source index must match the app version');
 const engine = JSON.parse(read('engine/DEPENDENCIES.json'));
 const android = JSON.parse(read('licenses/android/inventory.json'));
 const check = (v, k) => assert(v, 'Review source reference for ' + k);
@@ -57,6 +58,7 @@ for (const c of android.components.filter(c => c.sourceJar)) {
 }
 check(files.find(f => f.type === 'engine').url.endsWith('/' + engine.components[0].revision), 'engine');
 check(files.find(f => f.type === 'runtime').url.endsWith('/go' + engine.components[1].version + '.src.tar.gz'), 'go');
+assert.equal(web.size, 52, 'Review the web source revisions');
 console.log('Index verified:', files.length, 'external inputs and', web.size, 'web source revisions.');
 if (!args.length) process.exit(0);
 

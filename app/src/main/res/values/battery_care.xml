@@ -31,7 +31,7 @@
     <string name="battery_threshold">Warn at %1$d °C</string>
     <string name="battery_threshold_hint">To receive alerts, keep the service running and allow notifications. DroidDNS leaves charging and thermal protection unchanged.</string>
     <string name="battery_setup">Keep the device dry, well ventilated and out of direct sunlight. Leave it uncovered.</string>
-    <string name="battery_background">For server use, allow DroidDNS to run in the background. Check the auto-start settings on your device too.</string>
+    <string name="battery_background">Allow DroidDNS to run in the background. Your device may also have a separate autostart setting.</string>
     <string name="battery_optimization">Open battery optimization</string>
     <string name="battery_benefit">This reduces the time the battery spends fully charged while plugged in and may extend its lifespan.</string>
     <string name="battery_control_info">DroidDNS cannot read or change the charge limit.</string>

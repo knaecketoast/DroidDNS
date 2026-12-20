@@ -4,6 +4,8 @@
 
 This repository includes the Android source code, build scripts, Gradle Wrapper, and [AdGuard Home integration](ENGINE.md). The first build downloads pinned dependencies from their upstream projects. You can build the app without a GitHub account, a connected phone, or API keys.
 
+This branch targets **0.4.13-dev** (version code 22, unreleased). To rebuild the [published 0.4.12-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev), use the [0.4.12-dev source tree](https://github.com/knaecketoast/DroidDNS/tree/v0.4.12-dev) and its matching [source guide](https://github.com/knaecketoast/DroidDNS/blob/v0.4.12-dev/docs/SOURCES.md). Your own signing key produces a different signature.
+
 ## Prerequisites
 
 | Tool | Required setup |
@@ -73,6 +75,41 @@ node tests/lan-admin.mjs $address $pin
 ```
 
 The DNS test expects the built-in test rules and checks external resolution of `example.org`. The HTTPS test checks the certificate, the redirect to the sign-in page, both license pages, and access restrictions without credentials. Follow the [privacy guidance](../SECURITY.md) when sharing test results.
+
+## Test autostart after reboot
+
+**Test plan for 0.4.13-dev.** See the [measured subset](#reboot-results) below. Use the same signed universal APK on each test phone. Keep a working fallback resolver. Test directly from a second device before changing the router.
+
+| Test | Expected result |
+| --- | --- |
+| Reboot with autostart off | No automatic DNS or HTTPS listener. |
+| [Enable autostart](../README.md#autostart-after-reboot) on a healthy Wi-Fi session, then reboot without opening the app | Check before and after the first unlock. DNS starts only once Android releases credential-encrypted storage and the approved connection is verified. Run both UDP and TCP checks above. |
+| Repeat with and without separate HTTPS approval | Port 8443 stays closed without approval. With approval, repeat the certificate and access checks above. |
+| Delay Wi-Fi, then interrupt it after a successful start | Check the wait status and retry with the approved access point, address and route. Verify that DNS pauses during the interruption and recovers when the same connection returns. |
+| Keep Wi-Fi unavailable for more than five minutes after the wait begins, then reconnect | The wait ends. Reconnecting alone does not start the server. Check that a manual start works. |
+| Update the APK with autostart enabled, then reboot | The earlier approval cannot trigger a start. Confirm that a new approval works after the next reboot. |
+| Change the access point or address, or remove a required permission before reboot | Verify that the server does not start on an unverified network. Check the local status. Include root, precise and background location, notifications and local network access where applicable. |
+| Disable autostart while running or waiting | A running server continues. A pending start is canceled. The next boot does not start the server. |
+| Stop the server in DroidDNS, then reboot | The saved approval is revoked. Neither DNS nor HTTPS starts. |
+
+Record the Android and root manager versions, whether an unlock was necessary, and time to the first successful external UDP and TCP responses. A screen-off check during a running session cannot establish reboot recovery. Test power restoration separately because some phones remain in charging mode.
+
+### Reboot results
+
+The same signed 0.4.13-dev universal APK (version code 22) ran on both ARM64 phones with Magisk 31.1 and SELinux enforcing. The devices used USB power and a swipe lock with no PIN, password or pattern. Both had an existing administrator account, saved Wi-Fi and root approval. Autostart and LAN HTTPS were enabled in the app. Neither the app nor the test harness dismissed the lock screen during the measured boots.
+
+| Test on the final APK | Nubia X · Android 15 | LeEco Le Max 2 · Android 11 |
+| --- | --- | --- |
+| Ordinary reboots with Wi-Fi available | 9/9 | 9/9 |
+| External DNS success, minimum / median / maximum | 43.3 s / 45.4 s / 46.7 s | 49.7 s / 51.9 s / 52.0 s |
+| Boot with Wi-Fi disabled for about 62 seconds | Passed, 10.6 s after Wi-Fi returned | Passed, 10.5 s after Wi-Fi returned |
+| Wi-Fi interruption during a running session | Same process, 5.3 s to recover | Same process, 12.4 s to recover |
+
+The host triggered real Android reboots over USB and checked for a service outage. For each ordinary run, time starts at the reboot request and ends at the first successful set of six external DNS checks. The host queried the phone directly for the local test answer, a blocked domain and an upstream domain over UDP and TCP on port 53. It then checked the pinned HTTPS certificate, sign-in page, both license pages and unauthenticated access controls on port 8443. The boot counter and boot identifier changed. The service was in the foreground with the keyguard still showing. No client opened the Android app to start the server.
+
+In the delayed-network test, the host restored Wi-Fi via USB after checking the waiting service. The access point and router settings were unchanged. The power manager recorded a short display wake on both phones. Neither required a swipe. In a separate check on an earlier 0.4.13-dev test build, stopping the server disabled autostart and both phones stayed offline for DNS and HTTPS after reboot.
+
+These measurements cover Android reboots on two configurations. They do not establish automatic power-on after shutdown, availability before unlocking an encrypted user profile, or reliability on other ROMs. Test each device before depending on it as the sole resolver.
 
 ## License texts and corresponding source
 

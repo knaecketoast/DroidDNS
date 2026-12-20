@@ -1,8 +1,8 @@
-# Licensing review for DroidDNS 0.4.12-dev
+# Licensing review for DroidDNS
 
 > AI-generated DroidDNS documentation.
 
-December 20, 2026. This technical review covers the sources examined and the build prepared for review. It does not replace legal advice on a particular distribution.
+December 20, 2026. This technical review covers the published 0.4.12-dev build and identifies checks for the unreleased 0.4.13-dev version. It does not replace legal advice on a particular distribution.
 
 ## Free of charge and open to forks
 
@@ -16,7 +16,7 @@ December 20, 2026. This technical review covers the sources examined and the bui
 | Can a statement in the README, the app or the terms of use prohibit sales? | No. [Sections 4, 5, 7 and 10 of the AdGuard Home license](https://github.com/AdguardTeam/AdGuardHome/blob/v1.0.2/LICENSE.txt) permit charging for copies and prohibit further restrictions on GPL rights. The [Open Source Initiative](https://opensource.org/faq) explains commercial use. An enforceable restriction on sales would require alternative or separately granted rights for every affected component. |
 | Can someone distribute a modified APK and withhold the corresponding source? | GPL obligations apply when distributing the modified work as a whole. The online distribution method chosen here requires access to the Corresponding Source. The GPL does not require anyone to submit changes to this project as a pull request. |
 
-**Finding for this build.** The review found no conflict between the main license texts examined and the planned distribution under GPLv3. The build replaces the original service logos. The new provenance records document additional license texts. Before publication, verify the final revision, the rights to all project contributions and the completeness of the source offering. The project has not obtained individual trademark clearances.
+**Finding for 0.4.12-dev.** The review found no conflict between the main license texts examined and the planned distribution under GPLv3. The build replaces the original service logos. The new provenance records document additional license texts. Before publication, verify the final revision, the rights to all project contributions and the completeness of the source offering. The project has not obtained individual trademark clearances.
 
 ## Where to provide licenses and notices
 
@@ -47,7 +47,7 @@ For the 0.4.11-dev universal APK (version code 20), the review compared all 17 f
 
 With the server running, the review covered the German Android license overview, GPL viewer and search on the Nubia X and LeEco Le Max 2. On both devices, users could read the web license pages in German and English before signing in. The [HTTPS test](../tests/lan-admin.mjs) checks both pages against each device’s certificate and verifies access controls for administration. Repeat these checks for the eventual release APK.
 
-## Issues addressed in the new build
+## Issues addressed in 0.4.12-dev
 
 - **Third-party graphics.** The [AdGuard generator](https://github.com/AdguardTeam/AdGuardHome/blob/v1.0.2/scripts/blocked-services/main.go) reads from the [HostlistsRegistry](https://github.com/AdguardTeam/HostlistsRegistry#services-meta). This does not establish blanket trademark clearance for the included graphics. The Android engine now generates its own two-character abbreviations from service identifiers. The [binary check](../engine/Test-Graphics.mjs) found none of the 142 original SVG graphics in any of the three native builds. Testing the running host engine confirmed unchanged service names and identifiers, with 12 groups.
 - **Web design.** The web interface uses DroidDNS in the page header, a custom favicon, an original router illustration and neutral device icons. It retains the AdGuard Home copyright notice. Component names identify the software without implying affiliation or endorsement. Review the applicable rights separately for promotional materials or any other use of third-party marks. See [Apache License 2.0 § 6](https://www.apache.org/licenses/LICENSE-2.0) and [GPLv3 § 7](https://github.com/AdguardTeam/AdGuardHome/blob/v1.0.2/LICENSE.txt#L313-L354).
@@ -59,6 +59,10 @@ With the server running, the review covered the German Android license overview,
 ## Verification of 0.4.12-dev
 
 In the local review build (version code 21), all 20 documents under `assets/notices/` and all nine native files matched the verified originals. The binary comparison covered three engine executables, three port helpers and three AndroidX graphics libraries. All 81 Android unit tests and 1,561 web tests passed. The review included a separate Android test build from the sanitized project and host tests of the engine. The visual checks on phones covered the previous version.
+
+## Changes in 0.4.13-dev
+
+This development version adds optional autostart to the Android app. The external source list is unchanged. The introductory notice shared by the APK and web interface now uses the project name without a version. The rebuilt engines include this change. The signed test APK matched all nine native files and 20 notice assets. External HTTPS checks covered the English and German web license pages. Recheck the [inventory](../engine/DEPENDENCIES.json), notices and web pages for any new candidate. The earlier device checks and native link-map comparison apply to the versions identified above.
 
 ## Checks for each release
 

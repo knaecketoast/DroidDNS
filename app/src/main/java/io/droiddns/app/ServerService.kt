@@ -53,6 +53,33 @@ class ServerService : Service() {
         val state = MutableStateFlow(Snapshot())
         private const val STOP = "io.droiddns.app.STOP"
         private const val START = "io.droiddns.app.START"
+        private const val BOOT = "io.droiddns.app.BOOT"
+
+        internal fun afterBoot(ctx: Context) {
+            ctx.startForegroundService(Intent(ctx, ServerService::class.java).setAction(BOOT))
+        }
+
+        internal fun refreshNote(ctx: Context) {
+            if (!state.value.active) return
+            runCatching {
+                val manager = ctx.getSystemService(NotificationManager::class.java) ?: return
+                if (manager.areNotificationsEnabled()) manager.notify(1, buildNote(ctx))
+            }
+        }
+
+        private fun buildNote(ctx: Context): Notification {
+            val text = LanguageStore.localized(ctx)
+            val launch = PendingIntent.getActivity(ctx, 0, Intent(ctx, MainActivity::class.java),
+                PendingIntent.FLAG_IMMUTABLE)
+            val stop = PendingIntent.getService(ctx, 1, Intent(ctx, ServerService::class.java)
+                .setAction(STOP), PendingIntent.FLAG_IMMUTABLE)
+            val status = if (state.value.reason == "BOOT_WAIT") R.string.boot_wait else R.string.supervision
+            val stopText = if (BootApproval.enabled(ctx)) R.string.boot_stop else R.string.stop
+            return Notification.Builder(ctx, "dns").setContentTitle(text.getString(R.string.brand))
+                .setContentText(text.getString(status)).setSmallIcon(R.drawable.ic_shield)
+                .setContentIntent(launch).setOngoing(true).setOnlyAlertOnce(true)
+                .addAction(Notification.Action.Builder(null, text.getString(stopText), stop).build()).build()
+        }
 
         private fun transport(caps: NetworkCapabilities): ServerTransport? {
             if (!Networks.lanTransport(caps)) return null
@@ -100,7 +127,7 @@ class ServerService : Service() {
     private var loop: Job? = null
     @Volatile private var generation = 0
     private var callback: ConnectivityManager.NetworkCallback? = null
-    private lateinit var note: Notification
+    private var bootStarting = false
     private val batteryAlerts by lazy { BatteryAlerts(applicationContext) }
     private var trusted: WifiTrust? = null
 
@@ -167,7 +194,6 @@ class ServerService : Service() {
         val notifications = getSystemService(NotificationManager::class.java)!!
         notifications.createNotificationChannel(NotificationChannel("dns", "DNS", NotificationManager.IMPORTANCE_LOW))
         var lastLanguage = LanguageStore.current.value
-        note = buildNote()
         foreground(false)
         batteryAlerts.start()
         scope.launch(Dispatchers.Main.immediate) {
@@ -175,26 +201,13 @@ class ServerService : Service() {
                 if (language == lastLanguage) return@collect
                 lastLanguage = language
                 batteryAlerts.languageChanged()
-                runCatching {
-                    note = buildNote()
-                    if (Build.VERSION.SDK_INT < 33 || checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)
-                        == android.content.pm.PackageManager.PERMISSION_GRANTED) notifications.notify(1, note)
-                }
+                refreshNote(this@ServerService)
             }
         }
     }
 
-    private fun buildNote(): Notification {
-        val text = LanguageStore.localized(this)
-        val launch = PendingIntent.getActivity(this,0,Intent(this, MainActivity::class.java),PendingIntent.FLAG_IMMUTABLE)
-        val stop = PendingIntent.getService(this,1,Intent(this, ServerService::class.java).setAction(STOP),PendingIntent.FLAG_IMMUTABLE)
-        return Notification.Builder(this,"dns").setContentTitle(text.getString(R.string.brand))
-            .setContentText(text.getString(R.string.supervision)).setSmallIcon(R.drawable.ic_shield)
-            .setContentIntent(launch).setOngoing(true).setOnlyAlertOnce(true)
-            .addAction(Notification.Action.Builder(null,text.getString(R.string.stop),stop).build()).build()
-    }
-
     private fun foreground(wifi: Boolean) {
+        val note = buildNote(this)
         if (Build.VERSION.SDK_INT < 29) {
             startForeground(1,note)
             return
@@ -204,11 +217,94 @@ class ServerService : Service() {
         startForeground(1,note,base or location)
     }
 
+    // Only the private receiver can request this path. Never accept a network or port in the broadcast.
+    private fun startAfterBoot(): Int {
+        if (state.value.active || !BootApproval.enabled(this)) {
+            if (!state.value.active) stopSelf()
+            return START_NOT_STICKY
+        }
+        val token = ++generation
+        pendingTrust = null
+        state.value = Snapshot(phase = Phase.STARTING, port = 53, reason = "BOOT_WAIT")
+        refreshNote(this)
+        loop = scope.launch {
+            try {
+                LanguageStore.load(this@ServerService)
+                if (!BootApproval.claim(this@ServerService)) {
+                    withContext(Dispatchers.Main) { if (token == generation) shutdown() }
+                    return@launch
+                }
+                check(LanguageStore.current.value != null &&
+                    BootPrerequisites.allowed(this@ServerService)) { "BOOT_CHECK" }
+                withContext(Dispatchers.Main.immediate) {
+                    ensureActive()
+                    check(token == generation) { "BOOT_CHECK" }
+                    runCatching { foreground(true) }.getOrElse { error("BOOT_CHECK") }
+                }
+                val (ep, grant) = waitForBootNetwork(token)
+                ensureActive()
+                val https = BootApproval.https(this@ServerService)
+                check(bootAuthorized(grant, https)) { "BOOT_CHECK" }
+                val session = ServerSession(token, ep, ServerTransport.WIFI)
+                withContext(Dispatchers.Main.immediate) {
+                    ensureActive()
+                    if (token != generation) return@withContext
+                    check(current(session) && BootApproval.enabled(this@ServerService)) { "BOOT_CHECK" }
+                    runSession(session, 53, https, true, grant, boot = true)
+                }
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (e: Exception) {
+                val reason = if (code(e) == "BOOT_TIMEOUT") "BOOT_TIMEOUT" else "BOOT_CHECK"
+                withContext(Dispatchers.Main) { if (token == generation) shutdown(reason) }
+            }
+        }
+        return START_NOT_STICKY
+    }
+
+    private fun bootAuthorized(pin: WifiTrust, https: Boolean) =
+        BootPrerequisites.allowed(this) && BootApproval.matches(this, pin) && BootApproval.https(this) == https
+
+    private suspend fun waitForBootNetwork(token: Int): Pair<Endpoint, WifiTrust> {
+        val startedAt = SystemClock.elapsedRealtime()
+        val deadline = startedAt + 300_000L
+        val radio = WifiDiscovery()
+        try {
+            val samples = BootNetworkCheck()
+            while (token == generation && SystemClock.elapsedRealtime() < deadline) {
+                currentCoroutineContext().ensureActive()
+                check(BootApproval.enabled(this) && BootPrerequisites.allowed(this)) { "BOOT_CHECK" }
+                val ep = runCatching { Networks.list(this).singleOrNull { WifiTrust.isWifi(this, it) } }.getOrNull()
+                if (ep == null) radio.checkConnection(this, SystemClock.elapsedRealtime() - startedAt)
+                val pin = ep?.let { WifiTrust.read(this, it) }
+                // During boot, Wi-Fi association and DHCP may race, or an AP may change.
+                // Never use a partial or stale route, even during the last second of the wait.
+                val authorized = pin != null && BootApproval.matches(this, pin)
+                if (samples.observe(ep, pin, authorized)) return checkNotNull(ep) to checkNotNull(pin)
+                delay(2_000)
+            }
+            error("BOOT_TIMEOUT")
+        } finally {
+            radio.close()
+        }
+    }
+
     override fun onStartCommand(intent: Intent?, flags: Int, id: Int): Int {
+        if (intent?.action == BOOT) {
+            if (!state.value.active) bootStarting = true
+            return startAfterBoot()
+        }
         if (intent?.action != START) {
+            if (intent?.action == STOP) {
+                BootApproval.clear(this)
+                BootPrerequisites.dismiss(this)
+            }
+            bootStarting = false
             shutdown()
             return START_NOT_STICKY
         }
+        bootStarting = false
+        BootPrerequisites.dismiss(this)
         val port = intent.getIntExtra("port",0)
         val lanAdmin = intent.getBooleanExtra("lanAdmin",false)
         val auto = intent.getBooleanExtra("autoResume",false)
@@ -238,11 +334,20 @@ class ServerService : Service() {
             shutdown("WIFI_UNVERIFIED")
             return START_NOT_STICKY
         }
+        runSession(session, port, lanAdmin, auto, grant, boot = false)
+        return START_NOT_STICKY
+    }
+
+    private fun runSession(session: ServerSession, port: Int, lanAdmin: Boolean,
+                           auto: Boolean, grant: WifiTrust?, boot: Boolean) {
+        val ep = session.endpoint
+        val token = session.token
         trusted = grant.takeIf { auto }
         state.value = Snapshot(Phase.STARTING,ep,port,lanAdmin=lanAdmin,autoResume=auto)
+        if (boot) refreshNote(this)
         val ready = runCatching { watch(session) }.getOrElse {
             shutdown("NETWORK_CHANGED")
-            return START_NOT_STICKY
+            return
         }
         loop = scope.launch {
             var attempt: RootBinder? = null
@@ -262,9 +367,10 @@ class ServerService : Service() {
                     ensureActive()
                     check(current(session)) { "NETWORK_CHANGED" }
                     if (auto) check(grant != null && WifiTrust.read(this@ServerService,ep) == grant) { "WIFI_UNVERIFIED" }
+                    if (boot) check(bootAuthorized(checkNotNull(grant), lanAdmin)) { "BOOT_CHECK" }
                     engine.start(ep.address,ep.subnet,port,lanAdmin,ep.iface.takeIf { port == 53 },auto,
                         language = checkNotNull(LanguageStore.current.value).tag)
-                    if (binder != null) awaitBinding(session,binder)
+                    if (binder != null) awaitBinding(session, binder, if (boot) grant else null, lanAdmin)
                     ensureActive()
                     check(current(session)) { "NETWORK_CHANGED" }
                     if (auto) {
@@ -294,7 +400,7 @@ class ServerService : Service() {
                     ensureActive()
                     val reason = if (engine.isAlive()) "DNS_TIMEOUT" else engine.diagnostic()
                     // Keep the failure evidence until shutdown. Starting a new
-                    // bind always requires fresh local authorization.
+                    // bind after failure requires fresh local authorization.
                     if (port == 53) error(if (reason == "DNS_TIMEOUT") reason else "BIND_FAILED")
                     engine.stop()
                     check(retries < 4) { reason }
@@ -320,7 +426,6 @@ class ServerService : Service() {
                 }
             }
         }
-        return START_NOT_STICKY
     }
 
     // Called on the main thread. Retire the old callback generation before
@@ -364,29 +469,38 @@ class ServerService : Service() {
     }
 
     private suspend fun waitForWifi(token: Int, previous: Endpoint, grant: WifiTrust): ServerSession {
-        var confirmed: Endpoint? = null
-        while (token == generation) {
-            delay(2_000)
-            check(engine.isAlive()) { "WIFI_ENGINE_EXIT" }
-            check(Networks.lanAllowed(this) && WifiTrust.permitted(this)) { "WIFI_UNVERIFIED" }
-            val candidates = Networks.list(this).filter { Port53.eligible(it) && it.iface == previous.iface }
-            val candidate = candidates.singleOrNull { it.sameRoute(previous) }
-            if (candidate == null) {
-                check(candidates.isEmpty()) { "WIFI_CHANGED" }
-                confirmed = null
-                continue
+        val startedAt = SystemClock.elapsedRealtime()
+        val radio = if (BootApproval.matches(this, grant)) WifiDiscovery() else null
+        try {
+            var confirmed: Endpoint? = null
+            while (token == generation) {
+                delay(2_000)
+                check(engine.isAlive()) { "WIFI_ENGINE_EXIT" }
+                check(Networks.lanAllowed(this) && WifiTrust.permitted(this)) { "WIFI_UNVERIFIED" }
+                val candidates = Networks.list(this).filter { Port53.eligible(it) && it.iface == previous.iface }
+                val candidate = candidates.singleOrNull { it.sameRoute(previous) }
+                if (candidate == null) {
+                    check(candidates.isEmpty()) { "WIFI_CHANGED" }
+                    if (radio != null && BootApproval.enabled(this)) {
+                        radio.checkConnection(this, SystemClock.elapsedRealtime() - startedAt)
+                    }
+                    confirmed = null
+                    continue
+                }
+                val pin = WifiTrust.read(this, candidate)
+                if (pin == null) {
+                    // DHCP and association can complete before Android discloses the AP.
+                    confirmed = null
+                    continue
+                }
+                check(pin == grant) { "WIFI_CHANGED" }
+                if (confirmed == candidate) return ServerSession(token, candidate, ServerTransport.WIFI)
+                confirmed = candidate
             }
-            val pin = WifiTrust.read(this, candidate)
-            if (pin == null) {
-                // DHCP and association can complete before Android discloses the AP.
-                confirmed = null
-                continue
-            }
-            check(pin == grant) { "WIFI_CHANGED" }
-            if (confirmed == candidate) return ServerSession(token, candidate, ServerTransport.WIFI)
-            confirmed = candidate
+            throw CancellationException("session replaced")
+        } finally {
+            radio?.close()
         }
-        throw CancellationException("session replaced")
     }
 
     private suspend fun monitorWifi(session: ServerSession, grant: WifiTrust) {
@@ -415,7 +529,7 @@ class ServerService : Service() {
         }
     }
 
-    private suspend fun awaitBinding(session: ServerSession, binder: RootBinder) {
+    private suspend fun awaitBinding(session: ServerSession, binder: RootBinder, bootGrant: WifiTrust?, https: Boolean) {
         var waiting = false
         val deadline = SystemClock.elapsedRealtime() + 50_000L
         while (session.token == generation) {
@@ -433,6 +547,7 @@ class ServerService : Service() {
                     binder.bind {
                         check(session.token == generation && current(session) &&
                             (trusted == null || WifiTrust.read(this,session.endpoint) == trusted)) { "NETWORK_CHANGED" }
+                        if (bootGrant != null) check(bootAuthorized(bootGrant, https)) { "BOOT_CHECK" }
                         BindRequest.checkPeer(engine.bindStage(),engine.isAlive())
                     }
                 }
@@ -490,10 +605,17 @@ class ServerService : Service() {
 
     private suspend fun publish(token: Int, snapshot: Snapshot): Unit = withContext(Dispatchers.Main.immediate) {
         if (token != generation) return@withContext
+        // A successful socket handoff does not yet prove the engine answers DNS.
+        if (bootStarting && snapshot.bootDnsReady) {
+            bootStarting = false
+            BootPrerequisites.dismiss(this@ServerService)
+        }
         state.value = snapshot
         if (BuildConfig.DEBUG) Log.i("DroidDNS", "${snapshot.phase} udp=${snapshot.udp} tcp=${snapshot.tcp} filter=${snapshot.filter} upstream=${snapshot.upstream} api=${snapshot.api} ${snapshot.reason}")
     }
     private fun shutdown(reason: String = "", detail: String? = null) {
+        if (bootStarting && reason.isNotBlank()) BootPrerequisites.notifyFailure(this)
+        bootStarting = false
         val token = ++generation
         trusted = null
         loop?.cancel()

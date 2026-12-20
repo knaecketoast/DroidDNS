@@ -31,7 +31,7 @@
     <string name="battery_threshold">Warnen ab %1$d °C</string>
     <string name="battery_threshold_hint">Du erhältst Warnungen nur bei laufendem Dienst und erlaubten Benachrichtigungen. DroidDNS ändert weder den Ladevorgang noch den Hitzeschutz.</string>
     <string name="battery_setup">Halte das Gerät trocken, gut belüftet und vor direkter Sonne geschützt. Decke es nicht ab.</string>
-    <string name="battery_background">Erlaube DroidDNS für den Serverbetrieb, im Hintergrund zu laufen. Prüfe auch die Autostart-Einstellungen deines Geräts.</string>
+    <string name="battery_background">Erlaube DroidDNS, im Hintergrund zu laufen. Manche Geräte haben zusätzlich eine eigene Einstellung für den Autostart.</string>
     <string name="battery_optimization">Akkuoptimierung öffnen</string>
     <string name="battery_benefit">So verbringt der Akku am Netzteil weniger Zeit bei voller Ladung. Das kann seine Lebensdauer verlängern.</string>
     <string name="battery_control_info">DroidDNS kann die eingestellte Ladegrenze weder auslesen noch ändern.</string>

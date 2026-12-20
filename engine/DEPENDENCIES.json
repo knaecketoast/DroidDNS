@@ -2,17 +2,17 @@
   "binaries": [
     {
       "abi": "arm64-v8a",
-      "sha256": "e6855ba77d44f44e881bc86135967035a4d4be6a15f133bdb71499f8344571e1",
+      "sha256": "d71dc116b70856496a1a07c957f6e8b943d04582317e156b07b35eb4f7880d39",
       "bindSha256": "f9fd6aa42e9817469e1bc0ad7cb706eccbc30785ca542fda49fee0d6addcae6b"
     },
     {
       "abi": "armeabi-v7a",
-      "sha256": "296ef89a48e036f61f12323c47cc8e2d39cb9731bde23b3a30df7d2daf439b5b",
+      "sha256": "8b3f014736752a90247944d5b35d9b9fe3288ba797d6e8b47c23b1df7372727a",
       "bindSha256": "2cc56a815076f797a566ee4c6f79a19bfd0558d97cd9623d6d42d03621a62ae7"
     },
     {
       "abi": "x86_64",
-      "sha256": "be17462b1d293fe720e71431a4cc17bb33a1b9246751a96ec615c0ee5f5b9397",
+      "sha256": "140b51f369653d3fefb76abd47513913be0182bdd554908f3c503b82120b4263",
       "bindSha256": "678b113a1ce65caea29b8d89d3f7946caba4efc60d6ae39d1abaed9b0ea542f0"
     }
   ],

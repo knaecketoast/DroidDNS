@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": "0.4.12-dev",
+  "version": "0.4.13-dev",
   "date": "2026-12-20",
-  "scope": "External inputs and source references. See docs/SOURCES.md for the project sources, coverage and limitations.",
+  "scope": "External inputs and source references first checked for 0.4.12-dev. The date records that review. See docs/SOURCES.md for the project sources, coverage and limitations.",
   "files": [
     {
       "name": "androidx.activity:activity-compose:1.13.0",

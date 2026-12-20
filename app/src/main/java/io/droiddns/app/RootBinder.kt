@@ -14,7 +14,7 @@ import kotlinx.coroutines.ensureActive
 import java.io.File
 import java.security.MessageDigest
 
-/** Only this command may be requested, once per confirmed foreground server start. */
+/** Only this command may be requested, once per locally approved foreground server start. */
 internal object BindRequest {
     // The native helper reports coarse causes only. Never display or parse su
     // output. A zero exit still requires the separate engine handshake.

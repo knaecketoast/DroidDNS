@@ -139,6 +139,19 @@ try {
         $manifest -match 'io\.droiddns\.(socketlab|broker|probe|bindtest)|BindService|LabActivity|BIND_DNS_TEST') {
         throw 'Release-Manifest, SDK, Startkomponenten oder Labortrennung fehlerhaft.'
     }
+    # System boot is the only activation broadcast. Direct Boot must not access the private account.
+    $boot = @($manifest | Select-String -Pattern '="io\.droiddns\.app\.BootReceiver"' -Context 3,8)
+    if ($boot.Count -ne 1 -or
+        !($manifest -cmatch '="android\.permission\.RECEIVE_BOOT_COMPLETED"') -or
+        !($manifest -cmatch '="android\.permission\.ACCESS_BACKGROUND_LOCATION"') -or
+        ($manifest -match 'LOCKED_BOOT_COMPLETED|:directBootAware\([^)]*\)=true')) {
+        throw 'Unexpected boot capabilities.'
+    }
+    $receiver = @($boot[0].Context.PreContext) + @($boot[0].Context.PostContext)
+    if (!($receiver -cmatch 'E: receiver\b') -or !($receiver -cmatch ':exported\([^)]*\)=false') -or
+        !($receiver -cmatch '="android\.intent\.action\.BOOT_COMPLETED"')) {
+        throw 'Missing private boot receiver.'
+    }
     # aapt2 ergänzt faketouch für jede App. Optionale Hardware bleibt zulässig.
     $required = @($badging -cmatch "^\s*uses-(implied-)?feature: name='android\.hardware\.")
     if ($required -cnotmatch "name='android\.hardware\.faketouch'" -or

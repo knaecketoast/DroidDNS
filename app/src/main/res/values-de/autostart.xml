@@ -1,0 +1,31 @@
+<resources>
+    <string name="boot_wait">Warten auf das freigegebene WLAN</string>
+    <string name="boot_failed">Autostart fehlgeschlagen. Prüfe WLAN, Berechtigungen und Root-Zugriff. Starte den Server dann manuell.</string>
+    <string name="boot_stop">Stoppen und Autostart ausschalten</string>
+    <string name="boot_title">Autostart nach Neustart</string>
+    <string name="boot_requirement">Für den Autostart muss DNS auf Port 53 in deinem vertrauten WLAN laufen. Die UDP- und TCP-Prüfungen müssen erfolgreich sein.</string>
+    <string name="boot_off">Aus. DroidDNS kann den DNS-Server nach einem Neustart in diesem WLAN automatisch starten.</string>
+    <string name="boot_setup">Autostart einrichten</string>
+    <string name="boot_privacy">Damit DroidDNS diesen WLAN-Zugangspunkt erkennt, braucht die App auch im Hintergrund Zugriff auf den genauen Standort. Lass Standort und DNS-Benachrichtigungen eingeschaltet. DroidDNS speichert lokal einen geschützten Prüfwert für WLAN und Verbindung. Koordinaten erfasst die App nicht.</string>
+    <string name="boot_precise">Erlaube DroidDNS den Zugriff auf den genauen Standort. Wähle zunächst „Nur während der Nutzung der App“, falls Android danach fragt.</string>
+    <string name="boot_grant">Genauen Standort erlauben</string>
+    <string name="boot_location">Schalte den Standort in Android ein.</string>
+    <string name="boot_background">Öffne in Android die Berechtigungen der App. Wähle unter „Standort“ die Option „Immer zulassen“ und lass den genauen Standort eingeschaltet.</string>
+    <string name="boot_notifications">Erlaube Benachrichtigungen für DroidDNS und aktiviere den Benachrichtigungskanal „DNS“.</string>
+    <string name="boot_unverified">Die Verbindung ließ sich nicht bestätigen. Nutze ein gespeichertes, verschlüsseltes WLAN und prüfe die Standortfreigabe.</string>
+    <string name="boot_review">Autostart prüfen</string>
+    <string name="boot_confirm">Autostart einschalten?</string>
+    <string name="boot_scope">Nach jedem Neustart darf DroidDNS an diesem WLAN-Zugangspunkt mit Root-Rechten Port 53 auf %1$s öffnen. Alle Geräte im Subnetz %2$s können DNS-Anfragen senden.</string>
+    <string name="boot_unlock">Bei sicherer Displaysperre musst du das Gerät nach jedem Neustart einmal entsperren.</string>
+    <string name="boot_consent">Lass den Root-Zugriff nur auf einem vertrauenswürdigen Gerät aktiv. Wenn du den Server stoppst oder DroidDNS aktualisierst, wird der Autostart ausgeschaltet. Bei verzögerter WLAN-Verbindung kann das Display einmal kurz aufleuchten.</string>
+    <string name="boot_include_https">Auch die HTTPS-Verwaltung im LAN starten</string>
+    <string name="boot_https_warning">Geräte im Subnetz können die HTTPS-Anmeldeseite auf Port 8443 erreichen.</string>
+    <string name="boot_dns_only">Nach einem Neustart ist die Verwaltung nur auf diesem Gerät verfügbar.</string>
+    <string name="boot_enable">Autostart einschalten</string>
+    <string name="boot_on_dns">Ein · Nur DNS im freigegebenen WLAN</string>
+    <string name="boot_on_https">Ein · DNS und HTTPS-Verwaltung im freigegebenen WLAN</string>
+    <string name="boot_blocked">Der Autostart bleibt blockiert, bis du den Zugriff wieder erlaubst.</string>
+    <string name="boot_disable">Autostart ausschalten</string>
+    <string name="boot_save_failed">Autostart konnte nicht gespeichert werden. Prüfe Verbindung, Berechtigungen und Serverstatus. Versuche es danach erneut.</string>
+    <string name="boot_clear_failed">Das Löschen der Freigabe ließ sich nicht bestätigen. Prüfe den Autostart vor dem nächsten Neustart.</string>
+</resources>

@@ -1,4 +1,4 @@
-DroidDNS 0.4.12-dev
+DroidDNS
 Copyright © 2026 DroidDNS contributors
 AdGuard Home v1.0.2 · © 2018–2026 AdGuard Home
 
