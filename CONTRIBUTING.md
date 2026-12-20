@@ -12,6 +12,10 @@ The initial DroidDNS implementation and documentation are [AI-generated](AI_DISC
 4. Run unit tests and lint. For engine changes, run the [native and web checks](docs/ENGINE.md) and verify the inventory and notices.
 5. Inspect `git diff --cached --stat` and `git diff --cached`. Open a pull request describing the change, its purpose, your tests and any new dependencies or assets.
 
+## Prepare an official release
+
+Follow the [release checklist](docs/BUILD.md#official-release-checklist) for every official APK, including development releases. Commit first, build and sign once, test that file on both phones and publish the exact bytes that passed.
+
 ## Report a problem
 
 Include the DroidDNS version, Android version, CPU architecture, root manager, expected outcome and what happened. For network issues, say whether local diagnostics, UDP and TCP on port 53, and HTTPS administration work separately. Use invented examples and remove credentials and identifying details. Follow the [private reporting guidance](SECURITY.md) for security issues.

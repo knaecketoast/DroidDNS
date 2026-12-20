@@ -28,6 +28,40 @@ This command builds AdGuard Home and the port binding helper for all three ABIs,
 
 If the engine is already built, run `./scripts/Build-App.ps1`. Once the Gradle distribution, dependencies, and engine are available locally, add `-Offline` to run Gradle in offline mode. Recheck all binaries after any engine change. Investigate unexpected checksum mismatches before updating the inventory.
 
+## Official release checklist
+
+Use this sequence for every official release, including development builds.
+
+1. **Commit first.** Review and commit the source, dependencies, version name and code, notices and build scripts. Start from a clean Git checkout. Record the full commit ID with `git rev-parse HEAD` and confirm that `git status --porcelain` prints nothing.
+2. **Build and sign once.** Run the unit tests and lint, verify the engine inputs and [sign the universal APK](#sign-a-release-for-port-53). Run the APK verifier, then check the embedded Git revision below. Record the APK SHA-256 alongside the commit ID and signing certificate fingerprint.
+3. **Test the same file on both phones.** Keep a fallback resolver available. Stop both servers, update both existing installations with the same signed APK and verify the installed hashes before testing. Run the [network checks](#test-on-the-local-network) and relevant [reboot tests](#test-autostart-after-reboot) on the Nubia X and LeEco Le Max 2. Record results for each phone separately.
+4. **Tag the tested commit.** Confirm the commit is on `main` and the release tag resolves to that exact ID. Prepare the source archive from that tag and complete the [release checks](LICENSING.md#checks-for-each-release). Put final hashes and results in the release notes or a follow-up documentation commit. Keep the tag on the tested source.
+5. **Publish the tested file.** Compare its SHA-256 with the value recorded before device testing. Upload that signed APK unchanged with checksums, source, source guide and notices. Download the public assets without signing in and verify their hashes.
+
+Stop on a missing or mismatched revision, a hash mismatch or a failed check. If the build inputs change, commit the fix and start again. Any rebuilt or re-signed APK must pass verification and both device tests again.
+
+### Check the embedded revision
+
+Run this in the clean build checkout after signing, using `$apk` from the signing instructions. A source ZIP lacks the Git metadata required for this official release check.
+
+```powershell
+$commit = git rev-parse --verify HEAD
+if ($LASTEXITCODE -ne 0 -or !$commit) { throw 'Cannot identify the build commit.' }
+$changes = git status --porcelain
+if ($LASTEXITCODE -ne 0 -or $changes) { throw 'Expected a clean checkout.' }
+$zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath $apk).Path)
+try {
+    $entry = $zip.GetEntry('META-INF/version-control-info.textproto')
+    if (!$entry) { throw 'Missing APK version control metadata.' }
+    $reader = [IO.StreamReader]::new($entry.Open())
+    try { $metadata = $reader.ReadToEnd() } finally { $reader.Dispose() }
+    if ($metadata -cnotmatch ('(?m)^\s*revision:\s*"{0}"\s*$' -f $commit)) {
+        throw 'APK revision differs from the build commit.'
+    }
+} finally { $zip.Dispose() }
+Get-FileHash -Algorithm SHA256 -LiteralPath $apk
+```
+
 ## Sign a release for port 53
 
 Use your own Android signing key. Keep the key and its backup outside the project. Updates to the same installation require the same signing identity. Enter passwords at the interactive prompts.

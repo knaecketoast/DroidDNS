@@ -66,7 +66,7 @@ This development version adds optional autostart to the Android app. The externa
 
 ## Checks for each release
 
-1. **Fix the source revision.** Confirm the right to license project changes and contributions under the GPL. Tag the exact revision, build the release from it and record the version name, commit, checksums and changes together.
+1. **Fix the source revision.** Confirm the right to license project changes and contributions under the GPL. Follow the [official release checklist](BUILD.md#official-release-checklist) to build from a clean commit, verify the embedded revision and tag the tested commit. Record the version name, commit, checksums and changes together.
 2. **Review release materials.** Document the origin of any additional screenshots, graphics and logos. Remove private data and avoid claims of third-party endorsement.
 3. **Check the components.** Compare the provenance records and file checks above with the actual release inputs. Update the relevant notices if anything changes.
 4. **Prepare the source download.** For the online distribution method chosen under [GPLv3 §§ 1 and 6(d)](https://github.com/AdguardTeam/AdGuardHome/blob/v1.0.2/LICENSE.txt#L220-L263), provide equivalent access to the complete, machine-readable Corresponding Source at no extra charge. Include the preferred form for modifying the Android, C, Go and web code, upstream sources, patches, overlays, required library sources that do not qualify for an exemption, and generation, build and installation scripts. Include the sources for files delivered to browsers. Apply the license definitions when identifying exempt, unmodified general-purpose tools and System Libraries. A GitHub-generated archive of this project alone omits externally retrieved sources.
