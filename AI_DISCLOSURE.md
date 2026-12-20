@@ -16,7 +16,7 @@ AdGuard Home, its dependencies, the Go runtime, Android libraries, fonts, Gradle
 
 ## What still needs review
 
-This is a private source preview. Passing tests do not establish security, compatibility with every Android build, or legal clearance for distribution. No independent security audit or legal sign-off is claimed.
+The first public release is a development build. Passing tests do not establish security, compatibility with every Android build, or legal clearance for distribution. No independent security audit or legal sign-off is claimed.
 
 Reviewers can start with the [root and network boundaries](SECURITY.md), inspect the [changes to AdGuard Home](docs/ENGINE.md), and check the [license and source obligations](docs/LICENSING.md). Please report missing attribution or incorrect claims as well as code defects.
 

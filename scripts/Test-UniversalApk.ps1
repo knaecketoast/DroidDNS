@@ -116,7 +116,7 @@ try {
     $pins = @($certs -cmatch '^Signer #\d+ certificate SHA-256 digest:')
     if ($pins.Count -ne 1 -or $pins[0] -cne "Signer #1 certificate SHA-256 digest: $expectedSigner" -or
         !($certs -cmatch '^Verified using v2 scheme .*: true$') -or !($certs -cmatch '^Verified using v3 scheme .*: true$')) {
-        throw 'Genau eine gültige Vorschau-Signatur mit v2 und v3 erwartet.'
+        throw 'Expected one valid APK signer with v2 and v3 signatures.'
     }
     & "$tools/zipalign.exe" -c -P 16 4 $path | Out-Null
     $badging = @(& "$tools/aapt2.exe" dump badging $path)
@@ -173,7 +173,7 @@ try {
         SHA256 = $digest
         Package = "io.droiddns.app $version ($code)"
         Android = 'minSdk 26, targetSdk 37, eigenständiger Release'
-        Signature = 'Vorschau, v2 + v3'
+        Signature = 'APK Signature Scheme v2 + v3'
         SignerSHA256 = $expectedSigner
         Hardware = 'Nur implizites faketouch zugelassen'
         ABIs = $abis -join ', '

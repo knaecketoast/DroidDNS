@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev">Download</a> &nbsp;·&nbsp;
   <a href="#get-started">Get started</a> &nbsp;·&nbsp;
   <a href="#compatibility">Compatibility</a> &nbsp;·&nbsp;
   <a href="docs/BUILD.md">Build an APK</a> &nbsp;·&nbsp;
@@ -15,7 +16,7 @@
 **DroidDNS turns an older, rooted Android phone into a DNS server for your home network.** Install one APK, set up filtering on the phone and enter its local IP address in your router’s DNS settings. The phone can sit beside your router and handle DNS for the devices that use it, without a computer running alongside it.
 
 > [!IMPORTANT]
-> **AI-generated project · Private review**
+> **AI-generated project · First public development release**
 >
 > [AI generated](AI_DISCLOSURE.md) all DroidDNS-specific code, integration changes, tests, documentation and artwork under human direction. [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome/tree/v1.0.2) and other [third-party components](THIRD_PARTY_NOTICES.md) remain the work of their respective authors. This development build has not been independently security-audited. Review the [root permissions](SECURITY.md) before trying it.
 
@@ -38,7 +39,16 @@ Only clients using this resolver receive its filtering. A different IPv6 resolve
 
 ## Get started
 
-This repository is a **source preview**. There is no public APK release yet. Follow the [build and signing guide](docs/BUILD.md) to create a signed universal APK.
+**[Download the signed universal APK](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.12-dev/DroidDNS-0.4.12-dev-universal-release.apk)** · [Release notes, checksums and source code](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev)
+
+The first release is a development build. Test it on a spare device before using it as your network’s only resolver. Verify the APK against the published SHA-256 checksum. The [build and signing guide](docs/BUILD.md) explains how to build your own version.
+
+<details>
+<summary>Signing certificate for official builds</summary>
+
+The SHA-256 fingerprint of the public APK signing certificate for 0.4.12-dev is `66747f7ab69a1b07f1eb2f006cc594c7ed16ab7678da65458208d766a126945c`. The certificate name is `DroidDNS Local Preview`. It preserves update compatibility with the earlier signed device builds. The HTTPS certificate shown on the phone is separate.
+
+</details>
 
 1. **Prepare a spare phone.** Choose a device with a healthy battery and a maintained Android build. Root it separately before setup. DroidDNS does not unlock bootloaders, flash firmware or install a root manager.
 2. **Create your account.** Install the APK in the primary Android profile. Choose English or German, then set a username and a password of at least 16 characters. The same account works in the browser.
@@ -95,4 +105,4 @@ DroidDNS is an independent, non-commercial community project. We offer our versi
 
 Copyright © 2026 DroidDNS contributors. DroidDNS is distributed under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only), without warranty to the extent permitted by law. The GPL also permits commercial use and resale by others. If you distribute a modified build, preserve the required notices, identify and date your changes, and provide the corresponding source as required by the license.
 
-DroidDNS includes a modified version of AdGuard Home v1.0.2. The [third-party notices](THIRD_PARTY_NOTICES.md) describe the changes dated 20 December 2026 and the licenses of the individual components. DroidDNS is independent of AdGuard.
+DroidDNS includes a modified version of AdGuard Home v1.0.2. The [third-party notices](THIRD_PARTY_NOTICES.md) describe the changes dated 20 December 2026 and the licenses of the individual components. DroidDNS is independent of AdGuard. This server app (`io.droiddns.app`) is unrelated to the [similarly named Maven library](https://central.sonatype.com/artifact/com.zaneschepke/droiddns).

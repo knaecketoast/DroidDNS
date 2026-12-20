@@ -60,7 +60,7 @@ With the server running, the review covered the German Android license overview,
 
 In the local review build (version code 21), all 20 documents under `assets/notices/` and all nine native files matched the verified originals. The binary comparison covered three engine executables, three port helpers and three AndroidX graphics libraries. All 81 Android unit tests and 1,561 web tests passed. The review included a separate Android test build from the sanitized project and host tests of the engine. The visual checks on phones covered the previous version.
 
-## Before publishing
+## Checks for each release
 
 1. **Fix the source revision.** Confirm the right to license project changes and contributions under the GPL. Tag the exact revision, build the release from it and record the version name, commit, checksums and changes together.
 2. **Review release materials.** Document the origin of any additional screenshots, graphics and logos. Remove private data and avoid claims of third-party endorsement.
@@ -80,10 +80,6 @@ node scripts/Collect-Notices.mjs --collect
 
 The [checker](../scripts/Collect-Notices.mjs) verifies the [file manifest](../licenses/SHA256SUMS), the wrapper, mappings to the engine texts, the patches and the structure of the Android inventory. With `--collect`, it writes 20 files to a new `build/notices/` directory. It will not overwrite an existing destination. The manifest contains the SHA-256 hashes of the other 19 files, encoded in UTF-8 with LF line endings. Inspect the APK and any new dependencies separately. After a change, review the rights and texts first, then update the inventories and checksums together.
 
-### Template for the release download page
+### Release page example
 
-> We offer DroidDNS [version] free of charge. Contributions and forks are welcome. GPLv3 also permits commercial use and redistribution for a fee. DroidDNS includes a version of AdGuard Home [upstream version] modified for Android. Changes made on [date] include [changes]. You may modify and redistribute the program under the GNU General Public License, version 3. The program comes without warranty to the extent permitted by law. DroidDNS is an independent project.
->
-> [APK] · [Complete Corresponding Source for this APK] · [License texts and notices] · [Build instructions] · [SHA-256]
-
-Replace every bracketed placeholder with version-specific information or a direct link before publication.
+The [first public development release](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev) pairs the signed universal APK with the exact DroidDNS source, external source references, license notices and checksums. For each new build, update those links, dates and version numbers together.
