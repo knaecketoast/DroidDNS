@@ -11,6 +11,7 @@
   <a href="#compatibility">Compatibility</a> &nbsp;·&nbsp;
   <a href="docs/BUILD.md">Build an APK</a> &nbsp;·&nbsp;
   <a href="SECURITY.md">Security</a> &nbsp;·&nbsp;
+  <a href="ROADMAP.md">Roadmap</a> &nbsp;·&nbsp;
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
@@ -122,6 +123,8 @@ DroidDNS waits up to five minutes for the approved Wi-Fi connection. If Wi-Fi is
 - **Update deliberately.** Use a new APK signed with the same key. If you use autostart, approve it again after updating. The bundled engine’s self-updater and DHCP server are disabled.
 
 ## Contribute and fork
+
+The [roadmap to 1.0](ROADMAP.md) starts with recovery after a DNS process failure or a long wait for Wi-Fi at boot. It also describes how we plan to test the first stable release.
 
 DroidDNS is an independent, non-commercial community project. We offer our version free of charge. Contributions, translations, compatibility reports and forks are welcome. Read the [contribution guide](CONTRIBUTING.md) and remove private details before sharing a report.
 

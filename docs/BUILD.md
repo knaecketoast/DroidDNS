@@ -32,6 +32,8 @@ If the engine is already built, run `./scripts/Build-App.ps1`. Once the Gradle d
 
 Use this sequence for every official release, including development builds.
 
+For the 1.0 release candidate and the final 1.0 APK, also apply the [acceptance criteria in the roadmap](../ROADMAP.md#acceptance-criteria).
+
 1. **Commit first.** Review and commit the source, dependencies, version name and code, notices and build scripts. Start from a clean Git checkout. Record the full commit ID with `git rev-parse HEAD` and confirm that `git status --porcelain` prints nothing.
 2. **Build and sign once.** Run the unit tests and lint, verify the engine inputs and [sign the universal APK](#sign-a-release-for-port-53). Run the APK verifier, then check the embedded Git revision below. Record the APK SHA-256 alongside the commit ID and signing certificate fingerprint.
 3. **Test the same file on both phones.** Keep a fallback resolver available. Stop both servers, update both existing installations with the same signed APK and verify the installed hashes before testing. Run the [network checks](#test-on-the-local-network) and relevant [reboot tests](#test-autostart-after-reboot) on the Nubia X and LeEco Le Max 2. Record results for each phone separately.
