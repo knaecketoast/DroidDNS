@@ -1,12 +1,13 @@
 ![DroidDNS · Home DNS on rooted Android](docs/droiddns.svg)
 
 <p align="center">
-  <strong>Release 0.4.12-dev</strong> &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Root required &nbsp;·&nbsp; English &amp; German &nbsp;·&nbsp; GPLv3
+  <strong>Release 0.4.13-dev</strong> &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; Root required &nbsp;·&nbsp; English &amp; German &nbsp;·&nbsp; GPLv3
 </p>
 
 <p align="center">
-  <a href="https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev">Download</a> &nbsp;·&nbsp;
+  <a href="https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev">Download</a> &nbsp;·&nbsp;
   <a href="#get-started">Get started</a> &nbsp;·&nbsp;
+  <a href="#autostart-after-reboot">Autostart</a> &nbsp;·&nbsp;
   <a href="#compatibility">Compatibility</a> &nbsp;·&nbsp;
   <a href="docs/BUILD.md">Build an APK</a> &nbsp;·&nbsp;
   <a href="SECURITY.md">Security</a> &nbsp;·&nbsp;
@@ -20,6 +21,8 @@
 >
 > [AI generated](AI_DISCLOSURE.md) all DroidDNS-specific code, integration changes, tests, documentation and artwork under human direction. [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome/tree/v1.0.2) and other [third-party components](THIRD_PARTY_NOTICES.md) remain the work of their respective authors. This development build has not been independently security-audited. Review the [root permissions](SECURITY.md) before trying it.
 
+**New in [0.4.13-dev](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev)** · [Autostart](#autostart-after-reboot) can bring DNS back after an Android reboot without opening the app. It checks the approved Wi-Fi access point and address first. You can also choose to restore HTTPS administration.
+
 ## Why use an old phone?
 
 An older phone already has Wi-Fi and a screen for setup. Many models can still handle DNS for a home network. If the device can be rooted and still runs reliably, it can take over when your usual DNS server is down, or become your everyday resolver after testing.
@@ -29,7 +32,7 @@ An older phone already has Wi-Fi and a screen for setup. Many models can still h
 | Check whether the Android build, network and root manager support server mode. | Answer DNS requests on standard **UDP and TCP port 53**. The router only needs the phone’s address. |
 | Choose your language and create your own administrator account. | Manage blocklists, custom rules, upstream resolvers and statistics in AdGuard Home. |
 | Monitor service health, battery level and temperature. | Optionally manage the server from another device on the trusted subnet over **HTTPS on port 8443**. |
-| Enable Wi-Fi recovery for the current session. | Resume DNS when the same Wi-Fi network, access point and address return. |
+| Choose Wi-Fi recovery or [autostart after reboot](#autostart-after-reboot). | Restore DNS when the approved Wi-Fi access point and address return. |
 
 ### How filtering works
 
@@ -39,16 +42,23 @@ Only clients using this resolver receive its filtering. A different IPv6 resolve
 
 ## Get started
 
-**[Download the signed 0.4.12-dev universal APK](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.12-dev/DroidDNS-0.4.12-dev-universal-release.apk)** · [Release notes, checksums and source code](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev)
+**[Download the signed universal APK](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/DroidDNS-0.4.13-dev-universal-release.apk)** · [Checksums](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/SHA256SUMS) · [Release notes](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev) · [Project source](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/DroidDNS-0.4.13-dev-source.zip) · [External sources](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/SOURCE-GUIDE.md)
 
-The published APK is a development build. Test it on a spare device before using it as your network’s only resolver. Verify the APK against the published SHA-256 checksum. The [build and signing guide](docs/BUILD.md) explains how to build your own version.
+DroidDNS 0.4.13-dev is a development build. Test it on a spare device before using it as your network’s only resolver. The [build guide](docs/BUILD.md) explains how to build and sign your own APK.
 
-**The development branch** targets 0.4.13-dev (version code 22) and adds [optional autostart](#autostart-after-reboot). This build is unreleased. See the [reboot checks on two phones](docs/BUILD.md#reboot-results). The download above requires a manual start after reboot.
+**Upgrading from 0.4.12-dev?** Keep a fallback DNS service available. Stop the server, install the signed APK over the existing app and start DNS manually. Your account and filter settings stay on the phone. [Set up autostart](#autostart-after-reboot) if you want DNS to return after a reboot. Approve it again after each app update.
 
 <details>
-<summary>Signing certificate for official builds</summary>
+<summary>Verify the download and signing certificate</summary>
 
-The SHA-256 fingerprint of the public APK signing certificate for 0.4.12-dev is `66747f7ab69a1b07f1eb2f006cc594c7ed16ab7678da65458208d766a126945c`. The certificate name is `DroidDNS Local Preview`. It preserves update compatibility with the earlier signed device builds. The HTTPS certificate shown on the phone is separate.
+Compare the APK’s SHA-256 with the value below or the [checksum file](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/SHA256SUMS). The public signing certificate is the same one used for 0.4.12-dev.
+
+| SHA-256 | Value |
+| --- | --- |
+| Universal APK | `c3fa8f992a435b760bc1ced1fb4b4271292afa960442a9431c11b97813fa14ef` |
+| Signing certificate | `66747f7ab69a1b07f1eb2f006cc594c7ed16ab7678da65458208d766a126945c` |
+
+The signing certificate is named `DroidDNS Local Preview`. The HTTPS certificate shown on the phone is separate.
 
 </details>
 
@@ -77,33 +87,37 @@ The goal is broad support for rootable Android hardware, especially older phones
 
 ### Tested devices
 
-Both devices used Magisk 31.1 and ARM64. On **0.4.11-dev**, both passed DNS over UDP and TCP, filtering, local HTTPS administration and DNS checks with the screen at rest.
+Both phones completed **10 out of 10 reboots** with DNS and HTTPS available without a swipe or app launch. Nine runs started with Wi-Fi available. In one run, Wi-Fi was unavailable for about a minute. Both phones used ARM64, Magisk 31.1 and a swipe lock with no PIN, password or pattern.
 
-| Device | Operating system |
-| --- | --- |
-| LeEco Le Max 2 (LEX820) | LineageOS 18.1 · Android 11 |
-| Nubia X (NX616J) | LineageOS 22.2 · Android 15 |
+| Device | Operating system | Median time to DNS¹ | DNS and HTTPS after Wi-Fi returned² |
+| --- | --- | ---: | ---: |
+| LeEco Le Max 2 (LEX820) | LineageOS 18.1 · Android 11 | 51.9 s | 10.5 s |
+| Nubia X (NX616J) | LineageOS 22.2 · Android 15 | 45.4 s | 10.6 s |
 
-**0.4.12-dev** adds neutral service graphics, expanded license notices and source references. It passed local build and host tests. The device results above belong to the preceding version. Support for other devices and CPU architectures still needs field testing.
+¹ From the reboot request to six successful external DNS checks over UDP and TCP in the nine ordinary runs.
 
-**0.4.13-dev** restored DNS and optional HTTPS administration on both phones after real Android reboots. Neither test phone had a PIN, password or pattern. Both remained on the lock screen during the [external checks](docs/BUILD.md#reboot-results).
+² From restoring Wi-Fi in the delayed-network test.
+
+See the [test procedure and results](docs/BUILD.md#reboot-results). Other devices, architectures and secure lock configurations still need field testing.
 
 ## Autostart after reboot
 
-**Unreleased · 0.4.13-dev only.** Autostart is off by default. Set it up separately on each phone.
+**Autostart is off by default.** Set it up separately on each phone.
 
 1. Start DNS on port 53 on your trusted Wi-Fi. Wait for a healthy server and successful UDP and TCP checks. You can set up autostart even if you left Wi-Fi recovery off for this session.
 2. Under **Autostart after reboot**, tap **Set up autostart**. Enable DNS notifications and Android location services. Allow precise location and, where required, choose **Allow all the time** in Android settings. Allow local network access if requested. DroidDNS uses location permission to [verify your Wi-Fi](SECURITY.md#saved-network-approval) in the background. It does not collect GPS coordinates.
 3. Tap **Review autostart**. To restore HTTPS too, select **Also start HTTPS administration on the LAN**. This separate option is off by default and requires HTTPS to be running and verified. Tap **Enable autostart**.
 
-After reboot, Android must first unlock the app’s storage. If you use a PIN, password or pattern, plan to unlock the phone once. DroidDNS then waits up to five minutes for the approved Wi-Fi connection. When Wi-Fi is enabled but disconnected, the app may briefly wake the display once to help Android discover the access point. The lock screen stays in place. The same one-time assistance is available after a Wi-Fi interruption during an approved session. If it times out, check the connection and start DNS manually. Once started, the server can recover from Wi-Fi loss on the same access point and address. A phone that only charges when power returns still needs someone to turn it on.
+After reboot, Android must first make the app’s storage available. **A PIN, password or pattern can require one unlock.** A phone that only charges when power returns still needs someone to turn it on.
+
+DroidDNS waits up to five minutes for the approved Wi-Fi connection. If Wi-Fi is on but disconnected, the screen may briefly light up once to help Android discover the access point. The lock screen stays in place. If the wait expires, check the connection and start DNS manually. During an approved session the same recovery can help after a Wi-Fi interruption.
 
 **Disable autostart** cancels a pending start and leaves a running server active. **Stop and disable autostart** also stops the server. To use autostart again, approve it on the phone.
 
 ## Running it day to day
 
 - **Keep a fallback.** If the phone is unavailable, clients relying on it may lose name resolution. Keep a way to restore your previous DNS configuration.
-- **Plan for restarts.** In 0.4.12-dev, Wi-Fi recovery lasts for the active session. Confirm a new start on the phone after a reboot or manual stop.
+- **Test a reboot.** After setup, leave the phone untouched and [check DNS from a second device](docs/BUILD.md#test-on-the-local-network). Keep track of any step that requires an unlock.
 - **Look after the battery.** If the phone supports a charging limit, we recommend 80% for continuous use on external power. DroidDNS reports battery status and temperature and leaves charging controls to the device.
 - **Update deliberately.** Use a new APK signed with the same key. If you use autostart, approve it again after updating. The bundled engine’s self-updater and DHCP server are disabled.
 
@@ -113,6 +127,7 @@ DroidDNS is an independent, non-commercial community project. We offer our versi
 
 | For developers | For reviewers |
 | --- | --- |
+| [Release history](CHANGELOG.md) | [Reboot tests](docs/BUILD.md#reboot-results) |
 | [Build and sign](docs/BUILD.md) | [Security and privacy](SECURITY.md) |
 | [Engine integration and tests](docs/ENGINE.md) | [AI authorship and review scope](AI_DISCLOSURE.md) |
 | [External sources](docs/SOURCES.md) | [Licensing review](docs/LICENSING.md) |

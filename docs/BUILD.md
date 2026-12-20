@@ -4,7 +4,7 @@
 
 This repository includes the Android source code, build scripts, Gradle Wrapper, and [AdGuard Home integration](ENGINE.md). The first build downloads pinned dependencies from their upstream projects. You can build the app without a GitHub account, a connected phone, or API keys.
 
-This branch targets **0.4.13-dev** (version code 22, unreleased). To rebuild the [published 0.4.12-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev), use the [0.4.12-dev source tree](https://github.com/knaecketoast/DroidDNS/tree/v0.4.12-dev) and its matching [source guide](https://github.com/knaecketoast/DroidDNS/blob/v0.4.12-dev/docs/SOURCES.md). Your own signing key produces a different signature.
+This guide covers **0.4.13-dev** (version code 22). Use the [tagged source tree](https://github.com/knaecketoast/DroidDNS/tree/v0.4.13-dev) and the [matching external source guide](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/SOURCE-GUIDE.md). Your own signing key produces a different signature.
 
 ## Prerequisites
 

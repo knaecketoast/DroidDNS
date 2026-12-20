@@ -2,7 +2,7 @@
 
 > AI-generated DroidDNS documentation.
 
-December 20, 2026. This technical review covers the published 0.4.12-dev build and identifies checks for the unreleased 0.4.13-dev version. It does not replace legal advice on a particular distribution.
+December 20, 2026. This technical review records the checks for 0.4.12-dev and the changes and verification for 0.4.13-dev. It does not replace legal advice on a particular distribution.
 
 ## Free of charge and open to forks
 
@@ -86,4 +86,4 @@ The [checker](../scripts/Collect-Notices.mjs) verifies the [file manifest](../li
 
 ### Release page example
 
-The [first public development release](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev) pairs the signed universal APK with the exact DroidDNS source, external source references, license notices and checksums. For each new build, update those links, dates and version numbers together.
+The [0.4.13-dev release](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev) pairs the signed universal APK with the exact DroidDNS source, external source references, license notices and checksums. For each new build, update those links, dates and version numbers together.

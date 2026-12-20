@@ -2,7 +2,7 @@
 
 > AI-generated DroidDNS documentation.
 
-**Unreleased development version.** For the [published 0.4.12-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev), use its [tagged source instructions](https://github.com/knaecketoast/DroidDNS/blob/v0.4.12-dev/docs/SOURCES.md) and matching release assets.
+For the [0.4.13-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev), download the [DroidDNS source ZIP](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/DroidDNS-0.4.13-dev-source.zip) and follow the [external source guide](https://github.com/knaecketoast/DroidDNS/releases/download/v0.4.13-dev/SOURCE-GUIDE.md). The guide includes the indexed dependencies and the additional web source archives. Use the matching links on each earlier release for previous versions.
 
 The [source index](../licenses/SOURCES.json) lists 237 external files used to prepare this source tree. The [build instructions](BUILD.md) and [engine documentation](ENGINE.md) explain how DroidDNS uses them. The index helps you retrieve and verify the inputs. Before offering an APK for download, check that the source package covers that specific build.
 

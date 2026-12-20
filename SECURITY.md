@@ -4,7 +4,7 @@ This [AI-generated project](AI_DISCLOSURE.md) is a development preview. Review t
 
 ## Root and port 53
 
-DroidDNS checks the installed app’s signing certificate, the hashes of both native programs and the selected network. Port 53 requires SELinux in enforcing mode. Approve a manual start on the phone. The unreleased 0.4.13-dev build can also use a separate [saved approval](#saved-network-approval) after reboot. A short-lived privileged helper binds the DNS sockets. The Android service and AdGuard Home run under the app’s normal user ID.
+DroidDNS checks the installed app’s signing certificate, the hashes of both native programs and the selected network. Port 53 requires SELinux in enforcing mode. Approve a manual start on the phone. DroidDNS can also use a separate [saved approval](#saved-network-approval) after reboot. A short-lived privileged helper binds the DNS sockets. The Android service and AdGuard Home run under the app’s normal user ID.
 
 > [!WARNING]
 > A root manager grants permission to the **entire app identity**, including AdGuard Home. A vulnerability in a process running under that identity could compromise the device.
@@ -26,7 +26,7 @@ Wi-Fi recovery for a single session requires Android location services and preci
 
 ## Saved network approval
 
-The [published 0.4.12-dev APK](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev) supports session recovery only. In **0.4.13-dev (unreleased)**, [autostart](README.md#autostart-after-reboot) requires a separate opt-in on each phone while the Wi-Fi server is healthy on port 53. HTTPS needs its own approval while the LAN sign-in page is already enabled and verified.
+[Autostart](README.md#autostart-after-reboot) requires a separate opt-in on each phone while the Wi-Fi server is healthy on port 53. HTTPS needs its own approval while the LAN sign-in page is already enabled and verified.
 
 - Enable DNS notifications, location services, precise location and, on Android 10 or later, background location. Android restricts access to Wi-Fi identifiers in the background. DroidDNS stores a keyed fingerprint of the network, access point and route in private app storage. The approval record contains no raw Wi-Fi identifiers. It does not collect GPS coordinates. Treat the saved approval as sensitive.
 - Android must first make credential-encrypted storage available. A secure screen lock can require one unlock after reboot. DroidDNS installs no boot script or root-manager module and cannot approve root access for itself.

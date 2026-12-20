@@ -16,7 +16,7 @@ AdGuard Home, its dependencies, the Go runtime, Android libraries, fonts, Gradle
 
 ## What still needs review
 
-The [first public release, 0.4.12-dev](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.12-dev), is a development build. The unreleased 0.4.13-dev changes include AI-generated autostart logic, documentation and a [device test matrix](docs/BUILD.md#test-autostart-after-reboot). The [reboot results](docs/BUILD.md#reboot-results) cover two specific phones and configurations.
+The [0.4.13-dev release](https://github.com/knaecketoast/DroidDNS/releases/tag/v0.4.13-dev) includes AI-generated autostart logic, documentation and a [device test matrix](docs/BUILD.md#test-autostart-after-reboot). The [reboot results](docs/BUILD.md#reboot-results) cover two specific phones and configurations.
 
 Passing tests do not establish security, compatibility with every Android build, or legal clearance for distribution. No independent security audit or legal sign-off is claimed.
 
