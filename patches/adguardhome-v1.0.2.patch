@@ -1,0 +1,344 @@
+diff --git a/client_v2/vitest.config.ts b/client_v2/vitest.config.ts
+index ab9183e..f32c00e 100644
+--- a/client_v2/vitest.config.ts
++++ b/client_v2/vitest.config.ts
+@@ -8,7 +8,7 @@ import { getAliasesFromTsconfig } from './scripts/tsconfig-aliases.js';
+ const rootDir = path.dirname(fileURLToPath(import.meta.url));
+ 
+ export default defineConfig({
+-    plugins: [solid()],
++    plugins: [solid({ hot: false })],
+     resolve: {
+         conditions: ['development', 'browser'],
+         // Force Vite to use a single solid-js instance across all deps,
+diff --git a/client_v2/webpack.common.js b/client_v2/webpack.common.js
+index c01a702..39bfe3d 100644
+--- a/client_v2/webpack.common.js
++++ b/client_v2/webpack.common.js
+@@ -7,7 +7,7 @@ import { BUILD_ENVS } from './constants.js';
+ import { getAliasesFromTsconfig } from './scripts/tsconfig-aliases.js';
+ import { THEME_BOOTSTRAP_TEMPLATE_PARAMETERS } from './scripts/theme-bootstrap-template.js';
+ 
+-const __dirname = path.dirname(new URL(import.meta.url).pathname);
++const __dirname = import.meta.dirname;
+ 
+ const RESOURCES_PATH = __dirname;
+ const ENTRY_MAIN = path.resolve(RESOURCES_PATH, 'src/index.tsx');
+@@ -42,8 +42,8 @@ const config = {
+     },
+     output: {
+         path: PUBLIC_PATH,
+-        filename: '[name].[chunkhash].js',
+-        chunkFilename: 'assets/[name].[chunkhash].js',
++        filename: '[name].[contenthash].js',
++        chunkFilename: 'assets/[name].[contenthash].js',
+     },
+     resolve: {
+         modules: ['node_modules'],
+@@ -157,8 +157,8 @@ const config = {
+             templateParameters: THEME_BOOTSTRAP_TEMPLATE_PARAMETERS,
+         }),
+         new MiniCssExtractPlugin({
+-            filename: isDev ? '[name].css' : '[name].[hash].css',
+-            chunkFilename: isDev ? 'assets/[id].css' : 'assets/[id].[hash].css',
++            filename: isDev ? '[name].css' : '[name].[contenthash].css',
++            chunkFilename: isDev ? 'assets/[id].css' : 'assets/[id].[contenthash].css',
+         }),
+         new CopyPlugin({
+             patterns: [
+diff --git a/internal/dnsforward/access.go b/internal/dnsforward/access.go
+index e3f196f..f730d24 100644
+--- a/internal/dnsforward/access.go
++++ b/internal/dnsforward/access.go
+@@ -62,6 +62,35 @@ func processAccessClients(
+ 	return nil
+ }
+ 
++// ValidateDroidDNSClients keeps both persisted and runtime ACLs local.
++// Prefix length matters: e.g. a private base IP alone does not make /0 local.
++func ValidateDroidDNSClients(allowed []string) error {
++	if len(allowed) == 0 {
++		return fmt.Errorf("DroidDNS requires a nonempty client allowlist")
++	}
++	private := [...]netip.Prefix{
++		netip.MustParsePrefix("127.0.0.0/8"), netip.MustParsePrefix("::1/128"),
++		netip.MustParsePrefix("10.0.0.0/8"), netip.MustParsePrefix("172.16.0.0/12"),
++		netip.MustParsePrefix("192.168.0.0/16"), netip.MustParsePrefix("fc00::/7"),
++	}
++	for _, entry := range allowed {
++		p, err := netip.ParsePrefix(entry)
++		if err != nil {
++			ip, ipErr := netip.ParseAddr(entry)
++			if ipErr != nil || ip.Zone() != "" {
++				return fmt.Errorf("DroidDNS requires IP addresses or CIDRs")
++			}
++			p = netip.PrefixFrom(ip, ip.BitLen())
++		}
++		if !slices.ContainsFunc(private[:], func(network netip.Prefix) bool {
++			return network.Contains(p.Addr()) && network.Bits() <= p.Bits()
++		}) {
++			return fmt.Errorf("DroidDNS requires private or loopback clients")
++		}
++	}
++	return nil
++}
++
+ // newAccessManager creates a new *accessManager.
+ func newAccessManager(allowed, blocked, blockedHosts []string) (a *accessManager, err error) {
+ 	a = &accessManager{
+@@ -192,6 +221,9 @@ func (s *Server) handleAccessList(w http.ResponseWriter, r *http.Request) {
+ // duplicates, we cannot compare the new stringutil.Set and []string, because
+ // creating a set for a large array can be an unnecessary algorithmic complexity
+ func validateAccessSet(list *accessListJSON) (err error) {
++	if err = ValidateDroidDNSClients(list.AllowedClients); err != nil {
++		return err
++	}
+ 	allowed, err := validateStrUniq(list.AllowedClients)
+ 	if err != nil {
+ 		return fmt.Errorf("validating allowed clients: %w", err)
+diff --git a/internal/home/config.go b/internal/home/config.go
+index 1753e1b..9253890 100644
+--- a/internal/home/config.go
++++ b/internal/home/config.go
+@@ -485,6 +485,27 @@ func parseConfig(
+ 		return err
+ 	}
+ 
++	// Android selects the network each time.  Override only these managed
++	// settings after the official migrations and decoder have run.
++	if listen := os.Getenv("DROIDDNS_LISTEN"); listen != "" {
++		addr, parseErr := netip.ParseAddrPort(listen)
++		local := netip.MustParseAddr("127.0.0.1")
++		if parseErr != nil || (addr.Port() != 53 && addr.Port() != 8053) {
++			return fmt.Errorf("invalid DroidDNS listen address")
++		}
++		config.DNS.Port = addr.Port()
++		config.DNS.BindHosts = []netip.Addr{local}
++		config.DNS.AllowedClients = []string{"127.0.0.1/32"}
++		if addr.Addr() != local {
++			lan, cidrErr := netip.ParsePrefix(os.Getenv("DROIDDNS_SUBNET"))
++			if cidrErr != nil || !lan.Contains(addr.Addr()) || !addr.Addr().IsPrivate() {
++				return fmt.Errorf("invalid DroidDNS network")
++			}
++			config.DNS.BindHosts = append(config.DNS.BindHosts, addr.Addr())
++			config.DNS.AllowedClients = append(config.DNS.AllowedClients, lan.Masked().String())
++		}
++	}
++
+ 	err = validateConfig(ctx, l, config.fileData)
+ 	if err != nil {
+ 		return err
+@@ -551,6 +572,23 @@ func hasNilValue(m map[string]any) (ok bool) {
+ // validateConfig returns error if the configuration is invalid.  l must not be
+ // nil.
+ func validateConfig(ctx context.Context, l *slog.Logger, fileData []byte) (err error) {
++	if config.DHCP == nil || config.DHCP.Enabled {
++		return fmt.Errorf("DroidDNS requires DHCP to be disabled")
++	}
++	if !config.HTTPConfig.Address.Addr().IsLoopback() || len(config.Users) == 0 {
++		return fmt.Errorf("DroidDNS requires authenticated loopback management")
++	}
++	if err = dnsforward.ValidateDroidDNSClients(config.DNS.AllowedClients); err != nil {
++		return err
++	}
++	if len(config.DNS.BindHosts) == 0 {
++		return fmt.Errorf("DroidDNS requires explicit DNS addresses")
++	}
++	for _, host := range config.DNS.BindHosts {
++		if !host.IsPrivate() && !host.IsLoopback() {
++			return fmt.Errorf("DroidDNS requires private or loopback DNS addresses")
++		}
++	}
+ 	err = validateBindHosts(ctx, l, config, fileData)
+ 	if err != nil {
+ 		// Don't wrap the error since it's informative enough as is.
+diff --git a/internal/home/control.go b/internal/home/control.go
+index 6fde752..64ff27a 100644
+--- a/internal/home/control.go
++++ b/internal/home/control.go
+@@ -5,7 +5,6 @@ import (
+ 	"net/http"
+ 	"net/netip"
+ 	"net/url"
+-	"runtime"
+ 	"strings"
+ 	"time"
+ 
+@@ -167,10 +166,7 @@ func (web *webAPI) handleStatus(w http.ResponseWriter, r *http.Request) {
+ 		}
+ 	}()
+ 
+-	// IsDHCPAvailable field is now false by default for Windows.
+-	if runtime.GOOS != "windows" {
+-		resp.IsDHCPAvailable = globalContext.dhcpServer != nil
+-	}
++	resp.IsDHCPAvailable = false
+ 
+ 	aghhttp.WriteJSONResponseOK(ctx, l, w, r, resp)
+ }
+@@ -187,7 +183,6 @@ func (web *webAPI) registerControlHandlers() {
+ 		"/control/version.json",
+ 		web.postInstallHandler(http.HandlerFunc(web.handleVersionJSON)),
+ 	)
+-	web.httpReg.Register(http.MethodPost, "/control/update", web.handleUpdate)
+ 
+ 	web.httpReg.Register(http.MethodGet, "/control/status", web.handleStatus)
+ 	web.httpReg.Register(http.MethodGet, "/control/profile", web.handleGetProfile)
+diff --git a/internal/home/home.go b/internal/home/home.go
+index 20ea7d1..58a44ff 100644
+--- a/internal/home/home.go
++++ b/internal/home/home.go
+@@ -86,6 +86,11 @@ func Main(clientBuildFS fs.FS) {
+ 	// other legacy option handling in a future version.
+ 	args, legacyNoEtcHosts := filterNoOpOpts(os.Args, os.Stdout, os.Stderr)
+ 	opts := loadCmdLineOpts(args)
++	// DroidDNS updates only through signed APKs.
++	if opts.performUpdate || opts.bindAddr.IsValid() {
++		os.Exit(osutil.ExitCodeFailure)
++	}
++	opts.disableUpdate = true
+ 
+ 	// TODO(s.chzhen):  Construct logger from command-line options.
+ 	l := slog.Default()
+@@ -140,6 +145,15 @@ func Main(clientBuildFS fs.FS) {
+ 
+ 	go sigHdlr.handle(ctx)
+ 
++	// Android may end the owning service without running onDestroy.
++	// Its private stdin pipe then closes.  Avoid leaving a detached DNS server.
++	if runtime.GOOS == "android" && os.Getenv("DROIDDNS_PROOF_KEY") != "" {
++		go func() {
++			_, _ = os.Stdin.Read(make([]byte, 1))
++			signals <- syscall.SIGTERM
++		}()
++	}
++
+ 	if opts.serviceControlAction != "" {
+ 		svcLogger := baseLogger.With(slogutil.KeyPrefix, "service")
+ 		err = handleServiceControlAction(
+@@ -406,7 +420,9 @@ func initContextClients(
+ 	workDir string,
+ 	hc *aghnet.HostsContainer,
+ ) (err error) {
+-	serverConf := dhcpConfigToInternal(config.DHCP, logger, confModifier, httpReg, workDir)
++	// Keep the disabled lease data provider for DNS and clients.  A nil
++	// registrar prevents registration of every DHCP API endpoint.
++	serverConf := dhcpConfigToInternal(config.DHCP, logger, confModifier, nil, workDir)
+ 	globalContext.dhcpServer, err = dhcpd.Create(ctx, serverConf)
+ 	if globalContext.dhcpServer == nil || err != nil {
+ 		// TODO(a.garipov):  There are a lot of places in the code right now
+@@ -808,6 +824,10 @@ func run(
+ 	aghtls.Init(ctx, baseLogger.With(slogutil.KeyPrefix, "aghtls"))
+ 
+ 	isFirstRun := detectFirstRun(ctx, baseLogger, workDir, confPath)
++	if isFirstRun {
++		baseLogger.ErrorContext(ctx, "DroidDNS requires a provisioned configuration")
++		os.Exit(osutil.ExitCodeFailure)
++	}
+ 
+ 	mw := &webMw{}
+ 	mux := http.NewServeMux()
+@@ -944,12 +964,7 @@ func runDNSServer(
+ 		}
+ 	}()
+ 
+-	if globalContext.dhcpServer != nil {
+-		err = globalContext.dhcpServer.Start(ctx)
+-		if err != nil {
+-			slogLogger.ErrorContext(ctx, "starting dhcp server", slogutil.KeyError, err)
+-		}
+-	}
++	// DroidDNS never starts DHCP.
+ }
+ 
+ // newTLSManager initializes TLS manager.  baseLogger, sigHdlr, and confModifier
+diff --git a/internal/home/web.go b/internal/home/web.go
+index fb167a9..3ba2b68 100644
+--- a/internal/home/web.go
++++ b/internal/home/web.go
+@@ -2,6 +2,8 @@ package home
+ 
+ import (
+ 	"context"
++	"crypto/hmac"
++	"crypto/sha256"
+ 	"encoding/base64"
+ 	"encoding/json"
+ 	"fmt"
+@@ -9,6 +11,7 @@ import (
+ 	"log/slog"
+ 	"net/http"
+ 	"net/netip"
++	"os"
+ 	"runtime"
+ 	"sync"
+ 	"sync/atomic"
+@@ -362,6 +365,26 @@ func (web *webAPI) start(ctx context.Context) {
+ 		logger := web.baseLogger.With(loggerKeyServer, "plain")
+ 		hdlr := web.wrapMux(logger)
+ 
++		// Identify this process to the app before it sends credentials over
++		// the same TCP connection.  A random per-start key never leaves the app.
++		if key := os.Getenv("DROIDDNS_PROOF_KEY"); key != "" {
++			mux := http.NewServeMux()
++			mux.Handle("/", hdlr)
++			hdlr = mux
++			mux.HandleFunc("HEAD /droiddns-proof", func(w http.ResponseWriter, r *http.Request) {
++				nonce := r.Header.Get("X-DroidDNS-Nonce")
++				if len(nonce) != 32 {
++					w.WriteHeader(http.StatusBadRequest)
++					return
++				}
++				mac := hmac.New(sha256.New, []byte(key))
++				_, _ = mac.Write([]byte(nonce))
++				w.Header().Set("X-DroidDNS-Proof", base64.RawURLEncoding.EncodeToString(mac.Sum(nil)))
++				w.Header().Set("Cache-Control", "no-store")
++				w.WriteHeader(http.StatusNoContent)
++			})
++		}
++
+ 		// Enable unencrypted HTTP/2, e.g. for proxies.
+ 		protocols := &http.Protocols{}
+ 		protocols.SetUnencryptedHTTP2(true)
+diff --git a/main.go b/main.go
+index e248ee9..fc91bfb 100644
+--- a/main.go
++++ b/main.go
+@@ -3,13 +3,17 @@
+ package main
+ 
+ import (
++	"bufio"
+ 	"embed"
++	"fmt"
++	"os"
+ 	// Embed tzdata in binary.
+ 	//
+ 	// See https://github.com/AdguardTeam/AdGuardHome/issues/6758
+ 	_ "time/tzdata"
+ 
+ 	"github.com/AdguardTeam/AdGuardHome/internal/home"
++	"golang.org/x/crypto/bcrypt"
+ )
+ 
+ // Embed the prebuilt client here since we strive to keep .go files inside the
+@@ -20,5 +24,19 @@ import (
+ var clientBuildFS embed.FS
+ 
+ func main() {
++	// DroidDNS passes one generated password over a private pipe, never argv.
++	if len(os.Args) == 2 && os.Args[1] == "--droiddns-hash-stdin" {
++		line, _, err := bufio.NewReaderSize(os.Stdin, 128).ReadLine()
++		if err != nil || len(line) < 16 || len(line) > 72 {
++			os.Exit(2)
++		}
++		hash, err := bcrypt.GenerateFromPassword(line, bcrypt.DefaultCost)
++		clear(line)
++		if err != nil {
++			os.Exit(1)
++		}
++		fmt.Println(string(hash))
++		return
++	}
+ 	home.Main(clientBuildFS)
+ }

@@ -1,0 +1,4511 @@
+{
+  "scope": "releaseRuntimeClasspath",
+  "formatVersion": 1,
+  "componentCount": 91,
+  "counts": {
+    "aar": 45,
+    "jar": 14,
+    "metadata-only": 32
+  },
+  "checksumAlgorithm": "SHA-256",
+  "noticeFile": "NOTICES.txt",
+  "components": [
+    {
+      "gav": "androidx.activity:activity-compose:1.13.0",
+      "purl": "pkg:maven/androidx.activity/activity-compose@1.13.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0.pom",
+        "sha256": "cb6a8ff89ffb7f107f214050e9fb32b0d0b0f665d8de7c9e4e2a4d5fea9951e9",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0.aar",
+        "gradleFile": "activity-compose-1.13.0.aar",
+        "sha256": "2b5da3033d4924e833868e140c3edfc0c03208710b6b9fb2c9d9a47560ba55fa",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/activity/activity-compose/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-sources.jar",
+        "sha256": "968cda8fb2bf4c80f952b442d05657773e6e373507700e621d1092d43b6751c5",
+        "licenseEntries": [
+          "META-INF/androidx/activity/activity-compose/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidx/activity/compose/PredictiveBackHandler.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidx/activity/compose/internal/BackHandlerCompat.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/activity/compose/ReportDrawn.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidx/activity/compose/LocalActivity.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/activity/compose/ActivityComposeUtils.kt",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.activity:activity-ktx:1.13.0",
+      "purl": "pkg:maven/androidx.activity/activity-ktx@1.13.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0.pom",
+        "sha256": "79d63d7b13c43f92faf63ade9fc6a4ab45e8e42493dbaa138c7a736184a4c775",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0.aar",
+        "gradleFile": "activity-ktx-1.13.0.aar",
+        "sha256": "b5541dc5f74e35389f1e9fdca8b5770c49d2c1360de16f398ce5c1e07a003244",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/activity/activity-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0-sources.jar",
+        "sha256": "e3201cf6c56fade2fc70e2f70408260992b83ddf0ccf4b69221a98ae26c02d74",
+        "licenseEntries": [
+          "META-INF/androidx/activity/activity-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.activity:activity:1.13.0",
+      "purl": "pkg:maven/androidx.activity/activity@1.13.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0.pom",
+        "sha256": "a5c53e074754835d30621618616e783b5b71875c2e7988ab06082348152e314e",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0.aar",
+        "gradleFile": "activity-1.13.0.aar",
+        "sha256": "bd4f19a5f00effed0eecad0a310b1f2169b9fc66236a3ba743a222eb77747ee1",
+        "nestedArchives": [
+          "classes.jar",
+          "annotations.zip",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "353041ab3d4d5b8be5340731d1b2e01f691e79620d04b8615cd6be2a09c8c87f",
+            "notice": "H11"
+          },
+          {
+            "path": "lint.jar!/META-INF/services/com.android.tools.lint.client.api.IssueRegistry",
+            "sha256": "77a2ad39dd2339d1c04c047166ab43812a3636a51a2364c6b8d28da97898af7a",
+            "notice": "H13"
+          },
+          {
+            "path": "META-INF/androidx/activity/activity/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0-sources.jar",
+        "sha256": "c7cf1b2e315e08867b10ef4505945d1993d90281445c65b929e81b9420216ce9",
+        "licenseEntries": [
+          "META-INF/androidx/activity/activity/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidx/activity/BackEventCompat.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/activity/ComponentDialog.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/activity/FullyDrawnReporter.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidx/activity/PipHintTracker.kt",
+            "files": 9
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/activity/ActivityViewModelLazy.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidx/activity/OnBackPressedDispatcher.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidx/activity/ActivityFlags.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2020 The Android Open Source Project",
+            "example": "androidx/activity/result/ActivityResultCallback.kt",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.annotation:annotation-experimental:1.4.1",
+      "purl": "pkg:maven/androidx.annotation/annotation-experimental@1.4.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1.pom",
+        "sha256": "fe57b228417f4d7c677903dc61fb4a7cf993d603499de26d8d8113e477cc4f1b",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1.aar",
+        "gradleFile": "annotation-experimental-1.4.1.aar",
+        "sha256": "6bd4c7c7476f8260cd3bdbb81183583e93fc9f790c27dea7dc314181cbf87aa0",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+        "sha256": "783a221a7c1093ff8932053998a69a24489f7930806a32b55366108146d29c1d",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidx/annotation/OptIn.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidx/annotation/RequiresOptIn.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.annotation:annotation-jvm:1.9.1",
+      "purl": "pkg:maven/androidx.annotation/annotation-jvm@1.9.1",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1.pom",
+        "sha256": "89b99c218d60019316b50aab79816707bc21696c896a030e1b1ae038961bcb8e",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1.jar",
+        "gradleFile": "annotation-jvm-1.9.1.jar",
+        "sha256": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/annotation/annotation/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar",
+        "sha256": "c6ae897fbfb73ca09d4ae31a24bfff85c652097ad10644cdbb738488728cb39b",
+        "licenseEntries": [
+          "META-INF/androidx/annotation/annotation/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/ContentView.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2013 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/NonNull.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/annotation/Discouraged.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/DeprecatedSinceApi.jvm.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "commonMain/androidx/annotation/RequiresApi.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "commonMain/androidx/annotation/RequiresFeature.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/FontRes.jvm.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright (C) 2014 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/AnimRes.jvm.kt",
+            "files": 23
+          },
+          {
+            "line": "Copyright (C) 2020 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/ChecksSdkIntAtLeast.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2016 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/Dimension.jvm.kt",
+            "files": 9
+          },
+          {
+            "line": "Copyright (C) 2015 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/BinderThread.jvm.kt",
+            "files": 14
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/ReplaceWith.jvm.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "jvmMain/androidx/annotation/DisplayContext.jvm.kt",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.annotation:annotation:1.9.1",
+      "purl": "pkg:maven/androidx.annotation/annotation@1.9.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.9.1/annotation-1.9.1.pom",
+        "sha256": "c733881c2e17d5f7c8661cc02a9159cb160b7b2094a27d593916c87d3e250636",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.arch.core:core-common:2.2.0",
+      "purl": "pkg:maven/androidx.arch.core/core-common@2.2.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.pom",
+        "sha256": "1e17d4af8d6425be2a69f8af4d654a87e0456259a9eef1542869bcb023547e28",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0.jar",
+        "gradleFile": "core-common-2.2.0.jar",
+        "sha256": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar",
+        "sha256": "563d430880d847890029234386ef03adb95403c34f3c9dec3a7002e2f4007ae4",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/arch/core/internal/FastSafeIterableMap.java",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.arch.core:core-runtime:2.2.0",
+      "purl": "pkg:maven/androidx.arch.core/core-runtime@2.2.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0.pom",
+        "sha256": "0f953706598140d9d8735cdd5aeb1fa35933f4e2f31c0bf3eb81a053a4c8c1a5",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0.aar",
+        "gradleFile": "core-runtime-2.2.0.aar",
+        "sha256": "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "2519a51163ebba359e8a9a6562a7049d2a75ee8dd48f49baa49884abaad8b6ad",
+            "notice": "H04"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar",
+        "sha256": "4adaab3a8ab711634d566d2e239e199af8b5ac92c1de85540dc34c7040754e96",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidx/arch/core/executor/ArchTaskExecutor.java",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.autofill:autofill:1.0.0",
+      "purl": "pkg:maven/androidx.autofill/autofill@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0.pom",
+        "sha256": "3677abead5d4e06cf76cbacb954151e051779c2274494451fb424e375aa9e450",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0.aar",
+        "gradleFile": "autofill-1.0.0.aar",
+        "sha256": "c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "6884b65c8daa1fdf1ffe649f2c396d0dfc78baba38c6a301a75660856b6d1ade",
+            "notice": "H12"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0-sources.jar",
+        "sha256": "05d18219a30b897f96b2eed2480329ce48da34cfba6416ecfde1289674a1f35f",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidx/autofill/HintConstants.java",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.collection:collection-jvm:1.5.0",
+      "purl": "pkg:maven/androidx.collection/collection-jvm@1.5.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0.pom",
+        "sha256": "11c415864d3402f61d426e67210158dce1b04680412526a994f1823ecd3cb388",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0.jar",
+        "gradleFile": "collection-jvm-1.5.0.jar",
+        "sha256": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/collection/collection/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0-sources.jar",
+        "sha256": "bcc6197ec5fb349e86ae3ba6c94b164d3a9ac5a03d9f9c235d7c4eb24e5878b3",
+        "licenseEntries": [
+          "META-INF/androidx/collection/collection/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "jvmMain/androidx/collection/internal/PackingHelpers.jvm.kt",
+            "files": 32
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/collection/ArraySet.jvm.kt",
+            "files": 16
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/collection/IndexBasedArrayIterator.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2019 The Android Open Source Project",
+            "example": "jvmMain/androidx/collection/package-info.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "jvmMain/androidx/collection/LongSparseArray.jvm.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "jvmMain/androidx/collection/ArrayMap.jvm.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "commonMain/androidx/collection/DoubleSet.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.collection:collection-ktx:1.5.0",
+      "purl": "pkg:maven/androidx.collection/collection-ktx@1.5.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.5.0/collection-ktx-1.5.0.pom",
+        "sha256": "983f8d0630d072d5bfcd166a498ac7213f3a44a98c09051004ce96429d867cea",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.5.0/collection-ktx-1.5.0.jar",
+        "gradleFile": "collection-ktx-1.5.0.jar",
+        "sha256": "939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/collection/collection-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.5.0/collection-ktx-1.5.0-sources.jar",
+        "sha256": "335a9cd93dcb4afab7c4daa34d5d4e24b38443ccef4ae5fffdfd6cf4f718b01e",
+        "licenseEntries": [
+          "META-INF/androidx/collection/collection-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.collection:collection:1.5.0",
+      "purl": "pkg:maven/androidx.collection/collection@1.5.0",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.5.0/collection-1.5.0.pom",
+        "sha256": "2d65c8d0b36d4b4faadc44aff9bade23d871d7159eedf2b3f02d802b34b77a57",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.animation:animation-android:1.8.1",
+      "purl": "pkg:maven/androidx.compose.animation/animation-android@1.8.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.8.1/animation-android-1.8.1.pom",
+        "sha256": "a5f86c42378ce49a5c1237f7ebc4f1952483901f3feb888757e34fa646700f23",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.8.1/animation-android-1.8.1.aar",
+        "gradleFile": "animation-release.aar",
+        "sha256": "6b651289d45649d605963d6476b51dd16783d8de8ce0e30a2e3be977707b727d",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/animation/animation-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "META-INF/androidx/compose/animation/animation/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.8.1/animation-android-1.8.1-sources.jar",
+        "sha256": "b579efb1b1e818cb02c77a18971a758bf41e1ed757c5ee68bc45108d4dbbfa06",
+        "licenseEntries": [
+          "META-INF/androidx/compose/animation/animation/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/animation/AndroidActualDefaultDecayAnimationSpec.android.kt",
+            "files": 9
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/ColorVectorConverter.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/animation/internal/JvmDefaultWithCompatibility.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/AnimateBoundsModifier.kt",
+            "files": 8
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/AnimatedContent.kt",
+            "files": 2
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.animation:animation-core-android:1.8.1",
+      "purl": "pkg:maven/androidx.compose.animation/animation-core-android@1.8.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.8.1/animation-core-android-1.8.1.pom",
+        "sha256": "89a4cbb776229c374d625bab5b0b9eaadcdb80c8f79cfbec975593fafb2c0879",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.8.1/animation-core-android-1.8.1.aar",
+        "gradleFile": "animation-core-release.aar",
+        "sha256": "db3f2a9df5b78286bd01f75107e6146e23095b9bfdc1186773e7efe344c9ab79",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "proguard.txt",
+            "sha256": "9c905241a278012186ebb96ccf943db825b8cab029526bd0d54995be479aa7bc",
+            "notice": "H07"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/animation/animation-core-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.8.1/animation-core-android-1.8.1-sources.jar",
+        "sha256": "031c73801b3825e7a52fceadde3fc539ab95a95473d3bd70984af51772a22134",
+        "licenseEntries": [
+          "META-INF/androidx/compose/animation/animation-core/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/core/ArcSpline.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/animation/core/ActualJvm.jvm.kt",
+            "files": 6
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/animation/core/internal/JvmDefaultWithCompatibility.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/core/AnimateAsState.kt",
+            "files": 12
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/animation/core/Animatable.kt",
+            "files": 8
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/animation/core/ArcSpline.jvm.kt",
+            "files": 5
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.animation:animation-core:1.8.1",
+      "purl": "pkg:maven/androidx.compose.animation/animation-core@1.8.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core/1.8.1/animation-core-1.8.1.pom",
+        "sha256": "b6a4cae4a35817990d7e3716f58836e73fade967b76f629535279724548c6203",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.animation:animation:1.8.1",
+      "purl": "pkg:maven/androidx.compose.animation/animation@1.8.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation/1.8.1/animation-1.8.1.pom",
+        "sha256": "a17d249ac079a39860c2903e8605249129d34f44d9b5590d6c393cf6ba72c405",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.foundation:foundation-android:1.8.1",
+      "purl": "pkg:maven/androidx.compose.foundation/foundation-android@1.8.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.8.1/foundation-android-1.8.1.pom",
+        "sha256": "bb0b8bdf7ca88f4a9fb8bb160e1fd6818cfce4ce945a92baa0cec24e20b5e9ea",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.8.1/foundation-android-1.8.1.aar",
+        "gradleFile": "foundation-release.aar",
+        "sha256": "340244b58750d91075576d30327a4d15576435278a42d4b4465d87948b1087ae",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "proguard.txt",
+            "sha256": "6cecf5a17751fc69b1e5a3321fa285519f08542d58a898a9ee97fe0452217a4d",
+            "notice": "H07"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/foundation/foundation-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.8.1/foundation-android-1.8.1-sources.jar",
+        "sha256": "837c651512f7b6f518e958e772d07ef6c001b236505f7e1ac266b842a8236cf7",
+        "licenseEntries": [
+          "META-INF/androidx/compose/foundation/foundation/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/AndroidExternalSurface.android.kt",
+            "files": 87
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/AndroidOverscroll.android.kt",
+            "files": 91
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/ExcludeFromSystemGesture.android.kt",
+            "files": 51
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/gestures/AndroidScrollable.android.kt",
+            "files": 47
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/selection/Toggleable.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/DarkTheme.android.kt",
+            "files": 13
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/content/MediaType.android.kt",
+            "files": 79
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.foundation:foundation-layout-android:1.8.1",
+      "purl": "pkg:maven/androidx.compose.foundation/foundation-layout-android@1.8.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.8.1/foundation-layout-android-1.8.1.pom",
+        "sha256": "77af5570a89ca668608a890e447dac4941ed0085dbcb7fb614f7405a8e9d1c73",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.8.1/foundation-layout-android-1.8.1.aar",
+        "gradleFile": "foundation-layout-release.aar",
+        "sha256": "dbe837ae9151b432e3cf89111484fc2585e4275f1bc750554cb6c686d87c7062",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "proguard.txt",
+            "sha256": "9c905241a278012186ebb96ccf943db825b8cab029526bd0d54995be479aa7bc",
+            "notice": "H07"
+          },
+          {
+            "path": "META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.8.1/foundation-layout-android-1.8.1-sources.jar",
+        "sha256": "f5b56c09ffd861171f0d092998389e6ae7c863764e52cc09d8dc8127890a0bab",
+        "licenseEntries": [
+          "META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/layout/ContextualFlowLayout.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/layout/BoxWithConstraints.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/foundation/layout/WindowInsets.android.kt",
+            "files": 9
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/layout/Arrangement.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/layout/AlignmentLine.kt",
+            "files": 9
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/foundation/layout/FlowLayoutBuildingBlocks.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.foundation:foundation-layout:1.8.1",
+      "purl": "pkg:maven/androidx.compose.foundation/foundation-layout@1.8.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout/1.8.1/foundation-layout-1.8.1.pom",
+        "sha256": "1466b8b372f629154b50b68858be567fd8df5c6fb4fa7d22a1533bf85dd9465d",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.foundation:foundation:1.8.1",
+      "purl": "pkg:maven/androidx.compose.foundation/foundation@1.8.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation/1.8.1/foundation-1.8.1.pom",
+        "sha256": "c0ed3d397b9d6fc246ccaaba8119da8d29f2e053b38a85c0443a64b3cc8f3d48",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.material:material-ripple-android:1.8.1",
+      "purl": "pkg:maven/androidx.compose.material/material-ripple-android@1.8.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.8.1/material-ripple-android-1.8.1.pom",
+        "sha256": "805c83532c3be97867cca618b21b9d069f133ebff68161e01d8c006455e5d523",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.8.1/material-ripple-android-1.8.1.aar",
+        "gradleFile": "material-ripple-release.aar",
+        "sha256": "a6bc5eb03cd1d714e06339b8e48944462d9994a9e88eb7519af4cf3ec20e3afa",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.8.1/material-ripple-android-1.8.1-sources.jar",
+        "sha256": "d2d0168acf371a8a036fb8ed6a41cb95ad5d6efd81818423dec488edacbf4585",
+        "licenseEntries": [
+          "META-INF/androidx/compose/material/material-ripple/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/material/ripple/Ripple.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/material/ripple/RippleAnimation.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/material/ripple/Ripple.android.kt",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.material:material-ripple:1.8.1",
+      "purl": "pkg:maven/androidx.compose.material/material-ripple@1.8.1",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple/1.8.1/material-ripple-1.8.1.pom",
+        "sha256": "9605a36926119fa06b56a03852d57bc7fb52027237cbf0928e8500abfb78e8f0",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.material3:material3-android:1.4.0",
+      "purl": "pkg:maven/androidx.compose.material3/material3-android@1.4.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0.pom",
+        "sha256": "cc0362653240708a010de50fee8caf884a610fbb10b6013e86694d77c43febc7",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0.aar",
+        "gradleFile": "material3.aar",
+        "sha256": "3a37e8b36df3822fe1e6059f0f9fafda8800388860477624ac1b9422c418a36e",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "0d8c5835120c70230fc1f1ed15f2e3600f144be26793dacd5a06cdb5b4d22ae9",
+            "notice": "H14"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/material3/material3-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "META-INF/androidx/compose/material3/material3/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0-sources.jar",
+        "sha256": "3e3209422a382566a780e2c1410edd866e4474498098fdbcf942c690ade1ddaa",
+        "licenseEntries": [
+          "META-INF/androidx/compose/material3/material3/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/material3/internal/PlatformOptimizedCancellationException.jvm.kt",
+            "files": 17
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/material3/ExposedDropdownMenu.android.kt",
+            "files": 83
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/material3/AndroidMenu.android.kt",
+            "files": 57
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/material3/CalendarLocale.android.kt",
+            "files": 39
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/material3/AndroidAlertDialog.android.kt",
+            "files": 53
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.material3:material3:1.4.0",
+      "purl": "pkg:maven/androidx.compose.material3/material3@1.4.0",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3/1.4.0/material3-1.4.0.pom",
+        "sha256": "672b431f59c8e0a8522690b2f46f1b7966710638893c60c31c5f19f8472d62cc",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.9.2/runtime-android-1.9.2.pom",
+        "sha256": "d276b57d0602a904f718577b1f2cd06eec40c84a189214f02dfd97830f6371d7",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.9.2/runtime-android-1.9.2.aar",
+        "gradleFile": "runtime.aar",
+        "sha256": "b23a7ce322240aac5086a9a6d4792fe683be583cc07fd20ca0c37bd2507d54a4",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/runtime/runtime-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.9.2/runtime-android-1.9.2-sources.jar",
+        "sha256": "387ef1a3a6c325c2b10783253bb52a6f073be54404357e77cde02cfc42e92028",
+        "licenseEntries": [
+          "META-INF/androidx/compose/runtime/runtime/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/runtime/SnapshotDoubleState.android.kt",
+            "files": 30
+          },
+          {
+            "line": "Copyright 2016-2020 JetBrains s.r.o.",
+            "example": "commonMain/androidx/compose/runtime/external/kotlinx/collections/immutable/internal/ForEachOneBit.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/runtime/SnapshotState.android.kt",
+            "files": 22
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/runtime/internal/JvmDefaultWithCompatibility.jvm.kt",
+            "files": 6
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/runtime/internal/ComposableLambda.jvm.kt",
+            "files": 26
+          },
+          {
+            "line": "Copyright 2016-2019 JetBrains s.r.o.",
+            "example": "commonMain/androidx/compose/runtime/external/kotlinx/collections/immutable/ImmutableCollection.kt",
+            "files": 42
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/Applier.kt",
+            "files": 13
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/runtime/snapshots/SnapshotStateList.android.kt",
+            "files": 10
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/runtime/MonotonicFrameClock.android.kt",
+            "files": 36
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime-annotation-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime-annotation-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.9.2/runtime-annotation-android-1.9.2.pom",
+        "sha256": "ea58db1c4812539ce9c400b860d2dac4b41f931f26a104d1e0f3acf1c897cd2c",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.9.2/runtime-annotation-android-1.9.2.aar",
+        "gradleFile": "runtime-annotation.aar",
+        "sha256": "b5ad9d5a3adf5b7fc81eb8f8d53b4dc79f2252d66ced3e26277d29a92e9e01ac",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.9.2/runtime-annotation-android-1.9.2-sources.jar",
+        "sha256": "7295f7ea24a5d238eca4cfa6e5aa009436870b1607cd554d39e4981de976c374",
+        "licenseEntries": [
+          "META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/Immutable.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/annotation/FrequentlyChangingValue.kt",
+            "files": 2
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime-annotation:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime-annotation@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation/1.9.2/runtime-annotation-1.9.2.pom",
+        "sha256": "bb83c1ed8d42a76c6e9ff87ea5b9d5ce0e4db478dc4897becf219d55012fe98d",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime-saveable-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime-saveable-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.9.2/runtime-saveable-android-1.9.2.pom",
+        "sha256": "c4aed8c0e70d7692735137ce47c07948a19afacc2934b7dbf2874b817481b371",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.9.2/runtime-saveable-android-1.9.2.aar",
+        "gradleFile": "runtime-saveable.aar",
+        "sha256": "2642db9035637cebdba4bd3ab5b62fbbe0fe4deec1770d83eded9cceb8ef12bf",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/runtime/runtime-saveable-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.9.2/runtime-saveable-android-1.9.2-sources.jar",
+        "sha256": "cf443b19a239099c7431cb4b04106e936e5c04d5867c553a70071350fc98c07f",
+        "licenseEntries": [
+          "META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/saveable/SaveableStateHolder.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/saveable/RememberSerializable.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/runtime/saveable/ListSaver.kt",
+            "files": 5
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime-saveable:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime-saveable@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable/1.9.2/runtime-saveable-1.9.2.pom",
+        "sha256": "4bae6f3ef515c3eaee5cf1d24a2da01190570fa8944012d74db362db11bdae0a",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.runtime:runtime:1.9.2",
+      "purl": "pkg:maven/androidx.compose.runtime/runtime@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime/1.9.2/runtime-1.9.2.pom",
+        "sha256": "bf3ddf138a94fb44063b039813143def5df400e0836dc71ba51f7bc5351ca5d4",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.9.2/ui-android-1.9.2.pom",
+        "sha256": "befa1a206fe2830e5e577d388079746d2ed6b34f3ca8184c45958fa7dc753e2c",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.9.2/ui-android-1.9.2.aar",
+        "gradleFile": "ui-release.aar",
+        "sha256": "cdaccd7acf650aadd941967c8bbe83d8e08644e941862b337b40a79e09e59ba8",
+        "nestedArchives": [
+          "classes.jar",
+          "annotations.zip",
+          "lint.jar",
+          "inspector.jar"
+        ],
+        "nativeLibraries": [
+          "inspector.jar!/lib/arm64-v8a/libcompose_inspection_jni.so",
+          "inspector.jar!/lib/armeabi-v7a/libcompose_inspection_jni.so",
+          "inspector.jar!/lib/x86/libcompose_inspection_jni.so",
+          "inspector.jar!/lib/x86_64/libcompose_inspection_jni.so"
+        ],
+        "notices": [
+          {
+            "path": "proguard.txt",
+            "sha256": "3104b1b43eefd3c5ec376240d2242f89138cb6bd2a4fda4dfbee1439a1d6fcff",
+            "notice": "H07"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/ui/ui-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "inspector.jar!/compose_layout_inspection.proto",
+            "sha256": "e57eb84d831d35618938ef1410c7307ee13cbdc5582d0fee09eb64c54ec232f5",
+            "notice": "H14"
+          },
+          {
+            "path": "META-INF/androidx/compose/ui/ui/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "res/color/vector_tint_color.xml",
+            "sha256": "6a80eebdd68dfd393afffd166285f8305df7963e6eff165913cc1acabfe37351",
+            "notice": "H14"
+          },
+          {
+            "path": "res/color/vector_tint_theme_color.xml",
+            "sha256": "919d60bcd96a14e960053ba424ad6d77f2197effc03e4c09b9729b8030af6987",
+            "notice": "H14"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.9.2/ui-android-1.9.2-sources.jar",
+        "sha256": "686fa94b2f8d6cbe3da3fdfe7143d11395ecede452feb191fe3555411bf0a9d7",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/draganddrop/ComposeDragShadowBuilder.android.kt",
+            "files": 46
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/input/pointer/PointerIcon.android.kt",
+            "files": 39
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/platform/NestedScrollInteropConnection.android.kt",
+            "files": 43
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/autofill/AndroidAutofillType.android.kt",
+            "files": 127
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/autofill/AndroidAutofill.android.kt",
+            "files": 34
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/input/indirect/AndroidIndirectTouchEvent.android.kt",
+            "files": 16
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/Actual.android.kt",
+            "files": 54
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-geometry-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-geometry-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.9.2/ui-geometry-android-1.9.2.pom",
+        "sha256": "638cecc878b0c9d15d22feac00dd382eb95491fee22539a94a726afb513029ec",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.9.2/ui-geometry-android-1.9.2.aar",
+        "gradleFile": "ui-geometry.aar",
+        "sha256": "08b0fcd6a20f9e477b61259b8897b4779dd6da164ddb239e5b57cc72c16f0971",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.9.2/ui-geometry-android-1.9.2-sources.jar",
+        "sha256": "8b4ab7f4776d1e1d78fbdde46637bfe51f01e365d13d5253b905bf3f0361b0e0",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/geometry/GeometryUtils.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/geometry/CornerRadius.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/geometry/InlineClassHelper.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-geometry:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-geometry@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry/1.9.2/ui-geometry-1.9.2.pom",
+        "sha256": "7b5cdd6ed6e3528aad8fd74d57a82520a37d80ec190ffae9b3b12410a49b8e9e",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-graphics-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-graphics-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.9.2/ui-graphics-android-1.9.2.pom",
+        "sha256": "a69ea67dfb990a10365b327f689f53db90fe4d2dfcee949ac79140ed795016a7",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.9.2/ui-graphics-android-1.9.2.aar",
+        "gradleFile": "ui-graphics-release.aar",
+        "sha256": "e261890457ff185a4db53d14a8ed1d8563427d4ffdcb377ecdc935760a69ab0f",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "proguard.txt",
+            "sha256": "d68a33a736675a69142ba64fc56aa7c1d99fdd00a49550f4d1706cba37973771",
+            "notice": "H07"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/ui/ui-graphics-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.9.2/ui-graphics-android-1.9.2-sources.jar",
+        "sha256": "b988250c2f60bf85cedc8a45692b8350be3b1d5a1ca455bdc6811c4c6aaadb5e",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidPathIterator.android.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidColorFilter.android.kt",
+            "files": 7
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/internal/JvmDefaultWithCompatibility.android.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidBlendMode.android.kt",
+            "files": 25
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidPath.android.kt",
+            "files": 16
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidCanvas.android.kt",
+            "files": 28
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidColor.android.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/graphics/AndroidGraphicsContext.android.kt",
+            "files": 25
+          }
+        ]
+      },
+      "supplements": [
+        {
+          "notice": "V",
+          "source": "commonMain/androidx/compose/ui/graphics/vector/FastFloatParser.kt",
+          "license": "Apache-2.0",
+          "references": [
+            "https://github.com/fastfloat/fast_float",
+            "https://github.com/lemire/fast_double_parser/"
+          ]
+        }
+      ]
+    },
+    {
+      "gav": "androidx.compose.ui:ui-graphics:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-graphics@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics/1.9.2/ui-graphics-1.9.2.pom",
+        "sha256": "3e902228e86679fca92a23cca6fcedc36abbf027eaa952132ac01563e5320b92",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-text-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-text-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.9.2/ui-text-android-1.9.2.pom",
+        "sha256": "9e6b0e9a1e54ed610e8b74e28e76453388e090dffb17d21e95f4b6400c45933f",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.9.2/ui-text-android-1.9.2.aar",
+        "gradleFile": "ui-text.aar",
+        "sha256": "c64f6ab1cc31fcc150d09fa6e9719de38047ce1ea42c3e5e9e1b756cb0fc3c04",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "lint.jar!/META-INF/androidx/compose/ui/ui-text-lint/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "proguard.txt",
+            "sha256": "9c905241a278012186ebb96ccf943db825b8cab029526bd0d54995be479aa7bc",
+            "notice": "H07"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.9.2/ui-text-android-1.9.2-sources.jar",
+        "sha256": "3e798b64144ddaa89b29b40c7d3b02dfed972e4337432ed309c2b8bf89a06bd3",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui-text/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/android/InlineClassUtils.android.kt",
+            "files": 8
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/JvmCharHelpers.android.kt",
+            "files": 18
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/AndroidParagraph.android.kt",
+            "files": 34
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/android/InternalPlatformTextApi.android.kt",
+            "files": 27
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/android/BoringLayoutFactory.android.kt",
+            "files": 12
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/android/CharSequenceCharacterIterator.android.kt",
+            "files": 48
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/font/PlatformFontVariationSettings.android.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/text/Html.android.kt",
+            "files": 13
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-text:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-text@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text/1.9.2/ui-text-1.9.2.pom",
+        "sha256": "5f645c7f075f6a7b3f736ba6b9704a78696f0cf5631ea1a65225c52f82cd5476",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-unit-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-unit-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.9.2/ui-unit-android-1.9.2.pom",
+        "sha256": "36734adbe73981db61234df5619617c85212fb64bb0e273f950b3edd39758a13",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.9.2/ui-unit-android-1.9.2.aar",
+        "gradleFile": "ui-unit.aar",
+        "sha256": "0c4aefe444ed373acb6958928ae36c416909881967126477dd8bb70845c5f08e",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "proguard.txt",
+            "sha256": "9c905241a278012186ebb96ccf943db825b8cab029526bd0d54995be479aa7bc",
+            "notice": "H07"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.9.2/ui-unit-android-1.9.2-sources.jar",
+        "sha256": "59140e3bd9540ff99f40c92874f54e5cfc92735c3c0a68acc7a01e0d0b07e525",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui-unit/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/unit/AndroidDensity.android.kt",
+            "files": 6
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/unit/Constraints.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/ui/unit/internal/JvmDefaultWithCompatibility.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/unit/FontScaling.android.kt",
+            "files": 7
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/unit/Dp.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-unit:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-unit@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit/1.9.2/ui-unit-1.9.2.pom",
+        "sha256": "85a7bfa7a1ca3bb15cfec0f8c9a92af17ae3c3d51f90d00e9b26bdb1eb1da10a",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-util-android:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-util-android@1.9.2?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.9.2/ui-util-android-1.9.2.pom",
+        "sha256": "abffafa29c9a22ae67174f2bc2cce6dc11b3d9fd9b2a89bffcb4a562087eeb4d",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.9.2/ui-util-android-1.9.2.aar",
+        "gradleFile": "ui-util.aar",
+        "sha256": "e1770640c59a0e2867a2e7fa4ce55cabd81362de6023ddc8e87982d9ba496e9e",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "proguard.txt",
+            "sha256": "9c905241a278012186ebb96ccf943db825b8cab029526bd0d54995be479aa7bc",
+            "notice": "H07"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.9.2/ui-util-android-1.9.2-sources.jar",
+        "sha256": "8a3779a18972952ce0834057c39bbe75c4d703c3a334fb687bc0fce81ab6b892",
+        "licenseEntries": [
+          "META-INF/androidx/compose/ui/ui-util/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/compose/ui/util/AndroidTrace.android.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/ExperimentalIndirectTouchTypeApi.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/compose/ui/util/InlineClassHelper.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "jvmMain/androidx/compose/ui/util/InlineClassHelper.jvm.kt",
+            "files": 2
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui-util:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui-util@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util/1.9.2/ui-util-1.9.2.pom",
+        "sha256": "af36dc5f75080b7b420c75713e4a6aa553b638d0e5fc9e70d1f573a7e95faec2",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.compose.ui:ui:1.9.2",
+      "purl": "pkg:maven/androidx.compose.ui/ui@1.9.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui/1.9.2/ui-1.9.2.pom",
+        "sha256": "e54dd6b992d545c0cdc2ecf737cf0075cc74960f7cdb969bf79af5ecaba1545e",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.concurrent:concurrent-futures:1.1.0",
+      "purl": "pkg:maven/androidx.concurrent/concurrent-futures@1.1.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.pom",
+        "sha256": "748a34eb5d13d19d187adecaea82667fded5f1b0b98a655e13ed2e4a8b3d8ae6",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.jar",
+        "gradleFile": "concurrent-futures-1.1.0.jar",
+        "sha256": "0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+        "sha256": "cc06fb6045a6c066f50e237a3c2126bc88c16d358a57b3612ba633c9f530b0a0",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/concurrent/futures/AbstractResolvableFuture.java",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.core:core-ktx:1.18.0",
+      "purl": "pkg:maven/androidx.core/core-ktx@1.18.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0.pom",
+        "sha256": "3a5e0009e06517627756b9203d9a8f055fda87b215a17b775bae568697854196",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0.aar",
+        "gradleFile": "core-ktx-1.18.0.aar",
+        "sha256": "c7c511e3df838fcbcb61ace36944de6bb7c10eb597be546974f001119939c85d",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/core/core-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0-sources.jar",
+        "sha256": "e6b9f543692cc8b0c2a1b1edbb16acf23dde1846e58bb431ac9066f73140221b",
+        "licenseEntries": [
+          "META-INF/androidx/core/core-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright (C) 2018 The Android Open Source Project",
+            "example": "androidx/core/content/ContentValues.kt",
+            "files": 26
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/core/os/OutcomeReceiver.kt",
+            "files": 4
+          },
+          {
+            "line": "Copyright (C) 2019 The Android Open Source Project",
+            "example": "androidx/core/graphics/Paint.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/core/text/Locale.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidx/core/animation/Animator.kt",
+            "files": 25
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidx/core/os/Parcel.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.core:core-viewtree:1.0.0",
+      "purl": "pkg:maven/androidx.core/core-viewtree@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0.pom",
+        "sha256": "d4f2ed1176fa8c5612b80f74c952a8799142a9ed36022a1a238fde5b140580d9",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0.aar",
+        "gradleFile": "core-viewtree-1.0.0.aar",
+        "sha256": "dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/core/core-viewtree/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-sources.jar",
+        "sha256": "7026f2086f667720c43d4ca6bc58ab016d122ae0a404ca94e5fef6a7090e0984",
+        "licenseEntries": [
+          "META-INF/androidx/core/core-viewtree/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidx/core/viewtree/ViewTree.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.core:core:1.18.0",
+      "purl": "pkg:maven/androidx.core/core@1.18.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.18.0/core-1.18.0.pom",
+        "sha256": "57d644ebb37d309ad959d740157d8e8424e273b9c672842e4f4c758edc6d30e7",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.18.0/core-1.18.0.aar",
+        "gradleFile": "core-1.18.0.aar",
+        "sha256": "311d83ac67d394076ec21d12ed2d10a44b59cb2929b7dce00e5a90a93842e37d",
+        "nestedArchives": [
+          "classes.jar",
+          "annotations.zip"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "c318047f6df1c1ba5effe02f49e854d33af76864fb1f03702e53fbc50deef9e5",
+            "notice": "H01"
+          },
+          {
+            "path": "aidl/android/support/v4/os/ResultReceiver.aidl",
+            "sha256": "098762d9cdc41220128094d66cde87779f2145f57407b9e4035bffa217d8a6ab",
+            "notice": "H09"
+          },
+          {
+            "path": "META-INF/androidx/core/core/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          },
+          {
+            "path": "res/drawable/ic_call_answer.xml",
+            "sha256": "5ac99856a9d18a8b8e5387280c1bf521f015cbd02224b2b8d2ac72dfc9d63c84",
+            "notice": "H08"
+          },
+          {
+            "path": "res/drawable/notification_icon_background.xml",
+            "sha256": "6d9b1e23b7be4bbb05469c3888a976594b06395aab43da6ee2cf2d2e547e41e5",
+            "notice": "H03"
+          },
+          {
+            "path": "res/drawable/notification_bg.xml",
+            "sha256": "8b6594750e9e26b708b3c82695ac713052a73472030acb646c4557abba2a0833",
+            "notice": "H03"
+          },
+          {
+            "path": "res/drawable/ic_call_answer_low.xml",
+            "sha256": "b92b1e004cfb7ea3f4fddf74a1d5a37b46c09272544bafaf158220d9c1838db9",
+            "notice": "H08"
+          },
+          {
+            "path": "res/drawable/ic_call_answer_video_low.xml",
+            "sha256": "91b213aa2dbb264958df5da07065c17505ff10d2e3d5ca9db4f17f457ed16c89",
+            "notice": "H08"
+          },
+          {
+            "path": "res/drawable/notification_action_background.xml",
+            "sha256": "60ce94fe1af957ae8c1fbe09ad4d5af12f3c66ffc5152c9b8900bc47bebe5170",
+            "notice": "H04"
+          },
+          {
+            "path": "res/drawable/notification_tile_bg.xml",
+            "sha256": "7a74142e179dadb058242221df7393aaf6d18509350f2b6da386086ab460e72b",
+            "notice": "H03"
+          },
+          {
+            "path": "res/drawable/ic_call_answer_video.xml",
+            "sha256": "d6e9302c261cbcd0237144ba9cc18fa883dbdcbd84efd73b77675adb7cf59ed9",
+            "notice": "H08"
+          },
+          {
+            "path": "res/drawable/notification_bg_low.xml",
+            "sha256": "db22a0f7e3b0d6f27f9cfe91d25fc35693bb5b67ddeedd7f9fc60f964ea46d45",
+            "notice": "H03"
+          },
+          {
+            "path": "res/drawable/ic_call_decline_low.xml",
+            "sha256": "6aa0015ce9c35e85c95ec011017cf7a6507a893b47d401ba3815e05c5fb824f2",
+            "notice": "H08"
+          },
+          {
+            "path": "res/drawable/ic_call_decline.xml",
+            "sha256": "59c7ddc5ff7b7745bc62e7f71b06e0c89c97c2e3faa2b0c28d3f3bb9aca3c424",
+            "notice": "H08"
+          },
+          {
+            "path": "res/layout/notification_action_tombstone.xml",
+            "sha256": "e77dab13bd7623206f9bfa477fe4255fcbd6417afb3671f2533e1e0023542267",
+            "notice": "H03"
+          },
+          {
+            "path": "res/layout/notification_template_part_time.xml",
+            "sha256": "bb7044eff34763f6f348610b3c93cf58b7867278c6e66d006404b3f0c7a7c654",
+            "notice": "H02"
+          },
+          {
+            "path": "res/layout/ime_base_split_test_activity.xml",
+            "sha256": "1295eeb2b2f37b484f09ddc23bcc67153808b0ce4b881af51036d96578ed74d0",
+            "notice": "H15"
+          },
+          {
+            "path": "res/layout/notification_action.xml",
+            "sha256": "19e2b1e26a36b8dc86b68a9b0f0833f8d2aee26549a090d573ba363622bd8338",
+            "notice": "H03"
+          },
+          {
+            "path": "res/layout/ime_secondary_split_test_activity.xml",
+            "sha256": "1867dffa5f65e287cc4d8e3c04961c51d2b44efa2f2ac25424119e8c3ca8ca25",
+            "notice": "H15"
+          },
+          {
+            "path": "res/layout/notification_template_icon_group.xml",
+            "sha256": "daaedda7effb5d35f144fdebb97d2ac0b5cb2060a0c612bfc60f768be6fdb5a1",
+            "notice": "H04"
+          },
+          {
+            "path": "res/layout/notification_template_custom_big.xml",
+            "sha256": "a5a0fbeaf5acca6a6f9f1c4807c75aeb4f0d94bf4a0690eae3350663ac265e34",
+            "notice": "H03"
+          },
+          {
+            "path": "res/layout/notification_template_part_chronometer.xml",
+            "sha256": "8fe062d357f4b61d9bf8834dc84b0d62bc7b30a6ada39778dbb3fd4e14796f81",
+            "notice": "H02"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.18.0/core-1.18.0-sources.jar",
+        "sha256": "986522d59cd0b6b01b67c43ccd5bad9d36368372aeac35003b16942e37a88f4c",
+        "licenseEntries": [
+          "META-INF/androidx/core/core/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright (C) 2024 The Android Open Source Project",
+            "example": "androidx/core/os/OutcomeReceiverCompat.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidx/core/app/ActivityRecreator.java",
+            "files": 12
+          },
+          {
+            "line": "Copyright (C) 2023 The Android Open Source Project",
+            "example": "androidx/core/text/method/LinkMovementMethodCompat.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2012 The Android Open Source Project",
+            "example": "androidx/core/app/ActivityOptionsCompat.java",
+            "files": 11
+          },
+          {
+            "line": "Copyright (C) 2013 The Android Open Source Project",
+            "example": "androidx/core/content/ContentResolverCompat.java",
+            "files": 20
+          },
+          {
+            "line": "Copyright (C) 2009 The Android Open Source Project",
+            "example": "androidx/core/util/AtomicFile.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidx/core/app/OnPictureInPictureUiStateChangedProvider.kt",
+            "files": 16
+          },
+          {
+            "line": "Copyright (C) 2021 The Android Open Source Project",
+            "example": "androidx/core/widget/CheckedTextViewCompat.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2022 The Android Open Source Project",
+            "example": "androidx/core/app/PendingIntentCompat.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidx/core/app/AppLocalesStorageHelper.java",
+            "files": 15
+          },
+          {
+            "line": "Copyright (C) 2018 The Android Open Source Project",
+            "example": "androidx/core/app/DialogCompat.java",
+            "files": 6
+          },
+          {
+            "line": "Copyright (C) 2011 The Android Open Source Project",
+            "example": "androidx/core/accessibilityservice/AccessibilityServiceInfoCompat.java",
+            "files": 19
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidx/core/app/FrameMetricsAggregator.java",
+            "files": 27
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/core/app/LocaleManagerCompat.java",
+            "files": 6
+          },
+          {
+            "line": "Copyright (C) 2014 The Android Open Source Project",
+            "example": "androidx/core/app/ActivityManagerCompat.java",
+            "files": 11
+          },
+          {
+            "line": "Copyright 2017 The Android Open Source Project",
+            "example": "androidx/core/graphics/TypefaceCompatApi28Impl.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "android/support/v4/os/ResultReceiver.java",
+            "files": 65
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidx/core/app/NotificationChannelCompat.java",
+            "files": 14
+          },
+          {
+            "line": "Copyright (C) 2016 The Android Open Source Project",
+            "example": "androidx/core/app/AlarmManagerCompat.java",
+            "files": 16
+          },
+          {
+            "line": "Copyright 2015 The Android Open Source Project",
+            "example": "androidx/core/graphics/ColorUtils.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2015 The Android Open Source Project",
+            "example": "androidx/core/app/AppOpsManagerCompat.java",
+            "files": 19
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidx/core/os/Profiling.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/core/app/OnMultiWindowModeChangedProvider.kt",
+            "files": 33
+          },
+          {
+            "line": "Copyright (C) 2019 The Android Open Source Project",
+            "example": "androidx/core/graphics/BlendModeCompat.java",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "purl": "pkg:maven/androidx.customview/customview-poolingcontainer@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0.pom",
+        "sha256": "9fa62196c4c4e79b6a58dbb38a8c022bef8db21989d7dae2da0f6f5b66289a9c",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0.aar",
+        "gradleFile": "customview-poolingcontainer-1.0.0.aar",
+        "sha256": "3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "cd5db82b548d07738851db19e875d249e04252f3da93c3ebbfe9852cbe20af5a",
+            "notice": "H14"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-sources.jar",
+        "sha256": "0715571baa86e8f7683fcc1d59fe2881c5e8603af9ff212c82423ae098d34c62",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/customview/poolingcontainer/PoolingContainer.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.emoji2:emoji2:1.4.0",
+      "purl": "pkg:maven/androidx.emoji2/emoji2@1.4.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0.pom",
+        "sha256": "1f67221484f7d1260eb6e2b490cd4e7046bf5cb536276d79f972ad3f198b474d",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0.aar",
+        "gradleFile": "emoji2-1.4.0.aar",
+        "sha256": "433febd3434a45667176c76a64f3f205ca6335a6b544c5b5d57f25a38a375242",
+        "nestedArchives": [
+          "libs/repackaged.jar",
+          "classes.jar",
+          "annotations.zip"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "306a36b5bd18a84dde3c27c5e66835f06b2a8b3af352f1682411c096b1ed6d0b",
+            "notice": "H14"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0-sources.jar",
+        "sha256": "5db44eec9cee653ba403f0e88a02ce41ab6301a0b7dd7cb35fc32f9747f2228b",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/emoji2/text/DefaultGlyphChecker.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/emoji2/text/ConcurrencyHelpers.java",
+            "files": 14
+          }
+        ]
+      },
+      "supplements": [
+        {
+          "notice": "F",
+          "license": "Apache-2.0",
+          "path": "libs/repackaged.jar",
+          "flatBuffersCompatibilityMarker": "FLATBUFFERS_1_12_0",
+          "referenceOnly": [
+            {
+              "url": "https://raw.githubusercontent.com/google/flatbuffers/v1.12.0/LICENSE.txt",
+              "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/google/flatbuffers/v1.12.0/java/com/google/flatbuffers/Constants.java",
+              "sha256": "d6cac7f09abea9b017e7109bbbc062b26cdb8c436ff250464a50a74f103619bc"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/google/flatbuffers/v1.12.0/java/com/google/flatbuffers/Table.java",
+              "sha256": "a1ea7205973cbc57d3bdd54e99019179c03a3df307cb1a99f74046435ba3773e"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/google/flatbuffers/v1.12.0/java/com/google/flatbuffers/Utf8.java",
+              "sha256": "b4aa3e90078c0a880012fe5a5e2302289f59e25ff3f5f21c20afa444ba1d163e"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/google/flatbuffers/v1.12.0/java/com/google/flatbuffers/FlatBufferBuilder.java",
+              "sha256": "c6bea350deda012552350a1cebf0d0bbcf54ae743978b28f0dfde9e98d49c923"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gav": "androidx.graphics:graphics-path:1.0.1",
+      "purl": "pkg:maven/androidx.graphics/graphics-path@1.0.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1.pom",
+        "sha256": "866fb357c7146f5f7678ad44e4bc6c2823d568defce1ed2805bb6c899606b228",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1.aar",
+        "gradleFile": "graphics-path-1.0.1.aar",
+        "sha256": "8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [
+          "jni/x86_64/libandroidx.graphics.path.so",
+          "jni/arm64-v8a/libandroidx.graphics.path.so",
+          "jni/armeabi-v7a/libandroidx.graphics.path.so",
+          "jni/x86/libandroidx.graphics.path.so"
+        ],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1-sources.jar",
+        "sha256": "9f1b5995b9577a8876525c3411ebb2a49f9ef0e875f6aec3059e807596dc6ca6",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/graphics/path/ConicConverter.kt",
+            "files": 4
+          }
+        ]
+      },
+      "supplements": [
+        {
+          "notice": "G",
+          "origin": "https://developer.android.com/jetpack/androidx/releases/graphics#graphics-path-1.0.1",
+          "nativeSource": [
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/CMakeLists.txt?format=TEXT",
+              "sha256": "87a8967586e828d2b1cc6c5745d09f30466036bffbcd780b378c75239d90b173",
+              "copyright": []
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/Conic.cpp?format=TEXT",
+              "sha256": "49b3da93aa43480cf9cd481590be48705cb9340c52e5d09635efbd0ece07be83",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project",
+                "Copyright (C) 2006 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/Conic.h?format=TEXT",
+              "sha256": "cd315ad7c8d030c72e96893e9a0feec463d72d2066209a203dedcf0925398a6f",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/Path.h?format=TEXT",
+              "sha256": "4ee841338063d8c6f71ff4c655ecf52559f6c6df9af79835388dae1ebcd8b982",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/PathIterator.cpp?format=TEXT",
+              "sha256": "3705946b43bf894e013f46ccc940f9923f43285340f8fc2128f95c59238ec7f8",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/PathIterator.h?format=TEXT",
+              "sha256": "a16e99b0273fb7205607eb0cf51fc7be518a55f3446a304f92ecab353e77be6f",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/libandroidx.graphics.path.map?format=TEXT",
+              "sha256": "bc338abd36eeb27059572903ad167cf4231a36ca92be4eae3574501aa83f0d8c",
+              "copyright": []
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/pathway.cpp?format=TEXT",
+              "sha256": "4be68d6fdb6376e95560f7c49a79aa0cd97218d758cf11ea3230ac9124485800",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/scalar.h?format=TEXT",
+              "sha256": "b1d2bba80a4c9272d84473b6f09f700972b016f7579842d3a87bdbbdb2af1edc",
+              "copyright": [
+                "Copyright 2022 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/math/TVecHelpers.h?format=TEXT",
+              "sha256": "1b0d6b06c5bbd6b438f9d8440ac78cf93fb8a713761badc59a4412b6457c1014",
+              "copyright": [
+                "Copyright 2013 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/math/compiler.h?format=TEXT",
+              "sha256": "d53e85383580e5dbf81cbcb24426b0fe1bf419b4837540242dbdca3f1df4cf66",
+              "copyright": [
+                "Copyright (C) 2017 The Android Open Source Project"
+              ]
+            },
+            {
+              "url": "https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path/src/main/cpp/math/vec2.h?format=TEXT",
+              "sha256": "09e1a8eb3f8fdf9c1071500f1a4933f67caeb6d0f765d5c44ba968370de9fcb1",
+              "copyright": [
+                "Copyright 2013 The Android Open Source Project"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gav": "androidx.interpolator:interpolator:1.0.0",
+      "purl": "pkg:maven/androidx.interpolator/interpolator@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.pom",
+        "sha256": "0ddc07cc39699f48ecd9ec894b5830c0f09e22e82959294edf37217224c88b7b",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0.aar",
+        "gradleFile": "interpolator-1.0.0.aar",
+        "sha256": "33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "51a222181da047bd59cbc6c97e1daa6e60479ec72f7f76f44148667afb04e7ed",
+            "notice": "H01"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar",
+        "sha256": "fa13ada71fe7bd9461f622f418e7c16a18e85da7708fb505c75229a9b8830345",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/interpolator/view/animation/FastOutLinearInInterpolator.java",
+            "files": 4
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-common-java8:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-common-java8@2.9.4",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.9.4/lifecycle-common-java8-2.9.4.pom",
+        "sha256": "f7a0077f2b20312c30ea74c9fe77626fbe2ad09bb48922851cde20bcd1a33266",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.9.4/lifecycle-common-java8-2.9.4.jar",
+        "gradleFile": "lifecycle-common-java8-2.9.4.jar",
+        "sha256": "497dd84de9f2fd46324f25f9a3af032d3a23d087e87af515c4b19435f6d6a651",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.9.4/lifecycle-common-java8-2.9.4-sources.jar",
+        "sha256": "895e71679cd319db8140664d650af6695b0530f5896be9b8ecccd24cc4f6674f",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-common-jvm:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-common-jvm@2.9.4",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.9.4/lifecycle-common-jvm-2.9.4.pom",
+        "sha256": "31735e9953aaeeab4e07fcffa4c6ab3519f90b331c4b1da8173df911607d3906",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.9.4/lifecycle-common-jvm-2.9.4.jar",
+        "gradleFile": "lifecycle-common-jvm-2.9.4.jar",
+        "sha256": "37d89b2101f074ac6c260917dabb185607645ee200aa3018c7c5bde70edcf184",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.9.4/lifecycle-common-jvm-2.9.4-sources.jar",
+        "sha256": "5764b2618dfb88b98668e5e84bec8e5af0e0c168d714687a0a3b3591f669846c",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "jvmMain/androidx/lifecycle/DispatchQueue.jvm.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/LifecycleEventObserver.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "jvmMain/androidx/lifecycle/CompositeGeneratedAdaptersObserver.jvm.kt",
+            "files": 16
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-common:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-common@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.9.4/lifecycle-common-2.9.4.pom",
+        "sha256": "0e3a0c8798d26f49238550a3dc4d6bd465d49b82bcb759ca3c463a31600e721c",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-livedata-core:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-livedata-core@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.9.4/lifecycle-livedata-core-2.9.4.pom",
+        "sha256": "cec1161148e3f6c4b7d513aa989729e84a8ee9471f0c47c03478b3fb3c49ea21",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.9.4/lifecycle-livedata-core-2.9.4.aar",
+        "gradleFile": "lifecycle-livedata-core-2.9.4.aar",
+        "sha256": "ea866f0c379d1f92837994010ab5ac0a5d5499dbab521efc71b3bc2b497d6ba4",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "285ecc8af4dfd72f737ece50d74f9ea03a6d0e57fec63c49eb2cf7c3aab7f635",
+            "notice": "H10"
+          },
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.9.4/lifecycle-livedata-core-2.9.4-sources.jar",
+        "sha256": "c01b92cdc3d62ca3621ab3ffa98346253c4f6ccfa855bb57d53b654241a01a82",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/lifecycle/LiveData.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidx/lifecycle/LiveData.java",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-process:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-process@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.9.4/lifecycle-process-2.9.4.pom",
+        "sha256": "5eac5a0a27138477f40f0aa0e749cd07fbf5580d4a9adc6d2d59db64cac49b10",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.9.4/lifecycle-process-2.9.4.aar",
+        "gradleFile": "lifecycle-process-2.9.4.aar",
+        "sha256": "4784b8d083c211e076d9115bfa1737f7e0f62b553e801cf50caa4400e34a95d6",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "0117e93d8e5a40e9e786bed2385cda44356d25fe3e8e4765d34096191fa55c3e",
+            "notice": "H11"
+          },
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.9.4/lifecycle-process-2.9.4-sources.jar",
+        "sha256": "3591d371c62f87ff407b3bc303689b33e1fd813aa5a799d02abbec92b8a4f2b0",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/lifecycle/ProcessLifecycleInitializer.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidx/lifecycle/EmptyActivityLifecycleCallbacks.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime-android:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime-android@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.9.4/lifecycle-runtime-android-2.9.4.pom",
+        "sha256": "271e54009fdf3a2cd5ab414e8a09e6af4251b63d484a42c530ab868974a5ea1f",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.9.4/lifecycle-runtime-android-2.9.4.aar",
+        "gradleFile": "lifecycle-runtime-release.aar",
+        "sha256": "86f16a1330eb23600ba90d0334b3e1db38d3a30c8b1efcd92ca21aa85afa8173",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "d187bf2432c566c7284b981c86d69d3a48f4ac263f35996c4a7b39de59cdbadc",
+            "notice": "H12"
+          },
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.9.4/lifecycle-runtime-android-2.9.4-sources.jar",
+        "sha256": "df2a5880a320144ece50e794a75fa45a87802d92a033fd3d283503c07a718b67",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/FlowExt.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/WithLifecycleState.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/View.android.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright (C) 2024 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/LifecycleRegistry.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/ReportFragment.android.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/LifecycleRegistry.android.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime-compose-android@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.9.4/lifecycle-runtime-compose-android-2.9.4.pom",
+        "sha256": "a7a073c7db10974627ba883f648a34fe8053f50c294d9192e183c901daea8c65",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.9.4/lifecycle-runtime-compose-android-2.9.4.aar",
+        "gradleFile": "lifecycle-runtime-compose-release.aar",
+        "sha256": "b6803f906a89fd85c77df343dd4aeeb349125ca79e12d55d68d4cf42f42231f6",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.9.4/lifecycle-runtime-compose-android-2.9.4-sources.jar",
+        "sha256": "60f77ad98798c212db32fc534e3e481f7f517b002ab293a31ba36f749dc7e8d1",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/compose/LifecycleEffect.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/compose/FlowExt.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/compose/LocalLifecycleOwner.android.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime-compose:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime-compose@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose/2.9.4/lifecycle-runtime-compose-2.9.4.pom",
+        "sha256": "0ef3fb28f89b80b90c78ad6ba345164d5590889ee3459b027f26695936291575",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime-ktx-android@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.9.4/lifecycle-runtime-ktx-android-2.9.4.pom",
+        "sha256": "78aace79fbced8eb8c17e0b02b2d55be9906fbdda053e6a617ee6e595fcace14",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.9.4/lifecycle-runtime-ktx-android-2.9.4.aar",
+        "gradleFile": "lifecycle-runtime-ktx.aar",
+        "sha256": "970199c9ed1ac13d620aa8de7f8abbc28ce80653c3ce328d0ac2f15272b56e1b",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.9.4/lifecycle-runtime-ktx-android-2.9.4-sources.jar",
+        "sha256": "c5df5b7bfa9c6d61ef14047bd9de207db688188c0d5d7b5f5c4ad6613806b1fc",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime-ktx:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime-ktx@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx/2.9.4/lifecycle-runtime-ktx-2.9.4.pom",
+        "sha256": "0af68ccd282a3f98d832f391b6655098d476f19d91f40f909d3c695814a11cab",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-runtime:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-runtime@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.9.4/lifecycle-runtime-2.9.4.pom",
+        "sha256": "d617a519ddb36a308213f5b9af99163b0a3a3739ce0381b6c8d0fa6814613a08",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-viewmodel-android:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-viewmodel-android@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.9.4/lifecycle-viewmodel-android-2.9.4.pom",
+        "sha256": "9660b5a2d80ffe0f0e5b4f993b581d15972a8c14aae51784b6097bc97be0379e",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.9.4/lifecycle-viewmodel-android-2.9.4.aar",
+        "gradleFile": "lifecycle-viewmodel-release.aar",
+        "sha256": "4b236b2e504db5ca5d09334fef05aa8cdc31ee35a433c3aa4d0420efa9613332",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "b3a87c75dc3ecc1452cb222ba40d965981cd6c4ec1ad4035f33f13b9008f3c64",
+            "notice": "H10"
+          },
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.9.4/lifecycle-viewmodel-android-2.9.4-sources.jar",
+        "sha256": "7fc71221f470885593b974fe086e5b14ee24669a94c010254de1c64fb4c2218d",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2023 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/ViewTreeViewModel.android.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2017 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/ViewModel.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/viewmodel/CreationExtras.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/ViewTreeViewModelStoreOwner.android.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/HasDefaultViewModelProviderFactory.android.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2024 The Android Open Source Project",
+            "example": "jvmMain/androidx/lifecycle/ViewModel.jvm.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright (C) 2017 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/AndroidViewModel.android.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "jvmMain/androidx/lifecycle/viewmodel/internal/CanonicalName.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/ViewModelProvider.android.kt",
+            "files": 15
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-viewmodel-ktx@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.9.4/lifecycle-viewmodel-ktx-2.9.4.pom",
+        "sha256": "0ccd0e9d361ad69b6a7253ab4ed2124a3bd4fbf9b338e36c1431b3c5ee7bc794",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.9.4/lifecycle-viewmodel-ktx-2.9.4.aar",
+        "gradleFile": "lifecycle-viewmodel-ktx-2.9.4.aar",
+        "sha256": "b7d58bb86bb8e2ccc607d1f8570e714810f7cfb3feba37d375ff1646383435a1",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.9.4/lifecycle-viewmodel-ktx-2.9.4-sources.jar",
+        "sha256": "f15c9fbd9ade832f04d2deed9cdc1732697e63b8c34ffae0ada712197abcc6ec",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-viewmodel-savedstate-android@2.9.4?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.9.4/lifecycle-viewmodel-savedstate-android-2.9.4.pom",
+        "sha256": "34ab8491e6b631123ce5f7f0ae06dfa238c211dcf3e71033ed61656f9d47718c",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.9.4/lifecycle-viewmodel-savedstate-android-2.9.4.aar",
+        "gradleFile": "lifecycle-viewmodel-savedstate-release.aar",
+        "sha256": "079441c43fa3ff8ea7a02df3b12eec483c3e57583f832cfaff663750527c1421",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "9fc7bad6f58ab80b65ca6e99086808fb31022fe3870db4784c6ac15680910d4a",
+            "notice": "H11"
+          },
+          {
+            "path": "META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.9.4/lifecycle-viewmodel-savedstate-android-2.9.4-sources.jar",
+        "sha256": "743019a7d172beaa5823675df52affcef66ccc4ef8716e4494fd46bf5a315a13",
+        "licenseEntries": [
+          "META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "commonMain/androidx/lifecycle/SavedStateHandleController.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/LegacySavedStateHandleController.android.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "jvmMain/androidx/lifecycle/internal/CanonicalName.jvm.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/internal/SavedStateHandleImpl.android.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidMain/androidx/lifecycle/AbstractSavedStateViewModelFactory.android.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-viewmodel-savedstate@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.9.4/lifecycle-viewmodel-savedstate-2.9.4.pom",
+        "sha256": "6912b55c745c579ec6fcbeb0065d5a17d8b5f06dd0a58788037d41e40db50202",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.lifecycle:lifecycle-viewmodel:2.9.4",
+      "purl": "pkg:maven/androidx.lifecycle/lifecycle-viewmodel@2.9.4",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.9.4/lifecycle-viewmodel-2.9.4.pom",
+        "sha256": "054db6f92d9230103b3aca8b0dabcc0d63de26e440ff98eb5b19a2555d3eb037",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.navigationevent:navigationevent-android:1.0.0",
+      "purl": "pkg:maven/androidx.navigationevent/navigationevent-android@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0.pom",
+        "sha256": "5cabbb40f3fba11166576a839acf4eb6db59ab5e5ebcb16361d41f8bec805b50",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0.aar",
+        "gradleFile": "navigationevent.aar",
+        "sha256": "cda4bb83d1c892a208732e99c2d59e4f247ab5c23a1d2524fc004db2e4e9a780",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/navigationevent/navigationevent/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0-sources.jar",
+        "sha256": "1771b427dc8974d4dc07975ddb52b611cd0d5bd8115de6e49a6fa8762e0f13a1",
+        "licenseEntries": [
+          "META-INF/androidx/navigationevent/navigationevent/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/navigationevent/NavigationEvent.android.kt",
+            "files": 16
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.navigationevent:navigationevent-compose-android:1.0.0",
+      "purl": "pkg:maven/androidx.navigationevent/navigationevent-compose-android@1.0.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0.pom",
+        "sha256": "6a3b7e989b18ab25274dbd0531dcc4d66e4efb8de4985daff539d5131285bff8",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0.aar",
+        "gradleFile": "navigationevent-compose.aar",
+        "sha256": "5cee018dbe130b538d2c43cc6f383a109a98f19ba9c8d7a6dda8ca90a2034671",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/navigationevent/navigationevent-compose/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0-sources.jar",
+        "sha256": "0781754e368262504f08e63eabcf580e58cb73f6126c9484f64da6a1e0d1cfcf",
+        "licenseEntries": [
+          "META-INF/androidx/navigationevent/navigationevent-compose/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/navigationevent/compose/LocalNavigationEventDispatcherOwner.android.kt",
+            "files": 6
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.navigationevent:navigationevent-compose:1.0.0",
+      "purl": "pkg:maven/androidx.navigationevent/navigationevent-compose@1.0.0",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose/1.0.0/navigationevent-compose-1.0.0.pom",
+        "sha256": "58899c64fefa0768066621c8994385182c52a0848a78c882705f5e7dabd98471",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.navigationevent:navigationevent:1.0.0",
+      "purl": "pkg:maven/androidx.navigationevent/navigationevent@1.0.0",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent/1.0.0/navigationevent-1.0.0.pom",
+        "sha256": "de7fae42b4234f6fedc7762510bcb5db9860187be56f3bfec34b73db6e4a22a2",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.profileinstaller:profileinstaller:1.4.0",
+      "purl": "pkg:maven/androidx.profileinstaller/profileinstaller@1.4.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0.pom",
+        "sha256": "d5fe39981a3b4b7c39585130da0bfc93835054c834a438d3e63e065e5f78be55",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0.aar",
+        "gradleFile": "profileinstaller-1.4.0.aar",
+        "sha256": "d502141fcce902430f62b674c32aecd0f75262e7ee2cd15c74adb617cd13130a",
+        "nestedArchives": [
+          "classes.jar",
+          "annotations.zip"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "2ebc2ff1ae0b1304a14c3d0e0e36a1460966c465b63de7244838168d138ef90d",
+            "notice": "H14"
+          },
+          {
+            "path": "META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0-sources.jar",
+        "sha256": "7b8637080b47188656fd54dab66e9270334242d277d2a8e3c46691c3afa152a0",
+        "licenseEntries": [
+          "META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright (C) 2021 The Android Open Source Project",
+            "example": "androidx/profileinstaller/package-info.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2022 The Android Open Source Project",
+            "example": "androidx/profileinstaller/BenchmarkOperation.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2021 The Android Open Source Project",
+            "example": "androidx/profileinstaller/DeviceProfileWriter.java",
+            "files": 10
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.savedstate:savedstate-android:1.3.3",
+      "purl": "pkg:maven/androidx.savedstate/savedstate-android@1.3.3?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.3.3/savedstate-android-1.3.3.pom",
+        "sha256": "9e189794e85c89b99a0980eca1b08dce70477786b496cea239d8ff161e50803b",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.3.3/savedstate-android-1.3.3.aar",
+        "gradleFile": "savedstate-release.aar",
+        "sha256": "3d40baf742e6bdc90ada4650502e1d08c55cb5d8c045870d2c7c6d89f237d064",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "40572b3370c1c455238c321f2e138e5025e17d25a061640002e7d1691873658b",
+            "notice": "H11"
+          },
+          {
+            "path": "proguard.txt",
+            "sha256": "145596e57c40d73bd5501bf7870e608c30e5633bd1a2d0780383708d3d70c2fa",
+            "notice": "H06"
+          },
+          {
+            "path": "META-INF/androidx/savedstate/savedstate/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.3.3/savedstate-android-1.3.3-sources.jar",
+        "sha256": "6749d720e67c3bcfef3380ba4b98ccafb6a9a57d9298d8abaa17242351a53224",
+        "licenseEntries": [
+          "META-INF/androidx/savedstate/savedstate/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2019 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/Recreator.android.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/serialization/SavedStateConfig.android.kt",
+            "files": 8
+          },
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/View.android.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/SavedState.android.kt",
+            "files": 18
+          },
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/SavedStateRegistryController.android.kt",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.savedstate:savedstate-compose-android:1.3.3",
+      "purl": "pkg:maven/androidx.savedstate/savedstate-compose-android@1.3.3?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.3.3/savedstate-compose-android-1.3.3.pom",
+        "sha256": "a7a5f94c271b3c24f767f2b0d5f416dbe19f80b801aae8033d6ff492d04da0da",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.3.3/savedstate-compose-android-1.3.3.aar",
+        "gradleFile": "savedstate-compose.aar",
+        "sha256": "ec3c09338a005136697824e8ca52ebb4a51b055258e670d4bd2e1f992e32945e",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.3.3/savedstate-compose-android-1.3.3-sources.jar",
+        "sha256": "e5e73c5468cb23da524156e64051417342e21c9bcfdefc1ae3a939a54c7ad5f5",
+        "licenseEntries": [
+          "META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt"
+        ],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2024 The Android Open Source Project",
+            "example": "androidMain/androidx/savedstate/compose/LocalSavedStateRegistryOwner.android.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2025 The Android Open Source Project",
+            "example": "commonMain/androidx/savedstate/compose/serialization/serializers/MutableStateSerializer.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.savedstate:savedstate-compose:1.3.3",
+      "purl": "pkg:maven/androidx.savedstate/savedstate-compose@1.3.3",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose/1.3.3/savedstate-compose-1.3.3.pom",
+        "sha256": "e3f64745d3fdd4a0494305f543445b5b98983a748b0e724c22e3242ad019cbe2",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.savedstate:savedstate-ktx:1.3.3",
+      "purl": "pkg:maven/androidx.savedstate/savedstate-ktx@1.3.3?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.3.3/savedstate-ktx-1.3.3.pom",
+        "sha256": "25aeb6cc876ed5bb12ed093f3ee2719e88f2a1a062a7f8e9876f9c5c1f79c84a",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.3.3/savedstate-ktx-1.3.3.aar",
+        "gradleFile": "savedstate-ktx-1.3.3.aar",
+        "sha256": "c4df27ba3fef3674da4c5cae64f43ff251f8f9b7507c6597e95a5b7f64860c6c",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt",
+            "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+            "notice": "A"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.3.3/savedstate-ktx-1.3.3-sources.jar",
+        "sha256": "b1e8d78600a68fb3c0029793146ac07ea0335819f813554e85c568caa35cb5e4",
+        "licenseEntries": [
+          "META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt"
+        ],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "androidx.savedstate:savedstate:1.3.3",
+      "purl": "pkg:maven/androidx.savedstate/savedstate@1.3.3",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.3.3/savedstate-1.3.3.pom",
+        "sha256": "6abc531851b1d9b406f6db9774c296353e6b14dd2817ad181463eec7ffe33b64",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.startup:startup-runtime:1.1.1",
+      "purl": "pkg:maven/androidx.startup/startup-runtime@1.1.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.pom",
+        "sha256": "f4114b5c6859bb1bc3caf281cb6d6f25998fa7f7292c64ceaea74a93210e746b",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1.aar",
+        "gradleFile": "startup-runtime-1.1.1.aar",
+        "sha256": "e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3",
+        "nestedArchives": [
+          "classes.jar",
+          "lint.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "9d930697094678f96c09b7508dcf163bbbcf7103afb8f60db7a1a1fbf282e034",
+            "notice": "H07"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+        "sha256": "53e03bc065b26b2227b5fdca6776cbfa0d1a69afb8f3c1e96c1743fa54320196",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidx/startup/AppInitializer.java",
+            "files": 5
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.tracing:tracing:1.2.0",
+      "purl": "pkg:maven/androidx.tracing/tracing@1.2.0?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0.pom",
+        "sha256": "f34bec4eb58871d31002901377108aaa1ebfe77fa6d882b8b86200b158e26ea1",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0.aar",
+        "gradleFile": "tracing-1.2.0.aar",
+        "sha256": "6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "4a17e592043c0d15f07aabe5a9eb7c2564a3cc2f43581151fe740e6f24ac3f84",
+            "notice": "H07"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar",
+        "sha256": "3daf3a210e213f1675e6ea9ae2a9c0b9c837b42805835b65d999eca58fbddc90",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2020 The Android Open Source Project",
+            "example": "androidx/tracing/Trace.java",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "purl": "pkg:maven/androidx.versionedparcelable/versionedparcelable@1.1.1?type=aar",
+      "kind": "aar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.pom",
+        "sha256": "5f51e65873ca612de3838fa90d2ee95b8d040efd31b9c390a19bf94d615cdb2f",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1.aar",
+        "gradleFile": "versionedparcelable-1.1.1.aar",
+        "sha256": "57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4",
+        "nestedArchives": [
+          "classes.jar"
+        ],
+        "nativeLibraries": [],
+        "notices": [
+          {
+            "path": "AndroidManifest.xml",
+            "sha256": "71da3e3c0bc0f6e1799d38924ba918e54aebb5684aa33b8b379a726ea4e5e5bc",
+            "notice": "H05"
+          }
+        ]
+      },
+      "sourceJar": {
+        "url": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+        "sha256": "135016af471acf4cd9583d36ceb779710c6b46812ccaaef7c526d5d60eae6b0b",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018 The Android Open Source Project",
+            "example": "androidx/versionedparcelable/CustomVersionedParcelable.java",
+            "files": 10
+          }
+        ]
+      }
+    },
+    {
+      "gav": "com.google.guava:listenablefuture:1.0",
+      "purl": "pkg:maven/com.google.guava/listenablefuture@1.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.pom",
+        "sha256": "53873caf26bc1ed8a567ea6c939ab2aaa3f47a5e32d5cade95ddf5080d23238a",
+        "origin": "gradle-cache",
+        "declaredLicenses": [],
+        "inheritedFrom": {
+          "gav": "com.google.guava:guava-parent:26.0-android",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom",
+          "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04",
+          "origin": "gradle-cache",
+          "declaredLicenses": [
+            {
+              "name": "The Apache Software License, Version 2.0",
+              "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+            }
+          ]
+        }
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0.jar",
+        "gradleFile": "listenablefuture-1.0.jar",
+        "sha256": "e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar",
+        "sha256": "3d1bd8d4a39b293612a40e547ec51d9ce34fa638d7adeae83871cdbe2923b161",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright (C) 2007 The Guava Authors",
+            "example": "com/google/common/util/concurrent/ListenableFuture.java",
+            "files": 1
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlin:kotlin-stdlib-common:2.2.10",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@2.2.10",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/2.2.10/kotlin-stdlib-common-2.2.10.pom",
+        "sha256": "e199b04f736f0c7334ed5deb737899233442b36238a59310790b216b6934c067",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlin:kotlin-stdlib:2.2.10",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@2.2.10",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.10/kotlin-stdlib-2.2.10.pom",
+        "sha256": "454ba507a3d36b4ac253df6df96f8739bd26ea19df3f332b10b13f2c5715f787",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.10/kotlin-stdlib-2.2.10.jar",
+        "gradleFile": "kotlin-stdlib-2.2.10.jar",
+        "sha256": "9c67cc79efd6b9215b49d2a4308f5f3433537376c7c88e89bdd6729bd096e61a",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.10/kotlin-stdlib-2.2.10-sources.jar",
+        "sha256": "2983f21e626325f256bc4443c7fe45a83912bba077be119142f68210c0548173",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2010-2023 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/generated/_OneToManyTitlecaseMappings.kt",
+            "files": 22
+          },
+          {
+            "line": "Copyright (c) 2007-present, Stephen Colebourne & Michael Nascimento Santos",
+            "example": "commonMain/kotlin/time/Instant.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2010-2022 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/MathH.kt",
+            "files": 26
+          },
+          {
+            "line": "Copyright 2010-2018 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license",
+            "example": "commonMain/kotlin/experimental/ExperimentalNativeApi.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2010-2015 JetBrains s.r.o.",
+            "example": "jvmMain/kotlin/reflect/KDeclarationContainer.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2010-2020 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/Comparator.kt",
+            "files": 46
+          },
+          {
+            "line": "Copyright 2010-2019 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/collections/ArrayDeque.kt",
+            "files": 20
+          },
+          {
+            "line": "Copyright 2010-2018 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/JsAnnotationsH.kt",
+            "files": 141
+          },
+          {
+            "line": "Copyright 2011 The Guava Authors",
+            "example": "jvmMain/kotlin/util/UnsignedJVM.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2007 Google Inc.",
+            "example": "commonMain/kotlin/collections/AbstractList.kt",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2010-2024 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/TextH.kt",
+            "files": 79
+          },
+          {
+            "line": "Copyright 2010-2021 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/kotlin/JvmAnnotationsH.kt",
+            "files": 30
+          },
+          {
+            "line": "Copyright 2010-2016 JetBrains s.r.o.",
+            "example": "jvmMain/kotlin/reflect/KVisibility.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2010-2017 JetBrains s.r.o.",
+            "example": "jvmMain/jdk8/kotlin/collections/Collections.kt",
+            "files": 3
+          },
+          {
+            "line": "Copyright 2010-2025 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+            "example": "commonMain/generated/_Arrays.kt",
+            "files": 33
+          }
+        ]
+      },
+      "supplements": [
+        {
+          "notice": "K",
+          "file": "NOTICE.txt",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/NOTICE.txt",
+          "sha256": "0b09a83d3ef7795c7dec65e815866597c066c53898f2852a76599b8f5552941a"
+        },
+        {
+          "file": "README.md",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/README.md",
+          "sha256": "8cba83fcded6d166fc4398eb8cb9c1a12ad8b87ff624a404956242d22231fbc9"
+        },
+        {
+          "notice": "A",
+          "file": "LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "notice": "K1",
+          "license": "BSD-3-Clause",
+          "source": "commonMain/kotlin/time/Instant.kt",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/third_party/threetenbp_license.txt",
+          "sha256": "d1bc53b493a3ab387b42717ed5c4b1976a5048996f81154278100bff86d39331"
+        },
+        {
+          "notice": "K2",
+          "license": "BSL-1.0",
+          "source": "jvmMain/kotlin/util/MathJVM.kt",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/third_party/boost_LICENSE.txt",
+          "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b"
+        },
+        {
+          "notice": "K3",
+          "license": "Apache-2.0",
+          "source": [
+            "commonMain/kotlin/collections/AbstractList.kt",
+            "commonMain/kotlin/collections/AbstractMap.kt"
+          ],
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/third_party/gwt_license.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "notice": "K4",
+          "license": "Apache-2.0",
+          "source": "jvmMain/kotlin/util/UnsignedJVM.kt",
+          "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/third_party/guava_license.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-coroutines-android@1.10.2",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.10.2/kotlinx-coroutines-android-1.10.2.pom",
+        "sha256": "b92d3672e7f9e8f4c4e2ab187c3e31fecc506496396f4a5f27ee1c957a42b319",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.10.2/kotlinx-coroutines-android-1.10.2.jar",
+        "gradleFile": "kotlinx-coroutines-android-1.10.2.jar",
+        "sha256": "e713f1f874244115a07571065cffa0f24f5e78300e9720fea16de3af1d75fd41",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.10.2/kotlinx-coroutines-android-1.10.2-sources.jar",
+        "sha256": "e903e0f46b8c5337816f2492ac3f9f543cb21ebf6b80fd0dbfe8cf38d1f3ebcf",
+        "licenseEntries": [],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.10.2",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-coroutines-bom@1.10.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.10.2/kotlinx-coroutines-bom-1.10.2.pom",
+        "sha256": "faf0c6538e53ddc0499a63664d8e763c216580b2e18e722ccbdf1b431a6afe26",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm@1.10.2",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2.pom",
+        "sha256": "658f576b96c832e7382406adb197d64d8e2e97de10e96dfa3700decfa2a60def",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2.jar",
+        "gradleFile": "kotlinx-coroutines-core-jvm-1.10.2.jar",
+        "sha256": "5ca175b38df331fd64155b35cd8cae1251fa9ee369709b36d42e0a288ccce3fd",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2-sources.jar",
+        "sha256": "cd86e9635cc7ac1b7d9854ed589e3041fb11cc67d2273e7d312278ba5628e2c8",
+        "licenseEntries": [],
+        "copyrightHeaders": []
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-coroutines-core@1.10.2",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.10.2/kotlinx-coroutines-core-1.10.2.pom",
+        "sha256": "519da5400096f3462a4dae80783ad050413d4bc81ec7ae53fae76aef0ccbed4c",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-serialization-bom:1.7.3",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-bom@1.7.3",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.7.3/kotlinx-serialization-bom-1.7.3.pom",
+        "sha256": "4226a491c5b59ce909f73b65aa98944191c8dcac3825637c6be1069e6b589a46",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-core-jvm@1.7.3",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3.pom",
+        "sha256": "734f5f749208dd0bef3d98caa594cf9222afdf0fee5b6843347a8fe64e240427",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3.jar",
+        "gradleFile": "kotlinx-serialization-core-jvm-1.7.3.jar",
+        "sha256": "f0adde45864144475385cf4aa7e0b7feb27f61fcf9472665ed98cc971b06b1eb",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar",
+        "sha256": "d084ce9bf130919d4b899db09896531440d1e330919187c7932d7fe0fa5257b8",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2017-2019 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.",
+            "example": "commonMain/kotlinx/serialization/internal/PrimitiveArraysSerializers.kt",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2017-2020 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.",
+            "example": "commonMain/kotlinx/serialization/KSerializer.kt",
+            "files": 21
+          },
+          {
+            "line": "Copyright 2017-2022 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.",
+            "example": "jvmMain/kotlinx/serialization/internal/Caching.kt",
+            "files": 5
+          },
+          {
+            "line": "Copyright 2017-2021 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.",
+            "example": "jvmMain/kotlinx/serialization/SerializersJvm.kt",
+            "files": 19
+          },
+          {
+            "line": "Copyright 2017-2023 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license.",
+            "example": "commonMain/kotlinx/serialization/Annotations.kt",
+            "files": 3
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-core@1.7.3",
+      "kind": "metadata-only",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.7.3/kotlinx-serialization-core-1.7.3.pom",
+        "sha256": "31d111776b9af777ca167103f2d61fbeeaa32dae6dd6635906b76d8278ba5730",
+        "origin": "official-repository",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jetbrains:annotations:23.0.0",
+      "purl": "pkg:maven/org.jetbrains/annotations@23.0.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0.pom",
+        "sha256": "c9490f655132328df2cfbcfdf743f53fc3916d6c1d10437175a6ca6e3a67771c",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar",
+        "gradleFile": "annotations-23.0.0.jar",
+        "sha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+        "sha256": "ff2309b42f7584520497bb48bc609aca04c9886cf48708f14be83f00423ec144",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2000-2020 JetBrains s.r.o.",
+            "example": "META-INF/versions/9/module-info.java",
+            "files": 1
+          },
+          {
+            "line": "Copyright 2000-2021 JetBrains s.r.o.",
+            "example": "org/jetbrains/annotations/BlockingExecutor.java",
+            "files": 29
+          }
+        ]
+      }
+    },
+    {
+      "gav": "org.jspecify:jspecify:1.0.0",
+      "purl": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "kind": "jar",
+      "pomLicense": "Apache-2.0",
+      "pom": {
+        "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom",
+        "sha256": "cdab929a3b95211f43d2090c5e2d0dfe8465960e378bc32b35841dab324433a6",
+        "origin": "gradle-cache",
+        "declaredLicenses": [
+          {
+            "name": "The Apache License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ]
+      },
+      "artifact": {
+        "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+        "gradleFile": "jspecify-1.0.0.jar",
+        "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+        "nestedArchives": [],
+        "nativeLibraries": [],
+        "notices": []
+      },
+      "sourceJar": {
+        "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+        "sha256": "adf0898191d55937fb3192ba971826f4f294292c4a960740f3c27310e7b70296",
+        "licenseEntries": [],
+        "copyrightHeaders": [
+          {
+            "line": "Copyright 2018-2020 The JSpecify Authors.",
+            "example": "org/jspecify/annotations/NullMarked.java",
+            "files": 2
+          },
+          {
+            "line": "Copyright 2022 The JSpecify Authors.",
+            "example": "org/jspecify/annotations/NonNull.java",
+            "files": 3
+          }
+        ]
+      }
+    }
+  ]
+}

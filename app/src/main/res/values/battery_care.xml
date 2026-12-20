@@ -1,0 +1,38 @@
+<resources>
+    <string name="battery_percent">%1$d%%</string>
+    <string name="battery_temp">%1$.1f °C</string>
+    <string name="battery_temp_unknown">Temperature unknown</string>
+    <string name="battery_absent">Android detects no battery.</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">Discharging</string>
+    <string name="battery_full">Full</string>
+    <string name="battery_not_charging">Currently not charging</string>
+    <string name="battery_status_unknown">Charging status unknown</string>
+    <string name="battery_good">Android reports no battery fault.</string>
+    <string name="battery_health_unknown">Battery health unknown.</string>
+    <string name="battery_overheat">Android reports that the battery is overheating.</string>
+    <string name="battery_cold">Android reports that the battery is too cold.</string>
+    <string name="battery_voltage">Android reports excessive battery voltage.</string>
+    <string name="battery_dead">Android reports a dead battery.</string>
+    <string name="battery_failure">Android reports a battery fault.</string>
+    <string name="battery_check">Pause continuous use and have the battery checked.</string>
+    <string name="battery_hot">Temperature alert at %1$d °C. Unplug the charger and let the device cool down.</string>
+    <string name="battery_low">Battery low. Check the power supply.</string>
+    <string name="battery_target" formatted="false">For an always-on DNS server, we recommend an 80% charge limit.</string>
+    <string name="battery_no_control">If your device supports a charge limit, you can set it in system settings.</string>
+    <string name="battery_exempt">DroidDNS is exempt from Android battery optimization.</string>
+    <string name="battery_optimized">Android battery optimization may restrict DroidDNS in the background.</string>
+    <string name="battery_optimizer_unknown">Battery optimization status unknown.</string>
+    <string name="battery_control">Open charging control</string>
+    <string name="battery_menu">Battery settings</string>
+    <string name="battery_settings">Android settings</string>
+    <string name="battery_open_failed">This page could not be opened. Check your Android settings directly.</string>
+    <string name="battery_options">Alerts and tips</string>
+    <string name="battery_threshold">Warn at %1$d °C</string>
+    <string name="battery_threshold_hint">To receive alerts, keep the service running and allow notifications. DroidDNS leaves charging and thermal protection unchanged.</string>
+    <string name="battery_setup">Keep the device dry, well ventilated and out of direct sunlight. Leave it uncovered.</string>
+    <string name="battery_background">For server use, allow DroidDNS to run in the background. Check the auto-start settings on your device too.</string>
+    <string name="battery_optimization">Open battery optimization</string>
+    <string name="battery_benefit">This reduces the time the battery spends fully charged while plugged in and may extend its lifespan.</string>
+    <string name="battery_control_info">DroidDNS cannot read or change the charge limit.</string>
+</resources>

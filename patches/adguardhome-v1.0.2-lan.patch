@@ -1,0 +1,384 @@
+diff --git a/internal/home/authhttp.go b/internal/home/authhttp.go
+index bac17f2eb0c401aa9c3b56a85e72346257e1186a..379a8ac260bc1e70a3fe9b027bf15aefc782d1e9 100644
+--- a/internal/home/authhttp.go
++++ b/internal/home/authhttp.go
+@@ -188,6 +188,10 @@ func (web *webAPI) handleLogin(w http.ResponseWriter, r *http.Request) {
+ 
+ 	web.logger.InfoContext(ctx, "successful login", "user", req.Name, "ip", logIP)
+ 
++	if r.TLS != nil {
++		cookie.Secure = true
++		cookie.SameSite = http.SameSiteStrictMode
++	}
+ 	http.SetCookie(w, cookie)
+ 
+ 	aghhttp.OK(ctx, web.logger, w)
+@@ -276,6 +280,10 @@ func (web *webAPI) handleLogout(w http.ResponseWriter, r *http.Request) {
+ 		SameSite: http.SameSiteLaxMode,
+ 	}
+ 
++	if r.TLS != nil {
++		c.Secure = true
++		c.SameSite = http.SameSiteStrictMode
++	}
+ 	respHdr.Set(httphdr.Location, "/login.html")
+ 	respHdr.Set(httphdr.SetCookie, c.String())
+ 	w.WriteHeader(http.StatusFound)
+diff --git a/internal/home/config.go b/internal/home/config.go
+index 925389027de7367a219c063ce70e5f5477cd2138..8e8ad38246c89845f2862f06e63d89e3bd232969 100644
+--- a/internal/home/config.go
++++ b/internal/home/config.go
+@@ -601,6 +601,10 @@ func validateConfig(ctx context.Context, l *slog.Logger, fileData []byte) (err e
+ 		return err
+ 	}
+ 
++	if _, err = droidDNSLANFromEnv(); err != nil {
++		return err
++	}
++
+ 	if !filtering.ValidateUpdateIvl(config.Filtering.FiltersUpdateIntervalHours) {
+ 		config.Filtering.FiltersUpdateIntervalHours = 24
+ 	}
+diff --git a/internal/home/control.go b/internal/home/control.go
+index 64ff27a7bcf99b5f18750113fa2484eafde7edeb..d88a6cd1324b80df8991b5375c444637309298fb 100644
+--- a/internal/home/control.go
++++ b/internal/home/control.go
+@@ -344,6 +344,11 @@ func (web *webAPI) preInstallHandler(handler http.Handler) (wrapped http.Handler
+ // HTTPS-related headers.  If proceed is true, the middleware must continue
+ // handling the request.
+ func (web *webAPI) handleHTTPSRedirect(w http.ResponseWriter, r *http.Request) (proceed bool) {
++	// Never advertise loopback HTTP/3 or HTTP-origin CORS on LAN administration.
++	if srv := web.lanAdmin.Load(); srv != nil && r.TLS != nil && srv.Addr == r.Host {
++		return true
++	}
++
+ 	if web.httpsServer.server == nil {
+ 		return true
+ 	}
+diff --git a/internal/home/droiddns_lan.go b/internal/home/droiddns_lan.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..d8c4b1e9baa683494f185bec5c813cc65892cb0d
+--- /dev/null
++++ b/internal/home/droiddns_lan.go
+@@ -0,0 +1,264 @@
++package home
++
++import (
++	"context"
++	"crypto/ecdsa"
++	"crypto/elliptic"
++	"crypto/rand"
++	"crypto/tls"
++	"crypto/x509"
++	"crypto/x509/pkix"
++	"encoding/pem"
++	"errors"
++	"fmt"
++	"io"
++	"log"
++	"net"
++	"net/http"
++	"net/netip"
++	"os"
++	"path/filepath"
++	"runtime"
++	"strings"
++	"time"
++
++	"github.com/AdguardTeam/AdGuardHome/internal/dnsforward"
++)
++
++// droidDNSLAN is immutable for a single engine invocation. Changes to AGH's
++// DNS access list from the UI can never expand the administration subnet.
++type droidDNSLAN struct {
++	bind    netip.AddrPort
++	clients netip.Prefix
++}
++
++func droidDNSLANFromEnv() (lan *droidDNSLAN, err error) {
++	switch os.Getenv("DROIDDNS_LAN_ADMIN") {
++	case "", "0":
++		return nil, nil
++	case "1":
++	default:
++		return nil, errors.New("invalid DroidDNS LAN administration switch")
++	}
++	listen, err := netip.ParseAddrPort(os.Getenv("DROIDDNS_LISTEN"))
++	if err != nil || (listen.Port() != 53 && listen.Port() != 8053) {
++		return nil, errors.New("invalid DroidDNS LAN DNS listener")
++	}
++	addr := listen.Addr()
++	prefix, err := netip.ParsePrefix(os.Getenv("DROIDDNS_SUBNET"))
++	if err != nil || !addr.IsPrivate() || addr.Is4In6() || addr.Zone() != "" ||
++		!prefix.Contains(addr) || dnsforward.ValidateDroidDNSClients([]string{prefix.Masked().String()}) != nil {
++		return nil, errors.New("invalid DroidDNS LAN administration subnet")
++	}
++	return &droidDNSLAN{bind: netip.AddrPortFrom(addr, 8443), clients: prefix.Masked()}, nil
++}
++
++// Check the transport peer before a TLS handshake, ignoring all proxy headers.
++type droidDNSListener struct {
++	net.Listener
++	clients netip.Prefix
++}
++
++func (l *droidDNSListener) Accept() (net.Conn, error) {
++	for {
++		c, err := l.Listener.Accept()
++		if err != nil {
++			return nil, err
++		}
++		tcp, ok := c.RemoteAddr().(*net.TCPAddr)
++		if ok && l.clients.Contains(tcp.AddrPort().Addr().Unmap()) {
++			return c, nil
++		}
++		_ = c.Close()
++	}
++}
++
++func (lan *droidDNSLAN) protect(next http.Handler) http.Handler {
++	host := lan.bind.String()
++	origin := "https://" + host
++	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
++		w.Header().Set("X-Content-Type-Options", "nosniff")
++		w.Header().Set("X-Frame-Options", "DENY")
++		w.Header().Set("Content-Security-Policy", "frame-ancestors 'none'; base-uri 'self'; form-action 'self'")
++		w.Header().Set("Referrer-Policy", "same-origin")
++		w.Header().Set("Cross-Origin-Resource-Policy", "same-origin")
++		w.Header().Set("Cache-Control", "no-store")
++		remote, err := netip.ParseAddrPort(r.RemoteAddr)
++		if err != nil || !lan.clients.Contains(remote.Addr().Unmap()) || r.TLS == nil ||
++			r.Host != host || r.URL.IsAbs() || r.URL.Host != "" || r.Method == http.MethodConnect || r.Method == http.MethodTrace {
++			w.WriteHeader(http.StatusForbidden)
++			return
++		}
++		safe := r.Method == http.MethodGet || r.Method == http.MethodHead
++		origins := r.Header.Values("Origin")
++		sites := r.Header.Values("Sec-Fetch-Site")
++		if len(origins) > 1 || (len(origins) == 1 && origins[0] != origin) || (!safe && len(origins) == 0) ||
++			len(sites) > 1 || (len(sites) == 1 && sites[0] != "same-origin" && !(safe && sites[0] == "none")) {
++			w.WriteHeader(http.StatusForbidden)
++			return
++		}
++		// Restrict AGH's public exemptions to the login form and its static assets.
++		p := r.URL.Path
++		if p == "/droiddns-proof" || strings.HasPrefix(p, "/apple/") || strings.HasPrefix(p, "/control/install/") ||
++			strings.HasPrefix(p, "/install.") || strings.HasPrefix(p, "/dns-query") {
++			w.WriteHeader(http.StatusNotFound)
++			return
++		}
++		for _, name := range []string{"Forwarded", "CF-Connecting-IP", "True-Client-IP", "X-Real-IP", "X-Forwarded-For", "X-Forwarded-Host", "X-Forwarded-Proto"} {
++			r.Header.Del(name)
++		}
++		next.ServeHTTP(w, r)
++	})
++}
++
++func (web *webAPI) startDroidDNSLAN(ctx context.Context) error {
++	lan, err := droidDNSLANFromEnv()
++	if err != nil || lan == nil {
++		return err
++	}
++	if web.conf.firstRun || web.auth == nil || web.auth.isGLiNet || web.auth.isUserless {
++		return errors.New("authenticated DroidDNS LAN administration required")
++	}
++	server, err := lan.server(web.conf.workDir, web.authenticatedMux(web.logger))
++	if err != nil {
++		return err
++	}
++	// Bind synchronously before publishing the local proof route. Never switch to a
++	// different interface or plaintext if provisioning, binding or TLS fails.
++	listen, err := net.Listen("tcp", server.Addr)
++	if err != nil {
++		return err
++	}
++	web.httpsServer.mu.Lock()
++	defer web.httpsServer.mu.Unlock()
++	if web.httpsServer.shutdown {
++		return listen.Close()
++	}
++	web.lanAdmin.Store(server)
++	go func() {
++		err := server.ServeTLS(&droidDNSListener{Listener: listen, clients: lan.clients}, "", "")
++		if !errors.Is(err, http.ErrServerClosed) {
++			fatalOnError(ctx, web.logger, err)
++		}
++	}()
++	return nil
++}
++
++func (lan *droidDNSLAN) server(dir string, next http.Handler) (*http.Server, error) {
++	pair, err := lan.certificate(dir)
++	if err != nil {
++		return nil, fmt.Errorf("DroidDNS LAN TLS credentials: %w", err)
++	}
++	return &http.Server{
++		Addr:              lan.bind.String(),
++		Handler:           lan.protect(next),
++		TLSConfig:         &tls.Config{MinVersion: tls.VersionTLS12, Certificates: []tls.Certificate{pair}},
++		ReadHeaderTimeout: 10 * time.Second, ReadTimeout: readTimeout, WriteTimeout: writeTimeout,
++		IdleTimeout: 60 * time.Second, MaxHeaderBytes: 32 << 10,
++		// Avoid logging untrusted handshake data or client addresses.
++		ErrorLog: log.New(io.Discard, "", 0),
++	}, nil
++}
++
++// Use AGH's private -w directory. Do not follow symlinks, repair permissions,
++// or silently regenerate damaged credentials.
++func readLANFile(name string) ([]byte, error) {
++	st, err := os.Lstat(name)
++	if errors.Is(err, os.ErrNotExist) {
++		return nil, nil
++	}
++	if err != nil {
++		return nil, err
++	}
++	if !st.Mode().IsRegular() || st.Size() == 0 || st.Size() > 16384 ||
++		(runtime.GOOS != "windows" && st.Mode().Perm() != 0600) {
++		return nil, errors.New("invalid private LAN file")
++	}
++	return os.ReadFile(name)
++}
++
++// Temp files start with mode 0600. Replacing the cert never exposes the key.
++func writeLANFile(path string, data []byte) error {
++	f, err := os.CreateTemp(filepath.Dir(path), ".lan-admin-*")
++	if err != nil {
++		return err
++	}
++	defer os.Remove(f.Name())
++	if _, err = f.Write(data); err == nil {
++		err = f.Sync()
++	}
++	closeErr := f.Close()
++	if err != nil {
++		return err
++	}
++	if closeErr != nil {
++		return closeErr
++	}
++	return os.Rename(f.Name(), path)
++}
++
++func (lan *droidDNSLAN) certificate(dir string) (pair tls.Certificate, err error) {
++	kp, cp := filepath.Join(dir, "lan-admin.key"), filepath.Join(dir, "lan-admin.crt")
++	keyPEM, err := readLANFile(kp)
++	if err != nil {
++		return pair, err
++	}
++	certPEM, err := readLANFile(cp)
++	if err != nil {
++		return pair, err
++	}
++	ip := net.IP(lan.bind.Addr().AsSlice())
++	now := time.Now()
++	var key *ecdsa.PrivateKey
++	if keyPEM == nil && certPEM == nil {
++		key, err = ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
++		if err != nil {
++			return pair, err
++		}
++		der, marshalErr := x509.MarshalPKCS8PrivateKey(key)
++		if marshalErr != nil {
++			return pair, marshalErr
++		}
++		keyPEM = pem.EncodeToMemory(&pem.Block{Type: "PRIVATE KEY", Bytes: der})
++		if err = writeLANFile(kp, keyPEM); err != nil {
++			return pair, err
++		}
++	} else {
++		pair, err = tls.X509KeyPair(certPEM, keyPEM)
++		if err != nil {
++			return pair, err
++		}
++		var ok bool
++		key, ok = pair.PrivateKey.(*ecdsa.PrivateKey)
++		if !ok || key.Curve != elliptic.P256() || len(pair.Certificate) != 1 {
++			return pair, errors.New("invalid LAN key pair")
++		}
++		leaf, parseErr := x509.ParseCertificate(pair.Certificate[0])
++		if parseErr != nil || leaf.IsCA || len(leaf.IPAddresses) != 1 || len(leaf.DNSNames) != 0 ||
++			len(leaf.EmailAddresses) != 0 || len(leaf.URIs) != 0 || len(leaf.ExtKeyUsage) != 1 ||
++			leaf.ExtKeyUsage[0] != x509.ExtKeyUsageServerAuth || leaf.KeyUsage != x509.KeyUsageDigitalSignature ||
++			leaf.CheckSignature(leaf.SignatureAlgorithm, leaf.RawTBSCertificate, leaf.Signature) != nil {
++			return pair, errors.New("invalid LAN certificate")
++		}
++		if leaf.IPAddresses[0].Equal(ip) && !now.Before(leaf.NotBefore) && now.Add(24*time.Hour).Before(leaf.NotAfter) {
++			return pair, nil
++		}
++	}
++	// The Go certificate generator assigns a fresh random serial number.
++	template := &x509.Certificate{
++		Subject:     pkix.Name{CommonName: "DroidDNS LAN"},
++		IPAddresses: []net.IP{ip}, NotBefore: now.Add(-5 * time.Minute), NotAfter: now.Add(365 * 24 * time.Hour),
++		KeyUsage: x509.KeyUsageDigitalSignature, ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth},
++		BasicConstraintsValid: true,
++	}
++	cert, err := x509.CreateCertificate(rand.Reader, template, template, key.Public(), key)
++	if err != nil {
++		return pair, err
++	}
++	certPEM = pem.EncodeToMemory(&pem.Block{Type: "CERTIFICATE", Bytes: cert})
++	pair, err = tls.X509KeyPair(certPEM, keyPEM)
++	if err != nil {
++		return pair, err
++	}
++	return pair, writeLANFile(cp, certPEM)
++}
+diff --git a/internal/home/web.go b/internal/home/web.go
+index 3ba2b6824192c4ab41c4eedc37a742f85721d0e1..1fabbbd14913abec91d2e8b8abab7fd17a29fbad 100644
+--- a/internal/home/web.go
++++ b/internal/home/web.go
+@@ -215,6 +215,9 @@ type webAPI struct {
+ 	// TODO(a.garipov): Refactor all these servers.
+ 	httpServer *http.Server
+ 
++	// lanAdmin is independent of AGH's optional DNS encryption server.
++	lanAdmin atomic.Pointer[http.Server]
++
+ 	// logger is a slog logger used in webAPI. It must not be nil.
+ 	logger *slog.Logger
+ 
+@@ -345,6 +348,8 @@ const loggerKeyServer = "server"
+ func (web *webAPI) start(ctx context.Context) {
+ 	defer slogutil.RecoverAndExit(ctx, web.logger, osutil.ExitCodeFailure)
+ 
++	fatalOnError(ctx, web.logger, web.startDroidDNSLAN(ctx))
++
+ 	web.logger.InfoContext(ctx, "AdGuard Home is available at the following addresses:")
+ 
+ 	go func() {
+@@ -429,6 +434,11 @@ func (web *webAPI) setDoHServer(srv *doHServer) {
+ 
+ // wrapMux wraps mux with common middlewares.  l must not be nil.
+ func (web *webAPI) wrapMux(l *slog.Logger) (h http.Handler) {
++	return web.wrapDoHRoutes(web.authenticatedMux(l))
++}
++
++// authenticatedMux deliberately excludes the pre-authentication DoH dispatch.
++func (web *webAPI) authenticatedMux(l *slog.Logger) (h http.Handler) {
+ 	h = httputil.Wrap(
+ 		web.conf.mux,
+ 		httputil.MiddlewareFunc(limitRequestBody),
+@@ -439,12 +449,7 @@ func (web *webAPI) wrapMux(l *slog.Logger) (h http.Handler) {
+ 	logMw := httputil.NewLogMiddleware(l, slog.LevelDebug)
+ 	h = logMw.Wrap(h)
+ 
+-	h = web.auth.middleware().Wrap(h)
+-
+-	// TODO(d.kolyshev):  Remove after DoH is served on a separate address.
+-	h = web.wrapDoHRoutes(h)
+-
+-	return h
++	return web.auth.middleware().Wrap(h)
+ }
+ 
+ // wrapDoHRoutes returns a handler that serves the DoH routes in front of the
+@@ -480,6 +485,7 @@ func (web *webAPI) close(ctx context.Context) {
+ 	ctx, cancel = context.WithTimeout(ctx, shutdownTimeout)
+ 	defer cancel()
+ 
++	shutdownSrv(ctx, web.logger, web.lanAdmin.Load())
+ 	shutdownSrv(ctx, web.logger, web.httpsServer.server)
+ 	shutdownSrv3(ctx, web.logger, web.httpsServer.server3)
+ 	shutdownSrv(ctx, web.logger, web.httpServer)

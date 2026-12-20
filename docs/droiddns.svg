@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title description">
+  <title id="title">DroidDNS</title>
+  <desc id="description">An older Android phone filters DNS requests between devices on a home network and an upstream resolver. AI-generated artwork for DroidDNS.</desc>
+  <defs>
+    <linearGradient id="forest" x1="0" y1="0" x2="1" y2="0.35">
+      <stop stop-color="#081f20"/>
+      <stop offset="1" stop-color="#0b3933"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#28b586" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#28b586" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#abeacb" opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="270" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="270" fill="url(#forest)"/>
+    <ellipse cx="820" cy="139" rx="366" ry="265" fill="url(#glow)"/>
+    <path d="M512 0h608v270H512z" fill="url(#grid)"/>
+    <g fill="none" stroke="#90d5b9" stroke-opacity=".14">
+      <circle cx="824" cy="135" r="126"/>
+      <circle cx="824" cy="135" r="165"/>
+      <circle cx="824" cy="135" r="204"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="58" y="126" font-size="88" font-weight="700" letter-spacing="-4" fill="#f3fff9">Droid<tspan fill="#91ecc3">DNS</tspan></text>
+      <text x="62" y="184" font-size="29" font-weight="400" fill="#d0e7dc">Home DNS on rooted Android.</text>
+    </g>
+    <g fill="none" stroke="#88deb7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M631 78h34c34 0 28 57 65 57h35M631 192h34c34 0 28-57 65-57" opacity=".78"/>
+      <path d="M878 135h102" stroke-dasharray="5 9"/>
+      <path d="m738 128 8 7-8 7m222-14 8 7-8 7"/>
+      <circle cx="684" cy="86" r="4" fill="#a2ffd1"/>
+      <circle cx="704" cy="168" r="4" fill="#a2ffd1"/>
+      <circle cx="918" cy="135" r="4" fill="#a2ffd1"/>
+      <g fill="#102f2d">
+        <circle cx="596" cy="78" r="34"/>
+        <circle cx="596" cy="192" r="34"/>
+        <circle cx="1020" cy="135" r="41"/>
+      </g>
+      <path d="M580 87V68q0-3 3-3h26q3 0 3 3v19m-37 0h42l-4 4h-34z"/>
+      <path d="M578 194h36v11h-36zm4 0v-12m28 12v-12m-24 18h1m6 0h1m-4-16q6-6 12 0m-9 4q3-3 6 0"/>
+      <circle cx="1020" cy="135" r="23"/>
+      <ellipse cx="1020" cy="135" rx="10" ry="23"/>
+      <path d="M997 135h46m-42-13q19 9 38 0m-38 26q19-9 38 0"/>
+      <path d="M861 161q45 0 45 33v10" stroke="#f6bb85"/>
+      <circle cx="906" cy="215" r="13" stroke="#f6bb85" fill="#3c372c"/>
+      <path d="M901 210l10 10m0-10-10 10" stroke="#f6bb85"/>
+    </g>
+    <rect x="773" y="39" width="116" height="211" rx="23" fill="#051d1b" opacity=".5"/>
+    <rect x="766" y="30" width="116" height="211" rx="23" fill="#0c2222" stroke="#beffda" stroke-width="3"/>
+    <rect x="774" y="39" width="100" height="192" rx="16" fill="#124b40"/>
+    <path d="M811 47h26" stroke="#7abca8" stroke-linecap="round" stroke-width="4"/>
+    <path d="M810 221h28" stroke="#7abca8" stroke-linecap="round" stroke-width="3"/>
+    <g transform="translate(781 86) scale(1.8)">
+      <path fill="#a4f6c6" d="M24 1 44 8v13q0 16-20 26Q4 37 4 21V8Z"/>
+      <path d="m15 17 9 6 9-6m-9 6v9" stroke="#0a523d" stroke-width="2.8" fill="none"/>
+      <g fill="#0a523d"><circle cx="15" cy="17" r="4"/><circle cx="33" cy="17" r="4"/><circle cx="24" cy="32" r="4"/></g>
+    </g>
+    <circle cx="812" cy="191" r="3" fill="#abecc8"/><circle cx="824" cy="191" r="3" fill="#abecc8" opacity=".65"/><circle cx="836" cy="191" r="3" fill="#abecc8" opacity=".35"/>
+  </g>
+</svg>

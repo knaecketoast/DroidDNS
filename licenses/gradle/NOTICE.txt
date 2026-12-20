@@ -1,0 +1,42 @@
+Gradle Wrapper 9.8.2
+https://github.com/gradle/gradle/tree/v9.8.2
+Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+gradlew
+Copyright © 2015 the original authors.
+
+gradlew.bat
+Copyright 2015 the original author or authors.
+
+gradle/wrapper/gradle-wrapper.jar
+The JAR includes the Apache License in META-INF/LICENSE.
+GradleWrapperMain.java
+Copyright 2007 the original author or authors.
+
+Upstream distribution notice
+The text below covers the full Gradle distribution downloaded by the
+wrapper. Its LICENSE references refer to the file in that distribution.
+https://services.gradle.org/distributions/gradle-9.8.2-bin.zip
+
+=========================================================================
+==  NOTICE file corresponding to the section 4 d of                    ==
+==  the Apache License, Version 2.0,                                   ==
+==  in this case for the Gradle distribution.                          ==
+=========================================================================
+
+This product includes software developed by
+The Apache Software Foundation (http://www.apache.org/).
+
+It includes the following other software:
+
+Groovy (http://groovy-lang.org)
+SLF4J (http://www.slf4j.org)
+JUnit (http://www.junit.org)
+JCIFS (http://jcifs.samba.org)
+HttpClient (https://hc.apache.org/httpcomponents-client-4.5.x/)
+
+For licenses, see the LICENSE file.
+
+If any software distributed with Gradle does not have an Apache 2 License, its license is explicitly listed in the
+LICENSE file.

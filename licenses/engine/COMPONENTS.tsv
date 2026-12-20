@@ -1,0 +1,179 @@
+Group	Component	Version	Main license(s)	Notice SHA-256 in engine/THIRD_PARTY.txt (space-separated)	Additional attribution / scope
+engine	github.com/AdguardTeam/AdGuardHome	v1.0.2	GPL v3	3743f7a4ab5132f7dbeb88e68097657ab8374e74b46b6402efbe80ccfb1b6488	modified for DroidDNS, embedded UI and service graphics
+runtime	go	1.27.5	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	runtime + math + fiat-crypto + Unicode
+font	Rubik	2.101	OFL-1.1	f8a66d85f263683cd071838e5b5bffd26bbb0d10602e73a39c29c58fe330caf7	regular + medium + semibold + bold WOFF2
+go	github.com/AdguardTeam/dnscrypt	v0.0.3	Unlicense	ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83	-
+go	github.com/AdguardTeam/dnsproxy	v0.87.0	Apache-2.0	5c39a4a620f0cf49cabf7aaabebef630774f7004b216bc6f20360bdb2708a8d6	modified for DroidDNS
+go	github.com/AdguardTeam/golibs	v0.35.22	Unlicense	79d0fc44716007dddc375601bca8879ad45bc1165bf9342b7a16572b4f41abe8	-
+go	github.com/AdguardTeam/urlfilter	v0.23.4	GPL v3	3743f7a4ab5132f7dbeb88e68097657ab8374e74b46b6402efbe80ccfb1b6488	-
+go	github.com/NYTimes/gziphandler	v1.1.1	Apache-2.0	68efcd9216d518923b110ac6a1fbd6704cd113a7a93a03d8c8a90bd3f3ad2b2c	-
+go	github.com/ameshkov/dnsstamps	v1.0.3	Unlicense	ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83	-
+go	github.com/beefsack/go-rate	v0.0.0-20220214233405-116f4ca011a0	MIT	761c75e37d9d882497884a4ec38b8bc48686d8c24ec44da2f6333b20cb5ecfd4	-
+go	github.com/bluele/gcache	v0.0.2	MIT	2537979efaae05b2d10d4ddf08f064f6cc8d8127b05257f881764180db981870	Google singleflight, Apache-2.0
+go	github.com/c2h5oh/datasize	v0.0.0-20231215233829-aa82cc1e6500	MIT	ce7d918f6fa5c7b9d57810461810fed25dc17c95f83f786c4d5460463c71c41f	-
+go	github.com/digineo/go-ipset/v2	v2.2.1	MIT	2d71a7907fe5952f484f514728b9f40dcd7bf40cda93ceccf8a24bf5a1c22222	-
+go	github.com/fsnotify/fsnotify	v1.10.1	BSD-3-Clause	076e4adf22f8e461ac25b8d0952cea9ad63af2aad8441300af4955c771470ca8	-
+go	github.com/go-ping/ping	v1.2.0	MIT	1fc18b1e17e3946adf68a4aeb2c38bfd6770ac9b23b0a392314bc3b0fc72a8d1	-
+go	github.com/google/go-cmp	v0.7.0	BSD-3-Clause	f1286018d7d5a6d9779cff5fc511957e59bb6662893933c73fd650e148e90222	-
+go	github.com/google/gopacket	v1.1.19	BSD-3-Clause	09ae2b251a331cd96516de7b5d093552591b94e1dbeab9ba1933527e1755e9bb	-
+go	github.com/google/renameio/v2	v2.0.2	Apache-2.0	283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b	-
+go	github.com/google/uuid	v1.6.0	BSD-3-Clause	321fb0f91d22066280c16c283b4a52e20e0e356ebc78409b321aff26d7cd33d1	-
+go	github.com/gopacket/gopacket	v1.8.0	BSD-3-Clause	09ae2b251a331cd96516de7b5d093552591b94e1dbeab9ba1933527e1755e9bb	-
+go	github.com/insomniacslk/dhcp	v0.0.0-20261014062924-c6bb46ad3f3a	BSD-3-Clause	5553b78ad446ca799defa389560ac4f35f06636dc78e041eb28ea2c41ae33a7e	gVisor, Apache-2.0
+go	github.com/kardianos/service	v1.2.4	Zlib	64850f09a213e50147d4fe63761d36a2cb7ff89830107eaae4c5d28d0e4f9bf0	-
+go	github.com/mdlayher/ethernet	v0.0.0-20220221185849-529eae5b6118	MIT	14d8cf12d018e457b5ee473cbccfec6bca4cac1f86a9241d9e91e3091687158a	-
+go	github.com/mdlayher/netlink	v1.11.2	MIT	b1d59a7e3e99611d794fc8de40de6dea9662e90a9e9c514d816c9bf725b7743d	-
+go	github.com/mdlayher/packet	v1.2.0	MIT	865217e6030f5c76d7e41dd20d9a4f558331914d2ce8670baaf6f4f768d06299	-
+go	github.com/mdlayher/socket	v0.8.0	MIT	41e5a8b386296f2e54c74f1a6dd7032f2ab6bf2a267f088bbd12ef6d7f8e5505	-
+go	github.com/miekg/dns	v1.1.73	BSD-3-Clause	146ac4c42fa83eee27b41d1eeb7d3c2b6bef638b81b13b4fce871349ac6b6808	COPYRIGHT
+go	github.com/patrickmn/go-cache	v2.1.0+incompatible	MIT	37cd256b2ac3eab8ceb0d7ea25f3e791cf7af3e4e0eaccb2cf67366904372d1b	-
+go	github.com/pierrec/lz4/v4	v4.1.33	BSD-3-Clause	1e0a2fcecf563ad774acc35e7511dbefe6bbfc83605c3af94d3945da9fcacffe	xxHash, BSD-2-Clause reference
+go	github.com/pkg/errors	v0.9.1	BSD-2-Clause	c68524917d51c4123530c3ea44f5ec758f3f4970ccf9be237cf421acff9be96f	-
+go	github.com/quic-go/qpack	v0.6.0	MIT	bfabadaee20f16ccc01b7283f2ef9b70912b0e7b2e6b4e1f793d20bc2cd2e0cd	-
+go	github.com/quic-go/quic-go	v0.65.0	MIT	c814ce0cbc906b56e7cda75a5e2322eeec890462a1c3c2f415daca12b12d0be7	-
+go	github.com/robfig/cron/v3	v3.0.1	MIT	f784720fc6aaf6d854aa013ff8ef45c436eb0894a85e9ebff549d5c1441f7d60	-
+go	github.com/stretchr/testify	v1.12.1	MIT	236e316e07c85275b6f67e8280e347ea0f3620f2498b3d8eaf3229d26512586a	internal/spew ISC + internal/difflib BSD-3-Clause
+go	github.com/ti-mo/netfilter	v0.5.3	MIT	799d74096c5ab4058561d31c0fa854fef68b83d4aefdaefa23f71196882a3968	-
+go	github.com/u-root/uio	v0.0.0-20240224005618-d2acac8f3701	BSD-3-Clause	8a5fedfbeb2c80c91d0be267172533d717cdcf0fc697d30932063caade6cfaa0	-
+go	go.etcd.io/bbolt	v1.5.0	MIT	ff1dc88f0d5c4b800b8051f6cec800842a1c79fafefa58077367d6ec894a0b9a	etcd, Apache-2.0 reference
+go	go.yaml.in/yaml/v3	v3.0.6	Apache-2.0 AND MIT	ad456c7bd0029fd09d22666d45c74136ae590c2ff88bb4fed8596eca838d8c81 2f98f631d8368007c773bd80bf13f9351669e90146d34a24609920052d2fed5f	-
+go	go.yaml.in/yaml/v4	v4.0.0	Apache-2.0 AND MIT	36b23aba612ea4ce2cfee31ab95003373bc01917dc14af7115a1c431990b33bc 4ab3e8fb0f5eafa64bfa1548ce9af3a1cd94b85a9ad8a21bb15335d352efafc6	-
+go	golang.org/x/crypto	v0.60.0	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	-
+go	golang.org/x/exp	v0.0.0-20261119141654-b15d094f3610	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	-
+go	golang.org/x/net	v0.64.0	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	Public Suffix List, MPL-2.0 source + Unicode
+go	golang.org/x/sync	v0.25.0	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	-
+go	golang.org/x/sys	v0.50.0	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	-
+go	golang.org/x/text	v0.44.0	BSD-3-Clause	22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993	Unicode
+go	gonum.org/v1/gonum	v0.17.0	BSD-3-Clause	b44d9e394ba3efc15de4e5a8ebd843bd8d6325f6ffbb0a4ff6db7181aa15dda3	THIRD_PARTY_LICENSES including Cephes
+go	gopkg.in/natefinch/lumberjack.v2	v2.2.1	MIT	3ef0cda801e92a6a444c7f1aa31792a6e80f12ba271b68e2d7907fc40c5e6452	-
+go	howett.net/plist	v1.0.1	BSD-2-Clause AND BSD-3-Clause	d589ec7bf60f9adfa879e90ac6ae5e76194cab7b0f5c935953c5018f1ab1404f	-
+npm	@adguard/translate	1.0.2	MIT	2b0b5e40560c67b2ff823eb1add2328cf02c40d3030231f2e5fa0d2d07ecdd9b	-
+npm	@ark-ui/solid	5.37.1	MIT	79b785fa354653d999c03d40631ceaaa9725a569658f7bb91d9bcd17727a82ff	-
+npm	@floating-ui/core	1.7.5	MIT	6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011	-
+npm	@floating-ui/dom	1.7.6	MIT	6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011	-
+npm	@floating-ui/utils	0.2.11	MIT	6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011	-
+npm	@internationalized/date	3.12.2	Apache-2.0	d65afe250336f799c2e02470a2d054e143b411b5acd9534a80b529f2b7820479	-
+npm	@internationalized/number	3.6.6	Apache-2.0	d65afe250336f799c2e02470a2d054e143b411b5acd9534a80b529f2b7820479	-
+npm	@kurkle/color	0.3.4	MIT	5c0d10d97a1ef013b539fdc469101161bda35e558ba1b4092e21a94cac61a3d8	webpack attribution
+npm	@modular-forms/solid	0.25.1	MIT	355f48e9bf6e813a4a55a536ad30fc8ef34c3473a521429f599e16bbe7dadff9	-
+npm	@solid-primitives/keyed	1.5.3	MIT	c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9	-
+npm	@solid-primitives/refs	1.1.3	MIT	c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9	-
+npm	@solid-primitives/transition-group	1.1.2	MIT	c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9	-
+npm	@solid-primitives/utils	6.4.0	MIT	c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9	-
+npm	@solidjs/router	0.15.4	MIT	5f679427d1c408cdb5b7d02474f161d14d6a04bfa015b3a04a637f8662679811	-
+npm	@swc/helpers	0.5.23	Apache-2.0	565427e6ed70fd16ebfe8c3a99d64cc00242c3af2b2dbf5883ee9e245557268c	-
+npm	@zag-js/accordion	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/anatomy	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/angle-slider	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/aria-hidden	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/async-list	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/auto-resize	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/avatar	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/carousel	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/cascade-select	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/checkbox	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/clipboard	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/collapsible	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/collection	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/color-picker	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/color-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/combobox	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/core	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/date-input	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/date-picker	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/date-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/dialog	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/dismissable	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/dom-query	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/drawer	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/editable	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/file-upload	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/file-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/floating-panel	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/focus-trap	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/focus-visible	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/highlight-word	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/hover-card	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/i18n-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/image-cropper	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/interact-outside	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/json-tree-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/listbox	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/live-region	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/marquee	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/menu	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/navigation-menu	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/number-input	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/pagination	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/password-input	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/pin-input	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/popover	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/popper	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/presence	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/progress	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/qr-code	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/radio-group	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/rating-group	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/rect-utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/remove-scroll	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/scroll-area	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/scroll-snap	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/select	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/signature-pad	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/slider	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/solid	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/splitter	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/steps	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/store	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/switch	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/tabs	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/tags-input	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/timer	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/toast	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/toggle	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/toggle-group	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/tooltip	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/tour	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/tree-view	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/types	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	@zag-js/utils	1.41.2	MIT	43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456	-
+npm	argparse	2.0.1	Python-2.0	8cb1adb54549bbffc30325e4a0a245978750efb5f150d684b700e1f92e0ebfcc	Python port attribution
+npm	call-bind-apply-helpers	1.0.2	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	call-bound	1.0.4	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	chart.js	4.5.1	MIT	a118d9aa1d34217030b1cdc0951bb7eb150092b55fbdf7687f92374071485e57	webpack attribution
+npm	clsx	2.1.1	MIT	3d5b63706380c8c746b862cba2ff5eb9fefd7fc81fbfac2964006c3f319573d2	-
+npm	copy-to-clipboard	3.3.3	MIT	5149051aed807f78acfbf9a43ac66368374a8fa1f9dfc092b73de5a67d42673a	-
+npm	countries-and-timezones	3.9.0	MIT	454eb4425cf4382d5d0f9057cde81e429b3f95082b8a54d1192ae3c1a31af2d3	-
+npm	csstype	3.2.3	MIT	6a972b33787e14304b4cfca68387f8644d11788a5d551731196b8e64dd9f0431	-
+npm	date-fns	4.4.0	MIT	e09ccac2a81189df86a236db919e824b0e68dbb7082016a6b0cef4255c5f9908	-
+npm	dunder-proto	1.0.1	MIT	42fbee6b9cc2d44bbb5d831882e4fff369b9f77e1d459aa027b04d673eeaf927	-
+npm	es-define-property	1.0.1	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	es-errors	1.3.0	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	es-object-atoms	1.1.2	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	function-bind	1.1.2	MIT	741668cc22140f4a3837acf3feb70734fb4f2b04403455c5c31acc3882aa92d0	-
+npm	get-intrinsic	1.3.0	MIT	006a2e42087fe23821b76fdea304cc8ec0ea8f8851256fe12d3b7f8f766e4003	-
+npm	get-proto	1.0.1	MIT	c09860913a77771e9c16b6a50ea8483880b6b9561be8226e052b80fbcf738102	-
+npm	gopd	1.2.0	MIT	3f7cd27a6e506293b5ee0b0ed266d54a9407690293651369a8c1f211eaaac11f	-
+npm	has-symbols	1.1.0	MIT	fdb3f0dc5ffa977dbc1724c0a54911666b5f1c50d9aceec9756d271cf4320abe	-
+npm	hasown	2.0.4	MIT	928a86b1d2984fd8ca1e148ef9c3b80ec4ee5e452aa58b0fda60a8f46f8c7dc6	-
+npm	ipaddr.js	2.4.0	MIT	ad66ea5b7919ff9ec5a234a131e09ca4ac761bacb9d2c840f2d2c5d1691ee5e1	-
+npm	js-yaml	4.3.3	MIT	bd470a9114ffb0c125553667203e65dce3ed50a339a3f5c43de24e225c040b7a	-
+npm	math-intrinsics	1.1.0	MIT	42fbee6b9cc2d44bbb5d831882e4fff369b9f77e1d459aa027b04d673eeaf927	-
+npm	nanoid	5.1.16	MIT	9dbc0bfac235665cd12801d7e08d9cdc6964abbf01d5c9e6483086fcde7cc81a	-
+npm	object-inspect	1.13.4	MIT	dd58f6060d93276dff4ee03dfb9204e5bc859b58b530c401b7ade2282411969d	-
+npm	perfect-freehand	1.2.3	MIT	203d0f7677652d86ad1681faae0731c86509d132f546e3174161208080e0b3f5	-
+npm	proxy-compare	3.0.1	MIT	f57c69ece298dfec6ee6b28b4cabec8c4a78d93112190c969370afc56053e780	-
+npm	proxy-memoize	3.0.1	MIT	f57c69ece298dfec6ee6b28b4cabec8c4a78d93112190c969370afc56053e780	-
+npm	qs	6.17.2	BSD-3-Clause	14d069c68fe75baa060fc5991d6e9e6ef4821a4f2092bd0861afa3be34dc379b	-
+npm	seroval	1.6.12	MIT	2bd8a2c61751fc47dcd214f864b6fcdbcb518995fbf497c81a06c3bfe8d1d9d4	-
+npm	seroval-plugins	1.6.12	MIT	2bd8a2c61751fc47dcd214f864b6fcdbcb518995fbf497c81a06c3bfe8d1d9d4	-
+npm	side-channel	1.1.1	MIT	7ae85337f5499c2338a73aa7fea5fd4f9b6787bf6d2d2cc93d8100d1a1b53525	-
+npm	side-channel-list	1.0.1	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	side-channel-map	1.0.1	MIT	3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7	-
+npm	side-channel-weakmap	1.0.2	MIT	7ae85337f5499c2338a73aa7fea5fd4f9b6787bf6d2d2cc93d8100d1a1b53525	-
+npm	solid-js	1.9.21	MIT	48ef7328a3c5607f41e91cad943ceb8b2e9fc5db2e03997c0dc25651064b839d	Adam Haile, MIT
+npm	solid-transition-group	0.3.0	MIT	2ab4097df1142953e0914ff01a73811f8832c2bf25d55a13948616e66f5e100d	-
+npm	toggle-selection	1.0.6	MIT	5149051aed807f78acfbf9a43ac66368374a8fa1f9dfc092b73de5a67d42673a	-
+npm	tslib	2.8.1	0BSD	0e8d2550baea17eb3072c4f919b36fbf9852bb49dba948549872e713863c0834	CopyrightNotice.txt
+npm	uqr	0.1.3	MIT	1d786ea25d67f612b02dd2bb05039a8b74c0162b51eb91929808ea538aeac503	-
+npm	valibot	1.6.0	MIT	e2f74372dc02603e12f705cd91472d97e701dfe180c91abc1833ce4e7c3a0e5b	-

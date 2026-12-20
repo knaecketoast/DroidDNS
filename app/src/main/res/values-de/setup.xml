@@ -1,0 +1,20 @@
+<resources>
+    <string name="upgrade_login">Ersetze den automatisch erstellten Zugang einmalig durch eigene Zugangsdaten. Deine Einstellungen und Filterlisten bleiben erhalten. Melde dich danach im Browser erneut an.</string>
+    <string name="setup_action">Benutzername und Passwort wählen</string>
+    <string name="account_locked">DroidDNS kann deine Zugangsdaten nicht lesen. Der Server bleibt aus. Deine Einstellungen bleiben erhalten.</string>
+    <string name="login_hint">Verwende am PC denselben Benutzernamen und dasselbe Passwort.</string>
+    <string name="setup_title">Zugang zu AdGuard Home einrichten</string>
+    <string name="setup_intro">Lege hier einmalig Benutzernamen und Passwort fest. Wenn du die Verwaltung im Heimnetz aktivierst, meldest du dich am PC mit denselben Daten an.</string>
+    <string name="setup_name">Benutzername</string>
+    <string name="setup_name_rule">1–32 Zeichen. Erlaubt sind A–Z, a–z, 0–9, Punkt, Unterstrich und Bindestrich. Beginne mit einem Buchstaben oder einer Ziffer.</string>
+    <string name="setup_password">Passwort</string>
+    <string name="setup_password_rule">Mindestens 16 Zeichen, höchstens 72 UTF-8-Bytes. Leerzeichen zwischen Wörtern sind erlaubt. Keine Leerzeichen am Rand, Zeilenumbrüche oder Steuerzeichen.</string>
+    <string name="setup_confirmation">Passwort wiederholen</string>
+    <string name="setup_invalid_name">Prüfe Länge und Zeichen des Benutzernamens.</string>
+    <string name="setup_invalid_password">Prüfe Länge und Zeichen deines Passworts. Umlaute und Emojis zählen jeweils als mehrere Bytes.</string>
+    <string name="setup_mismatch">Die Passwörter stimmen nicht überein.</string>
+    <string name="setup_failed">Der Zugang konnte nicht gespeichert werden. Versuche es erneut.</string>
+    <string name="setup_cancel">Abbrechen</string>
+    <string name="setup_save">Speichern</string>
+    <string name="setup_saving">Wird gespeichert …</string>
+</resources>

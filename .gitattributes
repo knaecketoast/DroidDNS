@@ -1,0 +1,8 @@
+* text=auto eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.ps1 text eol=lf
+*.patch text eol=lf whitespace=-blank-at-eol,-space-before-tab
+# Preserve indentation in the original upstream notices.
+licenses/engine/ADDITIONAL-NOTICES.txt text eol=lf whitespace=-space-before-tab

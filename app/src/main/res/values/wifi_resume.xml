@@ -1,0 +1,17 @@
+<resources>
+    <string name="wifi_option">Automatically resume DNS on port 53 after Wi-Fi loss</string>
+    <string name="wifi_privacy">For this session only. Android requires precise location access while in use to identify your Wi-Fi network and access point. Identifiers stay in memory only. DroidDNS does not track your location.</string>
+    <string name="wifi_checking">Checking Wi-Fi and access point …</string>
+    <string name="wifi_permission">Turn on location and allow precise location while using the app. Then tap Refresh.</string>
+    <string name="wifi_unverified">DroidDNS cannot verify the Wi-Fi network. Check location permission and your connection. Use a saved, encrypted network.</string>
+    <string name="wifi_changed">The Wi-Fi network, access point or IP address changed. Check the connection and confirm startup again.</string>
+    <string name="wifi_optional">You can turn this option off and start the DNS server without automatic resumption.</string>
+    <string name="wifi_ready">Wi-Fi verified. This session can resume at the same access point with the same IP address.</string>
+    <string name="wifi_confirm">If Wi-Fi drops, DNS and administration pause. The ports stay reserved. Services resume automatically when Android reconnects to the same network and access point with the same IP address. Stop ends the session.</string>
+    <string name="wifi_active">Automatic resumption is on for this session. The Wi-Fi network, access point and IP address must stay the same.</string>
+    <string name="wifi_paused">Waiting for Wi-Fi</string>
+    <string name="wifi_paused_status">Services paused</string>
+    <string name="wifi_wait">DNS and administration are paused. The ports stay reserved. Services resume only when Android reconnects to the same Wi-Fi network and access point with the same IP address.</string>
+    <string name="wifi_stop">Stop also cancels automatic resumption.</string>
+    <string name="wifi_resume_failed">Services could not resume. Check Wi-Fi and start the DNS server again.</string>
+</resources>

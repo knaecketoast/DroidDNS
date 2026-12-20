@@ -1,0 +1,20 @@
+<resources>
+    <string name="upgrade_login">You can replace your generated login once. Your settings and filter lists will stay in place. Sign in again in your browser afterwards.</string>
+    <string name="setup_action">Choose username and password</string>
+    <string name="account_locked">DroidDNS cannot read your saved login. The server will stay off. Your settings are preserved.</string>
+    <string name="login_hint">Use the same username and password on your PC.</string>
+    <string name="setup_title">Set up your AdGuard Home login</string>
+    <string name="setup_intro">Choose your username and password here. If you enable administration on your home network, use the same login on your PC.</string>
+    <string name="setup_name">Username</string>
+    <string name="setup_name_rule">Use 1–32 characters from A–Z, a–z, 0–9, periods, underscores or hyphens. Start with a letter or digit.</string>
+    <string name="setup_password">Password</string>
+    <string name="setup_password_rule">At least 16 characters, up to 72 UTF-8 bytes. Spaces between words are fine. No leading or trailing spaces, line breaks or control characters.</string>
+    <string name="setup_confirmation">Repeat password</string>
+    <string name="setup_invalid_name">Check the length and characters of your username.</string>
+    <string name="setup_invalid_password">Check the length and characters of your password. Accented letters and emoji take up several bytes each.</string>
+    <string name="setup_mismatch">The passwords do not match.</string>
+    <string name="setup_failed">Could not save your login. Please try again.</string>
+    <string name="setup_cancel">Cancel</string>
+    <string name="setup_save">Save</string>
+    <string name="setup_saving">Saving …</string>
+</resources>

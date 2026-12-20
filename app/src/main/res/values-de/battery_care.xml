@@ -1,0 +1,38 @@
+<resources>
+    <string name="battery_percent">%1$d %%</string>
+    <string name="battery_temp">%1$.1f °C</string>
+    <string name="battery_temp_unknown">Temperatur unbekannt</string>
+    <string name="battery_absent">Android erkennt keinen Akku.</string>
+    <string name="battery_charging">Wird geladen</string>
+    <string name="battery_discharging">Wird entladen</string>
+    <string name="battery_full">Voll</string>
+    <string name="battery_not_charging">Wird derzeit nicht geladen</string>
+    <string name="battery_status_unknown">Ladestatus unbekannt</string>
+    <string name="battery_good">Android meldet keinen Akkufehler.</string>
+    <string name="battery_health_unknown">Akkuzustand unbekannt.</string>
+    <string name="battery_overheat">Android meldet einen überhitzten Akku.</string>
+    <string name="battery_cold">Android meldet einen zu kalten Akku.</string>
+    <string name="battery_voltage">Android meldet eine zu hohe Akkuspannung.</string>
+    <string name="battery_dead">Android meldet einen defekten Akku.</string>
+    <string name="battery_failure">Android meldet einen Akkufehler.</string>
+    <string name="battery_check">Unterbrich den Dauerbetrieb und lass den Akku prüfen.</string>
+    <string name="battery_hot">Temperaturwarnung ab %1$d °C. Trenne das Ladegerät und lass das Gerät abkühlen.</string>
+    <string name="battery_low">Akkustand niedrig. Prüfe die Stromversorgung.</string>
+    <string name="battery_target" formatted="false">Für den Dauerbetrieb als DNS-Server empfehlen wir eine Ladegrenze von 80 %.</string>
+    <string name="battery_no_control">Falls dein Gerät eine Ladegrenze unterstützt, kannst du sie in den Systemeinstellungen festlegen.</string>
+    <string name="battery_exempt">DroidDNS ist von der Android-Akkuoptimierung ausgenommen.</string>
+    <string name="battery_optimized">Die Android-Akkuoptimierung kann DroidDNS im Hintergrund einschränken.</string>
+    <string name="battery_optimizer_unknown">Status der Akkuoptimierung unbekannt.</string>
+    <string name="battery_control">Ladesteuerung öffnen</string>
+    <string name="battery_menu">Akkueinstellungen</string>
+    <string name="battery_settings">Android-Einstellungen</string>
+    <string name="battery_open_failed">Die Seite lässt sich nicht öffnen. Prüfe die Einstellungen direkt in Android.</string>
+    <string name="battery_options">Warnungen und Tipps</string>
+    <string name="battery_threshold">Warnen ab %1$d °C</string>
+    <string name="battery_threshold_hint">Du erhältst Warnungen nur bei laufendem Dienst und erlaubten Benachrichtigungen. DroidDNS ändert weder den Ladevorgang noch den Hitzeschutz.</string>
+    <string name="battery_setup">Halte das Gerät trocken, gut belüftet und vor direkter Sonne geschützt. Decke es nicht ab.</string>
+    <string name="battery_background">Erlaube DroidDNS für den Serverbetrieb, im Hintergrund zu laufen. Prüfe auch die Autostart-Einstellungen deines Geräts.</string>
+    <string name="battery_optimization">Akkuoptimierung öffnen</string>
+    <string name="battery_benefit">So verbringt der Akku am Netzteil weniger Zeit bei voller Ladung. Das kann seine Lebensdauer verlängern.</string>
+    <string name="battery_control_info">DroidDNS kann die eingestellte Ladegrenze weder auslesen noch ändern.</string>
+</resources>

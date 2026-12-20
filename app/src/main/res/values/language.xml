@@ -1,0 +1,26 @@
+<resources>
+    <string name="brand">DroidDNS</string>
+    <string name="language_prompt">Sprache wählen\nChoose your language</string>
+    <string name="language_scope">Für DroidDNS und AdGuard Home.\nFor DroidDNS and AdGuard Home.</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_en">English</string>
+    <string name="language">Language</string>
+    <string name="language_change">Change language. Current language is %1$s.</string>
+    <string name="language_hint">This changes the language in DroidDNS and AdGuard Home. Refresh any open browser tabs to see the change.</string>
+    <string name="language_failed">Speichern fehlgeschlagen. Bitte erneut versuchen.\nCould not save. Please try again.</string>
+    <string name="language_update">Could not save the language. Please try again.</string>
+    <string name="session_api">AdGuard Home is not responding. Check the connection and try again.</string>
+    <string name="session_storage">Check that the phone has free storage and try again.</string>
+    <string name="session_configuration">AdGuard Home could not read its settings. Your data has been kept.</string>
+    <string name="session_port_busy">The port is in use. Stop any other DNS service and try again.</string>
+    <string name="session_unexpected">Check the selected network and run the checks again.</string>
+    <string name="port_free">free</string>
+    <string name="port_used">in use</string>
+    <string name="port_denied">access denied</string>
+    <string name="port_lost">address unavailable</string>
+    <string name="port_unknown">unknown</string>
+    <string name="web_check">Web console</string>
+    <string name="uptime_value">%1$d min %2$d s</string>
+    <string name="port_row">%1$s · UDP %2$s · TCP %3$s</string>
+    <string name="web_unavailable">Android WebView is unavailable. Open http://127.0.0.1:8080/ in a browser on this device.</string>
+</resources>

@@ -1,0 +1,2016 @@
+{
+  "format": 1,
+  "version": "0.4.12-dev",
+  "date": "2026-12-20",
+  "scope": "External inputs and source references. See docs/SOURCES.md for the project sources, coverage and limitations.",
+  "files": [
+    {
+      "name": "androidx.activity:activity-compose:1.13.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.13.0/activity-compose-1.13.0-sources.jar",
+      "sha256": "968cda8fb2bf4c80f952b442d05657773e6e373507700e621d1092d43b6751c5",
+      "bytes": 21308
+    },
+    {
+      "name": "androidx.activity:activity-ktx:1.13.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.13.0/activity-ktx-1.13.0-sources.jar",
+      "sha256": "e3201cf6c56fade2fc70e2f70408260992b83ddf0ccf4b69221a98ae26c02d74",
+      "bytes": 4406
+    },
+    {
+      "name": "androidx.activity:activity:1.13.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.13.0/activity-1.13.0-sources.jar",
+      "sha256": "c7cf1b2e315e08867b10ef4505945d1993d90281445c65b929e81b9420216ce9",
+      "bytes": 69302
+    },
+    {
+      "name": "androidx.annotation:annotation-experimental:1.4.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+      "sha256": "783a221a7c1093ff8932053998a69a24489f7930806a32b55366108146d29c1d",
+      "bytes": 5257
+    },
+    {
+      "name": "androidx.annotation:annotation-jvm:1.9.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar",
+      "sha256": "c6ae897fbfb73ca09d4ae31a24bfff85c652097ad10644cdbb738488728cb39b",
+      "bytes": 71470
+    },
+    {
+      "name": "androidx.arch.core:core-common:2.2.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar",
+      "sha256": "563d430880d847890029234386ef03adb95403c34f3c9dec3a7002e2f4007ae4",
+      "bytes": 5684
+    },
+    {
+      "name": "androidx.arch.core:core-runtime:2.2.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar",
+      "sha256": "4adaab3a8ab711634d566d2e239e199af8b5ac92c1de85540dc34c7040754e96",
+      "bytes": 4715
+    },
+    {
+      "name": "androidx.autofill:autofill:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0-sources.jar",
+      "sha256": "05d18219a30b897f96b2eed2480329ce48da34cfba6416ecfde1289674a1f35f",
+      "bytes": 3715
+    },
+    {
+      "name": "androidx.collection:collection-jvm:1.5.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0-sources.jar",
+      "sha256": "bcc6197ec5fb349e86ae3ba6c94b164d3a9ac5a03d9f9c235d7c4eb24e5878b3",
+      "bytes": 288386
+    },
+    {
+      "name": "androidx.collection:collection-ktx:1.5.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.5.0/collection-ktx-1.5.0-sources.jar",
+      "sha256": "335a9cd93dcb4afab7c4daa34d5d4e24b38443ccef4ae5fffdfd6cf4f718b01e",
+      "bytes": 4426
+    },
+    {
+      "name": "androidx.compose.animation:animation-android:1.8.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.8.1/animation-android-1.8.1-sources.jar",
+      "sha256": "b579efb1b1e818cb02c77a18971a758bf41e1ed757c5ee68bc45108d4dbbfa06",
+      "bytes": 81711
+    },
+    {
+      "name": "androidx.compose.animation:animation-core-android:1.8.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.8.1/animation-core-android-1.8.1-sources.jar",
+      "sha256": "031c73801b3825e7a52fceadde3fc539ab95a95473d3bd70984af51772a22134",
+      "bytes": 113649
+    },
+    {
+      "name": "androidx.compose.foundation:foundation-android:1.8.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.8.1/foundation-android-1.8.1-sources.jar",
+      "sha256": "837c651512f7b6f518e958e772d07ef6c001b236505f7e1ac266b842a8236cf7",
+      "bytes": 951649
+    },
+    {
+      "name": "androidx.compose.foundation:foundation-layout-android:1.8.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.8.1/foundation-layout-android-1.8.1-sources.jar",
+      "sha256": "f5b56c09ffd861171f0d092998389e6ae7c863764e52cc09d8dc8127890a0bab",
+      "bytes": 104635
+    },
+    {
+      "name": "androidx.compose.material3:material3-android:1.4.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.4.0/material3-android-1.4.0-sources.jar",
+      "sha256": "3e3209422a382566a780e2c1410edd866e4474498098fdbcf942c690ade1ddaa",
+      "bytes": 703105
+    },
+    {
+      "name": "androidx.compose.material:material-ripple-android:1.8.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.8.1/material-ripple-android-1.8.1-sources.jar",
+      "sha256": "d2d0168acf371a8a036fb8ed6a41cb95ad5d6efd81818423dec488edacbf4585",
+      "bytes": 30928
+    },
+    {
+      "name": "androidx.compose.runtime:runtime-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.9.2/runtime-android-1.9.2-sources.jar",
+      "sha256": "387ef1a3a6c325c2b10783253bb52a6f073be54404357e77cde02cfc42e92028",
+      "bytes": 452339
+    },
+    {
+      "name": "androidx.compose.runtime:runtime-annotation-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.9.2/runtime-annotation-android-1.9.2-sources.jar",
+      "sha256": "7295f7ea24a5d238eca4cfa6e5aa009436870b1607cd554d39e4981de976c374",
+      "bytes": 11556
+    },
+    {
+      "name": "androidx.compose.runtime:runtime-saveable-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.9.2/runtime-saveable-android-1.9.2-sources.jar",
+      "sha256": "cf443b19a239099c7431cb4b04106e936e5c04d5867c553a70071350fc98c07f",
+      "bytes": 22236
+    },
+    {
+      "name": "androidx.compose.ui:ui-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.9.2/ui-android-1.9.2-sources.jar",
+      "sha256": "686fa94b2f8d6cbe3da3fdfe7143d11395ecede452feb191fe3555411bf0a9d7",
+      "bytes": 938929
+    },
+    {
+      "name": "androidx.compose.ui:ui-geometry-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.9.2/ui-geometry-android-1.9.2-sources.jar",
+      "sha256": "8b4ab7f4776d1e1d78fbdde46637bfe51f01e365d13d5253b905bf3f0361b0e0",
+      "bytes": 25602
+    },
+    {
+      "name": "androidx.compose.ui:ui-graphics-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.9.2/ui-graphics-android-1.9.2-sources.jar",
+      "sha256": "b988250c2f60bf85cedc8a45692b8350be3b1d5a1ca455bdc6811c4c6aaadb5e",
+      "bytes": 272280
+    },
+    {
+      "name": "androidx.compose.ui:ui-text-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.9.2/ui-text-android-1.9.2-sources.jar",
+      "sha256": "3e798b64144ddaa89b29b40c7d3b02dfed972e4337432ed309c2b8bf89a06bd3",
+      "bytes": 339410
+    },
+    {
+      "name": "androidx.compose.ui:ui-unit-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.9.2/ui-unit-android-1.9.2-sources.jar",
+      "sha256": "59140e3bd9540ff99f40c92874f54e5cfc92735c3c0a68acc7a01e0d0b07e525",
+      "bytes": 45495
+    },
+    {
+      "name": "androidx.compose.ui:ui-util-android:1.9.2",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.9.2/ui-util-android-1.9.2-sources.jar",
+      "sha256": "8a3779a18972952ce0834057c39bbe75c4d703c3a334fb687bc0fce81ab6b892",
+      "bytes": 19697
+    },
+    {
+      "name": "androidx.concurrent:concurrent-futures:1.1.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+      "sha256": "cc06fb6045a6c066f50e237a3c2126bc88c16d358a57b3612ba633c9f530b0a0",
+      "bytes": 19716
+    },
+    {
+      "name": "androidx.core:core-ktx:1.18.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.18.0/core-ktx-1.18.0-sources.jar",
+      "sha256": "e6b9f543692cc8b0c2a1b1edbb16acf23dde1846e58bb431ac9066f73140221b",
+      "bytes": 76346
+    },
+    {
+      "name": "androidx.core:core-viewtree:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-sources.jar",
+      "sha256": "7026f2086f667720c43d4ca6bc58ab016d122ae0a404ca94e5fef6a7090e0984",
+      "bytes": 6342
+    },
+    {
+      "name": "androidx.core:core:1.18.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.18.0/core-1.18.0-sources.jar",
+      "sha256": "986522d59cd0b6b01b67c43ccd5bad9d36368372aeac35003b16942e37a88f4c",
+      "bytes": 985289
+    },
+    {
+      "name": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-sources.jar",
+      "sha256": "0715571baa86e8f7683fcc1d59fe2881c5e8603af9ff212c82423ae098d34c62",
+      "bytes": 2651
+    },
+    {
+      "name": "androidx.emoji2:emoji2:1.4.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0-sources.jar",
+      "sha256": "5db44eec9cee653ba403f0e88a02ce41ab6301a0b7dd7cb35fc32f9747f2228b",
+      "bytes": 57705
+    },
+    {
+      "name": "androidx.graphics:graphics-path:1.0.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1-sources.jar",
+      "sha256": "9f1b5995b9577a8876525c3411ebb2a49f9ef0e875f6aec3059e807596dc6ca6",
+      "bytes": 9908
+    },
+    {
+      "name": "androidx.interpolator:interpolator:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar",
+      "sha256": "fa13ada71fe7bd9461f622f418e7c16a18e85da7708fb505c75229a9b8830345",
+      "bytes": 6655
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-java8:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.9.4/lifecycle-common-java8-2.9.4-sources.jar",
+      "sha256": "895e71679cd319db8140664d650af6695b0530f5896be9b8ecccd24cc4f6674f",
+      "bytes": 4452
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-jvm:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.9.4/lifecycle-common-jvm-2.9.4-sources.jar",
+      "sha256": "5764b2618dfb88b98668e5e84bec8e5af0e0c168d714687a0a3b3591f669846c",
+      "bytes": 32061
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-livedata-core:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.9.4/lifecycle-livedata-core-2.9.4-sources.jar",
+      "sha256": "c01b92cdc3d62ca3621ab3ffa98346253c4f6ccfa855bb57d53b654241a01a82",
+      "bytes": 12289
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-process:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.9.4/lifecycle-process-2.9.4-sources.jar",
+      "sha256": "3591d371c62f87ff407b3bc303689b33e1fd813aa5a799d02abbec92b8a4f2b0",
+      "bytes": 9772
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-runtime-android:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.9.4/lifecycle-runtime-android-2.9.4-sources.jar",
+      "sha256": "df2a5880a320144ece50e794a75fa45a87802d92a033fd3d283503c07a718b67",
+      "bytes": 23063
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.9.4/lifecycle-runtime-compose-android-2.9.4-sources.jar",
+      "sha256": "60f77ad98798c212db32fc534e3e481f7f517b002ab293a31ba36f749dc7e8d1",
+      "bytes": 15314
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.9.4/lifecycle-runtime-ktx-android-2.9.4-sources.jar",
+      "sha256": "c5df5b7bfa9c6d61ef14047bd9de207db688188c0d5d7b5f5c4ad6613806b1fc",
+      "bytes": 4448
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-viewmodel-android:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.9.4/lifecycle-viewmodel-android-2.9.4-sources.jar",
+      "sha256": "7fc71221f470885593b974fe086e5b14ee24669a94c010254de1c64fb4c2218d",
+      "bytes": 42786
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.9.4/lifecycle-viewmodel-ktx-2.9.4-sources.jar",
+      "sha256": "f15c9fbd9ade832f04d2deed9cdc1732697e63b8c34ffae0ada712197abcc6ec",
+      "bytes": 4456
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.9.4/lifecycle-viewmodel-savedstate-android-2.9.4-sources.jar",
+      "sha256": "743019a7d172beaa5823675df52affcef66ccc4ef8716e4494fd46bf5a315a13",
+      "bytes": 30198
+    },
+    {
+      "name": "androidx.navigationevent:navigationevent-android:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-android/1.0.0/navigationevent-android-1.0.0-sources.jar",
+      "sha256": "1771b427dc8974d4dc07975ddb52b611cd0d5bd8115de6e49a6fa8762e0f13a1",
+      "bytes": 40676
+    },
+    {
+      "name": "androidx.navigationevent:navigationevent-compose-android:1.0.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/navigationevent/navigationevent-compose-android/1.0.0/navigationevent-compose-android-1.0.0-sources.jar",
+      "sha256": "0781754e368262504f08e63eabcf580e58cb73f6126c9484f64da6a1e0d1cfcf",
+      "bytes": 14442
+    },
+    {
+      "name": "androidx.profileinstaller:profileinstaller:1.4.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0-sources.jar",
+      "sha256": "7b8637080b47188656fd54dab66e9270334242d277d2a8e3c46691c3afa152a0",
+      "bytes": 44238
+    },
+    {
+      "name": "androidx.savedstate:savedstate-android:1.3.3",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.3.3/savedstate-android-1.3.3-sources.jar",
+      "sha256": "6749d720e67c3bcfef3380ba4b98ccafb6a9a57d9298d8abaa17242351a53224",
+      "bytes": 55260
+    },
+    {
+      "name": "androidx.savedstate:savedstate-compose-android:1.3.3",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-compose-android/1.3.3/savedstate-compose-android-1.3.3-sources.jar",
+      "sha256": "e5e73c5468cb23da524156e64051417342e21c9bcfdefc1ae3a939a54c7ad5f5",
+      "bytes": 12210
+    },
+    {
+      "name": "androidx.savedstate:savedstate-ktx:1.3.3",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.3.3/savedstate-ktx-1.3.3-sources.jar",
+      "sha256": "b1e8d78600a68fb3c0029793146ac07ea0335819f813554e85c568caa35cb5e4",
+      "bytes": 4426
+    },
+    {
+      "name": "androidx.startup:startup-runtime:1.1.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+      "sha256": "53e03bc065b26b2227b5fdca6776cbfa0d1a69afb8f3c1e96c1743fa54320196",
+      "bytes": 6839
+    },
+    {
+      "name": "androidx.tracing:tracing:1.2.0",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar",
+      "sha256": "3daf3a210e213f1675e6ea9ae2a9c0b9c837b42805835b65d999eca58fbddc90",
+      "bytes": 6669
+    },
+    {
+      "name": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "type": "android",
+      "url": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+      "sha256": "135016af471acf4cd9583d36ceb779710c6b46812ccaaef7c526d5d60eae6b0b",
+      "bytes": 21164
+    },
+    {
+      "name": "com.google.guava:listenablefuture:1.0",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar",
+      "sha256": "3d1bd8d4a39b293612a40e547ec51d9ce34fa638d7adeae83871cdbe2923b161",
+      "bytes": 4021
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib:2.2.10",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.10/kotlin-stdlib-2.2.10-sources.jar",
+      "sha256": "2983f21e626325f256bc4443c7fe45a83912bba077be119142f68210c0548173",
+      "bytes": 698990
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.10.2/kotlinx-coroutines-android-1.10.2-sources.jar",
+      "sha256": "e903e0f46b8c5337816f2492ac3f9f543cb21ebf6b80fd0dbfe8cf38d1f3ebcf",
+      "bytes": 7783
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2-sources.jar",
+      "sha256": "cd86e9635cc7ac1b7d9854ed589e3041fb11cc67d2273e7d312278ba5628e2c8",
+      "bytes": 409492
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar",
+      "sha256": "d084ce9bf130919d4b899db09896531440d1e330919187c7932d7fe0fa5257b8",
+      "bytes": 106717
+    },
+    {
+      "name": "org.jetbrains:annotations:23.0.0",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+      "sha256": "ff2309b42f7584520497bb48bc609aca04c9886cf48708f14be83f00423ec144",
+      "bytes": 37462
+    },
+    {
+      "name": "org.jspecify:jspecify:1.0.0",
+      "type": "android",
+      "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+      "sha256": "adf0898191d55937fb3192ba971826f4f294292c4a960740f3c27310e7b70296",
+      "bytes": 11996
+    },
+    {
+      "name": "Public Suffix List",
+      "type": "data",
+      "url": "https://raw.githubusercontent.com/publicsuffix/list/d6c92f1bbb7433e5db7b8405c25d4035fb8ff376/public_suffix_list.dat",
+      "sha256": "a5638281157e8c902b127a5376f9ea2d024bf2ee11524133a6a76cd1d14ee7be",
+      "bytes": 330467
+    },
+    {
+      "name": "AdGuard Home v1.0.2",
+      "type": "engine",
+      "url": "https://codeload.github.com/AdguardTeam/AdGuardHome/tar.gz/f22b1d1a1418189d6d2b07742f25df6fc3c4b32b",
+      "sha256": "fa20e073ff9adf0df9467f8d26c23f5fe20f8ae86e588cd5691de7c659ab4de4",
+      "bytes": 3879315
+    },
+    {
+      "name": "github.com/AdguardTeam/dnscrypt@v0.0.3",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/!adguard!team/dnscrypt/@v/v0.0.3.zip",
+      "sha256": "2b7cd9b54831938d4c0a57aee6cd8daa7d58a2e30177bb61d2653a3e54187a55",
+      "bytes": 99574
+    },
+    {
+      "name": "github.com/AdguardTeam/dnsproxy@v0.87.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/!adguard!team/dnsproxy/@v/v0.87.0.zip",
+      "sha256": "9f3a80e40a5fc34ab50f855741258c93deca3120595580f8f93f334ef0d31f1e",
+      "bytes": 335730
+    },
+    {
+      "name": "github.com/AdguardTeam/golibs@v0.35.22",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/!adguard!team/golibs/@v/v0.35.22.zip",
+      "sha256": "c6ca24d8ab154134299fa16d95d32534db74cf74859153c17db91fa9ec28875d",
+      "bytes": 348320
+    },
+    {
+      "name": "github.com/AdguardTeam/urlfilter@v0.23.4",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/!adguard!team/urlfilter/@v/v0.23.4.zip",
+      "sha256": "2847336d3cb1bc2b10b924ddab087b8922f7b635a8a93a66189a9d895667466f",
+      "bytes": 5795263
+    },
+    {
+      "name": "github.com/NYTimes/gziphandler@v1.1.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/!n!y!times/gziphandler/@v/v1.1.1.zip",
+      "sha256": "2948d9f70e4388f13f4ed9400df41dca60841059f7dcc30cf909c82796cc705a",
+      "bytes": 55401
+    },
+    {
+      "name": "github.com/ameshkov/dnsstamps@v1.0.3",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/ameshkov/dnsstamps/@v/v1.0.3.zip",
+      "sha256": "73de582f2a70eb49f7abf2f9e34e4a5320e0d87adcd1a975e24de0d6880642a5",
+      "bytes": 6809
+    },
+    {
+      "name": "github.com/beefsack/go-rate@v0.0.0-20220214233405-116f4ca011a0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/beefsack/go-rate/@v/v0.0.0-20220214233405-116f4ca011a0.zip",
+      "sha256": "dac2688156135a7496848485b8cfcc33d1a8d946d108bb8bd3ab8288213a785e",
+      "bytes": 4837
+    },
+    {
+      "name": "github.com/bluele/gcache@v0.0.2",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/bluele/gcache/@v/v0.0.2.zip",
+      "sha256": "6b74bf6b1a6c2d961e2cb6bd01f42d37f6f70bc340394a0b052a65486e26df7f",
+      "bytes": 24701
+    },
+    {
+      "name": "github.com/c2h5oh/datasize@v0.0.0-20231215233829-aa82cc1e6500",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/c2h5oh/datasize/@v/v0.0.0-20231215233829-aa82cc1e6500.zip",
+      "sha256": "fc60d9568be19ddb755036c3079719da4630aa65dca12ac6d366d69ce19b1f5b",
+      "bytes": 5939
+    },
+    {
+      "name": "github.com/digineo/go-ipset/v2@v2.2.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/digineo/go-ipset/v2/@v/v2.2.1.zip",
+      "sha256": "34ae0fea404bca93ebff427f2ae4b18954bd84191d2329a45d7a98609d67d2af",
+      "bytes": 16053
+    },
+    {
+      "name": "github.com/fsnotify/fsnotify@v1.10.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.zip",
+      "sha256": "b2c6a334e0d518da2e046066bdd9da34cb26bad6df9f17701802d3de522ab016",
+      "bytes": 120092
+    },
+    {
+      "name": "github.com/go-ping/ping@v1.2.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/go-ping/ping/@v/v1.2.0.zip",
+      "sha256": "d9ee2bd993b0b611db758459f5c9398ab3358d0f8c1f652e253b8cb0028898dc",
+      "bytes": 21124
+    },
+    {
+      "name": "github.com/google/go-cmp@v0.7.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip",
+      "sha256": "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539",
+      "bytes": 130179
+    },
+    {
+      "name": "github.com/google/gopacket@v1.1.19",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/google/gopacket/@v/v1.1.19.zip",
+      "sha256": "fc8cbe2239683199e677cb39f9303ae8d4a365f3c8cd8a2dcfa1f14c41bcff88",
+      "bytes": 1104735
+    },
+    {
+      "name": "github.com/google/renameio/v2@v2.0.2",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/google/renameio/v2/@v/v2.0.2.zip",
+      "sha256": "4ea1f7ec938cc2206827f129f40ed9a266f4df30198fcff08de07da4b72276cb",
+      "bytes": 24151
+    },
+    {
+      "name": "github.com/google/uuid@v1.6.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip",
+      "sha256": "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed",
+      "bytes": 31981
+    },
+    {
+      "name": "github.com/gopacket/gopacket@v1.8.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/gopacket/gopacket/@v/v1.8.0.zip",
+      "sha256": "d795fd85fe199ad8917afc19273584e93f47e63c875969c14c688a70098d1fc5",
+      "bytes": 4233760
+    },
+    {
+      "name": "github.com/insomniacslk/dhcp@v0.0.0-20261014062924-c6bb46ad3f3a",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/insomniacslk/dhcp/@v/v0.0.0-20261014062924-c6bb46ad3f3a.zip",
+      "sha256": "17db7085371a03f9ee77a676430d0bd56ead13e202c27cc30c85b8d0d4a47b67",
+      "bytes": 253569
+    },
+    {
+      "name": "github.com/kardianos/service@v1.2.4",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/kardianos/service/@v/v1.2.4.zip",
+      "sha256": "668913cfca77d5ff0d8ec9006466f324365a19fe8e8fb870abe11bcfec681127",
+      "bytes": 55404
+    },
+    {
+      "name": "github.com/mdlayher/ethernet@v0.0.0-20220221185849-529eae5b6118",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/mdlayher/ethernet/@v/v0.0.0-20220221185849-529eae5b6118.zip",
+      "sha256": "87c8f60bacaa86dc4fdddb44fbfb4fbb69bb48100940f28b448615501e018bf1",
+      "bytes": 14727
+    },
+    {
+      "name": "github.com/mdlayher/netlink@v1.11.2",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/mdlayher/netlink/@v/v1.11.2.zip",
+      "sha256": "2fbb8a5962c22dfdeaecd18bc2a1215e863bfcfa2ba1a28a3703ce0ae014ba4a",
+      "bytes": 75541
+    },
+    {
+      "name": "github.com/mdlayher/packet@v1.2.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/mdlayher/packet/@v/v1.2.0.zip",
+      "sha256": "5fb98cac3739a74505de808b321c3df8b47066f013d4a40a0e1dc4479b7eb187",
+      "bytes": 18527
+    },
+    {
+      "name": "github.com/mdlayher/socket@v0.8.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.8.0.zip",
+      "sha256": "6e13014a2a6704f8b216b55071ce565415b90d44234b4b2c63be3ed057242efb",
+      "bytes": 39642
+    },
+    {
+      "name": "github.com/miekg/dns@v1.1.73",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/miekg/dns/@v/v1.1.73.zip",
+      "sha256": "bbed3c53b503db53002598615bf9bdb59918a6f9d72bd9151e0c52ab19e22a6f",
+      "bytes": 265362
+    },
+    {
+      "name": "github.com/patrickmn/go-cache@v2.1.0+incompatible",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/patrickmn/go-cache/@v/v2.1.0+incompatible.zip",
+      "sha256": "d5d1c13e3c9cfeb04a943f656333ec68627dd6ce136af67e2aa5881ad7353c55",
+      "bytes": 15715
+    },
+    {
+      "name": "github.com/pierrec/lz4/v4@v4.1.33",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.33.zip",
+      "sha256": "b848476e729bbdf587a80940fa84b45680a63052e6c021201baa38ee61275686",
+      "bytes": 41771370
+    },
+    {
+      "name": "github.com/pkg/errors@v0.9.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip",
+      "sha256": "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07",
+      "bytes": 17866
+    },
+    {
+      "name": "github.com/quic-go/qpack@v0.6.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/quic-go/qpack/@v/v0.6.0.zip",
+      "sha256": "3ac037cd1747420bc00bd6a793b4b197a2359fc354de12dc2187477417564914",
+      "bytes": 48205
+    },
+    {
+      "name": "github.com/quic-go/quic-go@v0.65.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/quic-go/quic-go/@v/v0.65.0.zip",
+      "sha256": "12e761f45788a5d0c1485930d899f1d0ccdf616ba861a4f3e70dca465ac625c5",
+      "bytes": 1064664
+    },
+    {
+      "name": "github.com/robfig/cron/v3@v3.0.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/robfig/cron/v3/@v/v3.0.1.zip",
+      "sha256": "ebe6454642220832a451b8cc50eae5f9150fd8d36b90b242a5de27676be86c70",
+      "bytes": 32161
+    },
+    {
+      "name": "github.com/stretchr/testify@v1.12.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip",
+      "sha256": "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f",
+      "bytes": 208461
+    },
+    {
+      "name": "github.com/ti-mo/netfilter@v0.5.3",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/ti-mo/netfilter/@v/v0.5.3.zip",
+      "sha256": "f82201d794151ede3d169295316152475e07e2edcc4682b7ab565304193525dd",
+      "bytes": 22924
+    },
+    {
+      "name": "github.com/u-root/uio@v0.0.0-20240224005618-d2acac8f3701",
+      "type": "go",
+      "url": "https://proxy.golang.org/github.com/u-root/uio/@v/v0.0.0-20240224005618-d2acac8f3701.zip",
+      "sha256": "f6e8f912e968744999d508c3df54f0308aaf337052a8d0bd3edd72583adfd9cd",
+      "bytes": 41020
+    },
+    {
+      "name": "go.etcd.io/bbolt@v1.5.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/go.etcd.io/bbolt/@v/v1.5.0.zip",
+      "sha256": "2c350ca36afba707b917529a8049b001c71915c99c152d5e2600ed4bac6fbc37",
+      "bytes": 255081
+    },
+    {
+      "name": "go.yaml.in/yaml/v3@v3.0.6",
+      "type": "go",
+      "url": "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.6.zip",
+      "sha256": "5ec6b154ced05b5fe8b15aef1287d647a70c9a53f43aa14e42d2bb5aee6cffac",
+      "bytes": 112444
+    },
+    {
+      "name": "go.yaml.in/yaml/v4@v4.0.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/go.yaml.in/yaml/v4/@v/v4.0.0.zip",
+      "sha256": "06fd129dc0c517aacd9d50d1dfafa2b9aea04017959786aa77edf3a21d00cb00",
+      "bytes": 680219
+    },
+    {
+      "name": "golang.org/x/crypto@v0.60.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/crypto/@v/v0.60.0.zip",
+      "sha256": "9e6c799df7d9d95a47ca1773ba0d141ca6068059c9169bc79c18fe0e5b5e27a1",
+      "bytes": 2196107
+    },
+    {
+      "name": "golang.org/x/exp@v0.0.0-20261119141654-b15d094f3610",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20261119141654-b15d094f3610.zip",
+      "sha256": "f23e0bb92822f5c82864ef4cf73396d9ce971b0c633240f8384d33d0d3782902",
+      "bytes": 671415
+    },
+    {
+      "name": "golang.org/x/net@v0.64.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/net/@v/v0.64.0.zip",
+      "sha256": "d6118fb0b4e314f520d73c7e3eed71f5442cdeeb49e6ef141b8826f95d5080d7",
+      "bytes": 1876993
+    },
+    {
+      "name": "golang.org/x/sync@v0.25.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.zip",
+      "sha256": "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0",
+      "bytes": 26257
+    },
+    {
+      "name": "golang.org/x/sys@v0.50.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip",
+      "sha256": "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6",
+      "bytes": 2120584
+    },
+    {
+      "name": "golang.org/x/text@v0.44.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip",
+      "sha256": "e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202",
+      "bytes": 7338565
+    },
+    {
+      "name": "gonum.org/v1/gonum@v0.17.0",
+      "type": "go",
+      "url": "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip",
+      "sha256": "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501",
+      "bytes": 4678507
+    },
+    {
+      "name": "gopkg.in/natefinch/lumberjack.v2@v2.2.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/gopkg.in/natefinch/lumberjack.v2/@v/v2.2.1.zip",
+      "sha256": "e28804b050e7debf4f5b2dd8d241d804f5d592d0519b6e7a3dc9d4cce6f075b3",
+      "bytes": 18115
+    },
+    {
+      "name": "howett.net/plist@v1.0.1",
+      "type": "go",
+      "url": "https://proxy.golang.org/howett.net/plist/@v/v1.0.1.zip",
+      "sha256": "a73da26d715d28d6086411893d10d9efdf7c023f208518180aeaec7da7485a21",
+      "bytes": 72046
+    },
+    {
+      "name": "@adguard/translate@1.0.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@adguard/translate/-/translate-1.0.2.tgz",
+      "sha256": "9f6202c887d4b23605d5afa4beaed18d36bdec59c79eba5151d5497f36999ed5",
+      "bytes": 25669,
+      "source": "https://github.com/AdguardTeam/translate/tree/c7b7b756e204ab041b61e7752f4d11a245c74e4b",
+      "evidence": "tag",
+      "tag": "v1.0.2"
+    },
+    {
+      "name": "@ark-ui/solid@5.37.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@ark-ui/solid/-/solid-5.37.1.tgz",
+      "sha256": "7ef5a8a53f74c2506089f63908a051028d45e10f7abc9a8717a3f5298283421a",
+      "bytes": 220353,
+      "source": "https://github.com/chakra-ui/ark/tree/a0d58e79caba77d9fdf6a8a19f9b8ae079b6bed0",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "@floating-ui/core@1.7.5",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.7.5.tgz",
+      "sha256": "446c42c9f15757f3caaa878d66ac98c75ebcc690fb7f12d8ca6cca6a4fcd8f98",
+      "bytes": 44438,
+      "source": "https://github.com/floating-ui/floating-ui/tree/d8020ee98c702caa31fa9b4d929ca782c6b58c59",
+      "evidence": "tag",
+      "tag": "@floating-ui/core@1.7.5"
+    },
+    {
+      "name": "@floating-ui/dom@1.7.6",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.6.tgz",
+      "sha256": "d43ec2cc7f342d349a2057e3aecd3626c464e974a49e10522564fe21f6b11b21",
+      "bytes": 33879,
+      "source": "https://github.com/floating-ui/floating-ui/tree/d8020ee98c702caa31fa9b4d929ca782c6b58c59",
+      "evidence": "tag",
+      "tag": "@floating-ui/dom@1.7.6"
+    },
+    {
+      "name": "@floating-ui/utils@0.2.11",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.11.tgz",
+      "sha256": "c900407c5867c232dcb1923018c6238f4229895abbe332915689194cd994f0d1",
+      "bytes": 9705,
+      "source": "https://github.com/floating-ui/floating-ui/tree/d8020ee98c702caa31fa9b4d929ca782c6b58c59",
+      "evidence": "tag",
+      "tag": "@floating-ui/utils@0.2.11"
+    },
+    {
+      "name": "@internationalized/date@3.12.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@internationalized/date/-/date-3.12.2.tgz",
+      "sha256": "f1f45755dae63c8f09e062300ab1f4a84b09b1d1b34d9da083665c0ab171afb4",
+      "bytes": 171069,
+      "source": "https://github.com/adobe/react-spectrum/tree/3577a20859b9585a000010c720f6ee39c1c588cc",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "@internationalized/number@3.6.6",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@internationalized/number/-/number-3.6.6.tgz",
+      "sha256": "36223e200c064d173c3cc6e38b2dcc5d096e0c9b2dfb823df49248f85725d26b",
+      "bytes": 31600,
+      "source": "https://github.com/adobe/react-spectrum/tree/a6999bdf494a2e9c0381a5881908328bdd22ddae",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "@kurkle/color@0.3.4",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@kurkle/color/-/color-0.3.4.tgz",
+      "sha256": "35076f10eb04bd3ddfa41aa3a5ea3d4107feaec333299aa722fbfbde85043e37",
+      "bytes": 20813,
+      "source": "https://github.com/kurkle/color/tree/a0c1acd578abdff7918fcd4365a9651639872412",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "@modular-forms/solid@0.25.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@modular-forms/solid/-/solid-0.25.1.tgz",
+      "sha256": "b06c9447b82205e4a27dee56654b0eb2ede4ac4954bd70e29925d1099754b31c",
+      "bytes": 126798,
+      "source": "https://github.com/fabian-hiller/modular-forms/tree/9bdade59fbf584ada0289a8b3734c5117ab7f0a2",
+      "evidence": "tag",
+      "tag": "v0.25.1-solid"
+    },
+    {
+      "name": "@solid-primitives/keyed@1.5.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@solid-primitives/keyed/-/keyed-1.5.3.tgz",
+      "sha256": "a8d0824132502bb1c9ac7e9cf20c8529eae1c64c13a1c5199aba34bfbcc3fea5",
+      "bytes": 6099,
+      "source": "https://github.com/solidjs-community/solid-primitives/tree/507ff661656cd51e3c280d0776054f487f0507de",
+      "evidence": "tag",
+      "tag": "@solid-primitives/keyed@1.5.3"
+    },
+    {
+      "name": "@solid-primitives/refs@1.1.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@solid-primitives/refs/-/refs-1.1.3.tgz",
+      "sha256": "845d64ae874d15087f3fa246185350ae4739827d7c2b6985e6c7c22b1d69c92d",
+      "bytes": 5032,
+      "source": "https://github.com/solidjs-community/solid-primitives/tree/af34b836baba599c525d0db4b1c9871dd0b13f27",
+      "evidence": "tag",
+      "tag": "@solid-primitives/refs@1.1.3"
+    },
+    {
+      "name": "@solid-primitives/transition-group@1.1.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@solid-primitives/transition-group/-/transition-group-1.1.2.tgz",
+      "sha256": "5b9cb4c0e8b0a29009fbcaa1607ee588d593177b83b3cc35784170b32184e2b1",
+      "bytes": 5777,
+      "source": "https://github.com/solidjs-community/solid-primitives/tree/47a9113d517177815597ffc3547c8dc60d23ed20",
+      "evidence": "tag",
+      "tag": "@solid-primitives/transition-group@1.1.2"
+    },
+    {
+      "name": "@solid-primitives/utils@6.4.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@solid-primitives/utils/-/utils-6.4.0.tgz",
+      "sha256": "cbfc6e77e099a57be8fa9772e412f486bac687d06994ab6558c1bb688449e002",
+      "bytes": 13364,
+      "source": "https://github.com/solidjs-community/solid-primitives/tree/af34b836baba599c525d0db4b1c9871dd0b13f27",
+      "evidence": "tag",
+      "tag": "@solid-primitives/utils@6.4.0"
+    },
+    {
+      "name": "@solidjs/router@0.15.4",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@solidjs/router/-/router-0.15.4.tgz",
+      "sha256": "fc60f9573e8ac342ad5507a158053b804dae28dd30f6866add107b63deee9357",
+      "bytes": 51478,
+      "source": "https://github.com/solidjs/solid-router/tree/890c520d511fc7a6f5de0e6a4a34cba283de4c4b",
+      "evidence": "version-history"
+    },
+    {
+      "name": "@swc/helpers@0.5.23",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.23.tgz",
+      "sha256": "3de0ff851b7c1d1c7d79655750b18a3b48cf59f56c8fec7bf8a29b250405b945",
+      "bytes": 64793,
+      "source": "https://github.com/swc-project/swc/tree/568b0b490d00e60c5a93e315648d1fb954e9c761",
+      "evidence": "npm-attestation-metadata"
+    },
+    {
+      "name": "@zag-js/accordion@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/accordion/-/accordion-1.41.2.tgz",
+      "sha256": "d60fe1c1ff09cc2d8e0a8f49ac741172259923fb554c811667145d5f669a093d",
+      "bytes": 7685,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/accordion@1.41.2"
+    },
+    {
+      "name": "@zag-js/anatomy@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/anatomy/-/anatomy-1.41.2.tgz",
+      "sha256": "50796937d96a70281cef69024dcbb69484da273d6ac0893a00222c63330f1cde",
+      "bytes": 2777,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/anatomy@1.41.2"
+    },
+    {
+      "name": "@zag-js/angle-slider@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/angle-slider/-/angle-slider-1.41.2.tgz",
+      "sha256": "32721cc87d946fac7d4a4f25bd316b9c1b186580ece336c5b611da072c0c7e17",
+      "bytes": 9275,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/angle-slider@1.41.2"
+    },
+    {
+      "name": "@zag-js/aria-hidden@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/aria-hidden/-/aria-hidden-1.41.2.tgz",
+      "sha256": "2c6b3d13fe17d2b0d483888223bc6e1c045350f87094f1afdf06486c71deda6e",
+      "bytes": 4435,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/aria-hidden@1.41.2"
+    },
+    {
+      "name": "@zag-js/async-list@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/async-list/-/async-list-1.41.2.tgz",
+      "sha256": "b9191c72f1a08e4050eda6c17a9d0fa8382b2252c6b73c561836cd08f9ddbb9e",
+      "bytes": 6879,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/async-list@1.41.2"
+    },
+    {
+      "name": "@zag-js/auto-resize@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/auto-resize/-/auto-resize-1.41.2.tgz",
+      "sha256": "152efb5bc1ccc3f5506524599b85011e74e015f0f42620f93c716f7b7e8e66e4",
+      "bytes": 4325,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/auto-resize@1.41.2"
+    },
+    {
+      "name": "@zag-js/avatar@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/avatar/-/avatar-1.41.2.tgz",
+      "sha256": "02388c3d2a1e1d68a1cc5fde9ec6a55f2f7a7b38017e0c7fb9368390142b94d2",
+      "bytes": 5904,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/avatar@1.41.2"
+    },
+    {
+      "name": "@zag-js/carousel@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/carousel/-/carousel-1.41.2.tgz",
+      "sha256": "5b66063c9bd464ce965ef0a075bdd7d8aa1d1ef6eb2a1093d7612398bb963185",
+      "bytes": 18426,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/carousel@1.41.2"
+    },
+    {
+      "name": "@zag-js/cascade-select@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/cascade-select/-/cascade-select-1.41.2.tgz",
+      "sha256": "05cbe86c891771257f8458f14e6aee1ff27ec29e8317f484efbc581d5add8d8e",
+      "bytes": 26621,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/cascade-select@1.41.2"
+    },
+    {
+      "name": "@zag-js/checkbox@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/checkbox/-/checkbox-1.41.2.tgz",
+      "sha256": "4ba4cbaae065759c511265083b6a6262eebac0e995becebf8f30061f72a4769a",
+      "bytes": 7869,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/checkbox@1.41.2"
+    },
+    {
+      "name": "@zag-js/clipboard@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/clipboard/-/clipboard-1.41.2.tgz",
+      "sha256": "f9aea7f56a9a8b8099b47a10eeaf436074dd26f4ad15fdbd3dc41773c1a1a7cf",
+      "bytes": 6834,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/clipboard@1.41.2"
+    },
+    {
+      "name": "@zag-js/collapsible@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/collapsible/-/collapsible-1.41.2.tgz",
+      "sha256": "e6d26b014130aa73ff30997f22cb94d9c3f438513a04e5a09181dd208995c861",
+      "bytes": 7631,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/collapsible@1.41.2"
+    },
+    {
+      "name": "@zag-js/collection@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/collection/-/collection-1.41.2.tgz",
+      "sha256": "c85e9943a07a075451522af94b41d95ee79511916f6aac76589d32cac73e7bdd",
+      "bytes": 27541,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/collection@1.41.2"
+    },
+    {
+      "name": "@zag-js/color-picker@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/color-picker/-/color-picker-1.41.2.tgz",
+      "sha256": "8254166085f803de36e44993e5943b48e30cc87f6a93fc5913f28dc0472d03a1",
+      "bytes": 27348,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/color-picker@1.41.2"
+    },
+    {
+      "name": "@zag-js/color-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/color-utils/-/color-utils-1.41.2.tgz",
+      "sha256": "1be69018434b542c3398cdc0540eebc7704b153234721f201102ac9d4f9a7b4e",
+      "bytes": 16515,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/color-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/combobox@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/combobox/-/combobox-1.41.2.tgz",
+      "sha256": "3adb43c4d4d3434e39f2c0f6741415e83b2c1e1058193f987c0fca93b00f6e82",
+      "bytes": 26099,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/combobox@1.41.2"
+    },
+    {
+      "name": "@zag-js/core@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/core/-/core-1.41.2.tgz",
+      "sha256": "a32102034dd82dd17e3f7ed01dd7b7cad61591fbaeef7c45af92440f95ed547c",
+      "bytes": 10993,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/core@1.41.2"
+    },
+    {
+      "name": "@zag-js/date-input@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/date-input/-/date-input-1.41.2.tgz",
+      "sha256": "9b7229ad724507920b90fdc743e5da8813fa97a3b293daf4249357418fd33dff",
+      "bytes": 43892,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/date-input@1.41.2"
+    },
+    {
+      "name": "@zag-js/date-picker@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/date-picker/-/date-picker-1.41.2.tgz",
+      "sha256": "6d86bc59a7d26bdf295d5e8bb7108da8f7d6d2ee8fe4e3b12183d8bd687b1bc2",
+      "bytes": 46006,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/date-picker@1.41.2"
+    },
+    {
+      "name": "@zag-js/date-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/date-utils/-/date-utils-1.41.2.tgz",
+      "sha256": "9afc68b7b7cca32045eef304ca0821142f5be2f782e6e1ff3f0ddce09d2adc7b",
+      "bytes": 16987,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/date-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/dialog@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/dialog/-/dialog-1.41.2.tgz",
+      "sha256": "38ef675facb0fe3a30296730fd3f9c99c2fa8e1dbd4b6172533748c1932e98e9",
+      "bytes": 8969,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/dialog@1.41.2"
+    },
+    {
+      "name": "@zag-js/dismissable@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/dismissable/-/dismissable-1.41.2.tgz",
+      "sha256": "7939c607dd04419193ee507058d89ebe378c1d881973b296ee6cdc665eb0c9fe",
+      "bytes": 7733,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/dismissable@1.41.2"
+    },
+    {
+      "name": "@zag-js/dom-query@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/dom-query/-/dom-query-1.41.2.tgz",
+      "sha256": "078510c116b707aa65c02e77f4ac945e2831e2608747af3314a847a4a13add5b",
+      "bytes": 49485,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/dom-query@1.41.2"
+    },
+    {
+      "name": "@zag-js/drawer@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/drawer/-/drawer-1.41.2.tgz",
+      "sha256": "fba388a55444f0de43173b90e373ae4ed2ab1c1b9085e8dd84c23b9a98e58a72",
+      "bytes": 67375,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/drawer@1.41.2"
+    },
+    {
+      "name": "@zag-js/editable@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/editable/-/editable-1.41.2.tgz",
+      "sha256": "584da75f8b61236c4f4889631b4b0777bb21bb3a31f3abd9d3138240487ea439",
+      "bytes": 10806,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/editable@1.41.2"
+    },
+    {
+      "name": "@zag-js/file-upload@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/file-upload/-/file-upload-1.41.2.tgz",
+      "sha256": "7eed4749a7f576c4d137dd56346caee1058454b76cc14ea5acb00512dfcbeb0f",
+      "bytes": 16159,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/file-upload@1.41.2"
+    },
+    {
+      "name": "@zag-js/file-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/file-utils/-/file-utils-1.41.2.tgz",
+      "sha256": "6a248f649683e61a18361405d83334542ad5b9a8dc5449cc477ba2147ef02e4c",
+      "bytes": 11834,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/file-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/floating-panel@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/floating-panel/-/floating-panel-1.41.2.tgz",
+      "sha256": "549ab9687c8277e8b7013ebe783ff99255153cbdd07f1ec019e417a156b57b4a",
+      "bytes": 19627,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/floating-panel@1.41.2"
+    },
+    {
+      "name": "@zag-js/focus-trap@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/focus-trap/-/focus-trap-1.41.2.tgz",
+      "sha256": "5463289e2a9592120c82a751025033ee66ad077888ec4fb897a143e774c0c99c",
+      "bytes": 15395,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/focus-trap@1.41.2"
+    },
+    {
+      "name": "@zag-js/focus-visible@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/focus-visible/-/focus-visible-1.41.2.tgz",
+      "sha256": "cbc33d51e9a3359ae4a056e902317c1b3e4cc9d5f3a52e1f7b74cdc7648c5bba",
+      "bytes": 4321,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/focus-visible@1.41.2"
+    },
+    {
+      "name": "@zag-js/highlight-word@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/highlight-word/-/highlight-word-1.41.2.tgz",
+      "sha256": "2e3251fedd4ea3fca0dd4a156c9aa5724cfcb63c9f81a51722f684f7125e07f4",
+      "bytes": 4609,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/highlight-word@1.41.2"
+    },
+    {
+      "name": "@zag-js/hover-card@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/hover-card/-/hover-card-1.41.2.tgz",
+      "sha256": "7174286fcccda0fea44a770a436e5555cdf5f43006b918f699971c02a1d2eb7c",
+      "bytes": 8564,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/hover-card@1.41.2"
+    },
+    {
+      "name": "@zag-js/i18n-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/i18n-utils/-/i18n-utils-1.41.2.tgz",
+      "sha256": "7c788c60a0119d289b657bfd4decd18ab31ed9731d1bc9dfaa6dd22f934298e6",
+      "bytes": 12338,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/i18n-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/image-cropper@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/image-cropper/-/image-cropper-1.41.2.tgz",
+      "sha256": "e132beb11415ef68c8b3af30394de633a7ce603c309bf46d140b47bee4a69503",
+      "bytes": 55517,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/image-cropper@1.41.2"
+    },
+    {
+      "name": "@zag-js/interact-outside@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/interact-outside/-/interact-outside-1.41.2.tgz",
+      "sha256": "34c280be6c12d5667f3ec1df8ae5c82350ce8a3522d78647e26a19457d29f08f",
+      "bytes": 5245,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/interact-outside@1.41.2"
+    },
+    {
+      "name": "@zag-js/json-tree-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/json-tree-utils/-/json-tree-utils-1.41.2.tgz",
+      "sha256": "05437bf6c09a1a0509fda24529b4d6f677c801b2a2e700b7e3058a09b6a824c2",
+      "bytes": 22188,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/json-tree-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/listbox@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/listbox/-/listbox-1.41.2.tgz",
+      "sha256": "bfb9d9e1424cabfca9707a81a3ffb5a71faf7c984cbae1da38775e97d52bb2c1",
+      "bytes": 17847,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/listbox@1.41.2"
+    },
+    {
+      "name": "@zag-js/live-region@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/live-region/-/live-region-1.41.2.tgz",
+      "sha256": "3dd1bc64b688831c585ae4a140e6b4805e510f924d9db548a7eb86b6876322da",
+      "bytes": 3034,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/live-region@1.41.2"
+    },
+    {
+      "name": "@zag-js/marquee@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/marquee/-/marquee-1.41.2.tgz",
+      "sha256": "434b83aced7fbd3757d0d15d439bfb0c3af8f54995cb40226f5bd4be268dbc9b",
+      "bytes": 14915,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/marquee@1.41.2"
+    },
+    {
+      "name": "@zag-js/menu@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/menu/-/menu-1.41.2.tgz",
+      "sha256": "be8064e36af95857ab3c704f2bb81f6fa375293b54c7866a54aa335796504daf",
+      "bytes": 27768,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/menu@1.41.2"
+    },
+    {
+      "name": "@zag-js/navigation-menu@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/navigation-menu/-/navigation-menu-1.41.2.tgz",
+      "sha256": "1b3206f69ff64db4fcb2e0d10010d7cdfe3b5adc1f8795e6c7c8bff73f702233",
+      "bytes": 28610,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/navigation-menu@1.41.2"
+    },
+    {
+      "name": "@zag-js/number-input@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/number-input/-/number-input-1.41.2.tgz",
+      "sha256": "367679c45efc9c9fbe58275ec7a8f81ca296e343612769be77d4e6e83e631e14",
+      "bytes": 20573,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/number-input@1.41.2"
+    },
+    {
+      "name": "@zag-js/pagination@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/pagination/-/pagination-1.41.2.tgz",
+      "sha256": "c95632049ee5f191774687c37a0544e99ea2f948fe2bba406467952816b95489",
+      "bytes": 9171,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/pagination@1.41.2"
+    },
+    {
+      "name": "@zag-js/password-input@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/password-input/-/password-input-1.41.2.tgz",
+      "sha256": "0f48fffe30b45920400f2ed1f521bf3ff3ddcd03d2b7327259c30a3186af759c",
+      "bytes": 7760,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/password-input@1.41.2"
+    },
+    {
+      "name": "@zag-js/pin-input@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/pin-input/-/pin-input-1.41.2.tgz",
+      "sha256": "962ead8b87878e9087013cb5425ed0dfd72ffd903cc2b8dbb4ad68531f3ac90f",
+      "bytes": 14738,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/pin-input@1.41.2"
+    },
+    {
+      "name": "@zag-js/popover@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/popover/-/popover-1.41.2.tgz",
+      "sha256": "7f89549baaeaf5774469038e0309e008204fdcb965352bd6239c222a82b214ce",
+      "bytes": 10911,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/popover@1.41.2"
+    },
+    {
+      "name": "@zag-js/popper@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/popper/-/popper-1.41.2.tgz",
+      "sha256": "561edab7d8ce670b2f795af3117bf23e163956d3047b075086fb1979360b4fff",
+      "bytes": 9785,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/popper@1.41.2"
+    },
+    {
+      "name": "@zag-js/presence@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/presence/-/presence-1.41.2.tgz",
+      "sha256": "92eb2ab4797cb07a456f3eccbc57b931ae62c20e7b840d80a9b7dcd0b2d62614",
+      "bytes": 5140,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/presence@1.41.2"
+    },
+    {
+      "name": "@zag-js/progress@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/progress/-/progress-1.41.2.tgz",
+      "sha256": "4898b74344b4ecd392c35ab7cfa1c721e89a6cf2a261489452876323058199ee",
+      "bytes": 7545,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/progress@1.41.2"
+    },
+    {
+      "name": "@zag-js/qr-code@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/qr-code/-/qr-code-1.41.2.tgz",
+      "sha256": "da7984b28dcc3c69531bab5fbc4eb26a0d9d7433d64724402d00fc022599f16c",
+      "bytes": 6369,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/qr-code@1.41.2"
+    },
+    {
+      "name": "@zag-js/radio-group@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/radio-group/-/radio-group-1.41.2.tgz",
+      "sha256": "1f00dff921fa097c72cedca76164e32d82c78b6260cf2c726413fbb59cd39c2a",
+      "bytes": 9730,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/radio-group@1.41.2"
+    },
+    {
+      "name": "@zag-js/rating-group@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/rating-group/-/rating-group-1.41.2.tgz",
+      "sha256": "48ca8a8326c44316ca5ba6955da1ecc2d636635e587080791034182bc028d1a4",
+      "bytes": 8817,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/rating-group@1.41.2"
+    },
+    {
+      "name": "@zag-js/rect-utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/rect-utils/-/rect-utils-1.41.2.tgz",
+      "sha256": "db81d96c18f8b2dbfd25cf55ed3a1a110f5acf5317ffd181edf84f0443c03c90",
+      "bytes": 20217,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/rect-utils@1.41.2"
+    },
+    {
+      "name": "@zag-js/remove-scroll@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/remove-scroll/-/remove-scroll-1.41.2.tgz",
+      "sha256": "c56e4b6bccdcaf4a2e73ba386babd4c2a4fabeee22039821d11c9fee4dbbec3f",
+      "bytes": 3081,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/remove-scroll@1.41.2"
+    },
+    {
+      "name": "@zag-js/scroll-area@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/scroll-area/-/scroll-area-1.41.2.tgz",
+      "sha256": "343d072a27195bf4121eaea5597c4841c362480a39563106fd2fd1cca3ea40e0",
+      "bytes": 29414,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/scroll-area@1.41.2"
+    },
+    {
+      "name": "@zag-js/scroll-snap@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/scroll-snap/-/scroll-snap-1.41.2.tgz",
+      "sha256": "e42440ea123d85e14ab816b4ab08b958b47497d5a90808107a9396155e97a39e",
+      "bytes": 4333,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/scroll-snap@1.41.2"
+    },
+    {
+      "name": "@zag-js/select@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/select/-/select-1.41.2.tgz",
+      "sha256": "a3b2a93fe0f6fe94a5739f6b98c4bb84e9a98a3f65ea5748b0f3f931f6db6fee",
+      "bytes": 21455,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/select@1.41.2"
+    },
+    {
+      "name": "@zag-js/signature-pad@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/signature-pad/-/signature-pad-1.41.2.tgz",
+      "sha256": "bbdede4afb52a59877c95151889b12f318a0dc4935a0319eacb2ccd77cb0cb4f",
+      "bytes": 8547,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/signature-pad@1.41.2"
+    },
+    {
+      "name": "@zag-js/slider@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/slider/-/slider-1.41.2.tgz",
+      "sha256": "73a85b17bc91ac85d18d4b76b484e44e796f89844cb11d48398d88512e59223d",
+      "bytes": 23280,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/slider@1.41.2"
+    },
+    {
+      "name": "@zag-js/solid@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/solid/-/solid-1.41.2.tgz",
+      "sha256": "20ddf8367c83647e9d1f0c81e95ee67bbdf19aa99ddf1f321a1c0ef8159ad1e4",
+      "bytes": 8110,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/solid@1.41.2"
+    },
+    {
+      "name": "@zag-js/splitter@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/splitter/-/splitter-1.41.2.tgz",
+      "sha256": "e511a453bdca9493e19197f0b5d212ccfa2ce978510295a64da682ac53df921a",
+      "bytes": 42172,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/splitter@1.41.2"
+    },
+    {
+      "name": "@zag-js/steps@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/steps/-/steps-1.41.2.tgz",
+      "sha256": "f73e0be986f4433d97d45eaa020ab5ef52b6514663e2bc0d0933613cfacc5439",
+      "bytes": 7900,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/steps@1.41.2"
+    },
+    {
+      "name": "@zag-js/store@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/store/-/store-1.41.2.tgz",
+      "sha256": "62bec1e480ceadb6c23443f4275a17ff5649853975d7ca91f6b6a55ad3e80e45",
+      "bytes": 6670,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/store@1.41.2"
+    },
+    {
+      "name": "@zag-js/switch@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/switch/-/switch-1.41.2.tgz",
+      "sha256": "c040491c6d5fa77472aeb8c7472a87024366c0a9d4a5a28da6d67e5ef5ff7991",
+      "bytes": 7441,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/switch@1.41.2"
+    },
+    {
+      "name": "@zag-js/tabs@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/tabs/-/tabs-1.41.2.tgz",
+      "sha256": "6fc1952406bfebc28f5664c83e1c34a544c76a144cbc6a965c73b69ea350055c",
+      "bytes": 11568,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/tabs@1.41.2"
+    },
+    {
+      "name": "@zag-js/tags-input@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/tags-input/-/tags-input-1.41.2.tgz",
+      "sha256": "a8dac6b2bd34e983517f21c60ede0dd371a2da0328fc0e8d6d0f4ede8a982d5e",
+      "bytes": 21360,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/tags-input@1.41.2"
+    },
+    {
+      "name": "@zag-js/timer@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/timer/-/timer-1.41.2.tgz",
+      "sha256": "8c49edb7b56fc52872159c949351cb1f43aceca4341fd171d01b8dae1cc51886",
+      "bytes": 8359,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/timer@1.41.2"
+    },
+    {
+      "name": "@zag-js/toast@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/toast/-/toast-1.41.2.tgz",
+      "sha256": "c376879eac1e567a48405b56337a3d538dfc7b6b100e5d75573c6b7ce69a69a0",
+      "bytes": 23386,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/toast@1.41.2"
+    },
+    {
+      "name": "@zag-js/toggle-group@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/toggle-group/-/toggle-group-1.41.2.tgz",
+      "sha256": "90b2b05f1d956b69f8f02f6bbb095551f1aae1baf02b7094000cf6d3db9f018a",
+      "bytes": 8122,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/toggle-group@1.41.2"
+    },
+    {
+      "name": "@zag-js/toggle@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/toggle/-/toggle-1.41.2.tgz",
+      "sha256": "e41450ea589a678b7f596d6a81aaa61b02c6ef1e88a5b5cfc06e4f8cad6ab44d",
+      "bytes": 5208,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/toggle@1.41.2"
+    },
+    {
+      "name": "@zag-js/tooltip@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/tooltip/-/tooltip-1.41.2.tgz",
+      "sha256": "fccb701345fe26bf0c0410280c24d80bfff9379c0a5663b9f87b1d80334d9e35",
+      "bytes": 13171,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/tooltip@1.41.2"
+    },
+    {
+      "name": "@zag-js/tour@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/tour/-/tour-1.41.2.tgz",
+      "sha256": "2627c677b0699eb2cee482cb8089e9a742fd39569c79e119761841357b5e82fe",
+      "bytes": 23768,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/tour@1.41.2"
+    },
+    {
+      "name": "@zag-js/tree-view@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/tree-view/-/tree-view-1.41.2.tgz",
+      "sha256": "e4b12b9527a48b2820937245bcacd16b2003263e0f8f258ac334d5171250fcd5",
+      "bytes": 24206,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/tree-view@1.41.2"
+    },
+    {
+      "name": "@zag-js/types@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/types/-/types-1.41.2.tgz",
+      "sha256": "d38257a0f6124c1b53b3ff6aa359498a14c172558e647b17c308a844cd19e00a",
+      "bytes": 25939,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/types@1.41.2"
+    },
+    {
+      "name": "@zag-js/utils@1.41.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/@zag-js/utils/-/utils-1.41.2.tgz",
+      "sha256": "fff54cf0c173da35ca3845c0b7f08bc2f3864679890271c2d5e6c01bcd739257",
+      "bytes": 15402,
+      "source": "https://github.com/chakra-ui/zag/tree/91f6bb54acd658dce0c63946da9310e945322aa0",
+      "evidence": "tag",
+      "tag": "@zag-js/utils@1.41.2"
+    },
+    {
+      "name": "argparse@2.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+      "sha256": "27903847fc8215e6fc5a33e81490f7baba66403f8aade33771b988cca097728c",
+      "bytes": 39740,
+      "source": "https://github.com/nodeca/argparse/tree/e373563876f1c049826c21bd1c9388f6a5737a3e",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "call-bind-apply-helpers@1.0.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz",
+      "sha256": "073e9ff9dbabedf5c128020a677381e9f92c90188d118830b30a7656a7c37d2c",
+      "bytes": 6067,
+      "source": "https://github.com/ljharb/call-bind-apply-helpers/tree/7068296a67b98424d5299606599d2f8117ded880",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "call-bound@1.0.4",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz",
+      "sha256": "32086f492fedf1b9b34811f2ee50ca2cca53da5c783f7cd5f939d3f1e86bbd32",
+      "bytes": 6382,
+      "source": "https://github.com/ljharb/call-bound/tree/75d922c1f92a3de1ff9ab94453f45b5f64b50041",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "chart.js@4.5.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/chart.js/-/chart.js-4.5.1.tgz",
+      "sha256": "f540d98468457ac7a0aabb32006dfb066297e096c5ea063a5d80aa973d1c337a",
+      "bytes": 1576314,
+      "source": "https://github.com/chartjs/Chart.js/tree/9c5cf9fac7ec04a71b516e2aff3f7d76876be369",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "clsx@2.1.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz",
+      "sha256": "6320104b491ca645120e8f99589ce663ff1fb337ba80066719a011bd95320303",
+      "bytes": 3936,
+      "source": "https://github.com/lukeed/clsx/tree/925494cf31bcd97d3337aacd34e659e80cae7fe2",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "copy-to-clipboard@3.3.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/copy-to-clipboard/-/copy-to-clipboard-3.3.3.tgz",
+      "sha256": "a2b2aa1141d9acbaa8732930994fb670949476197e5f07343e48f40ddf6cc4b0",
+      "bytes": 6407,
+      "source": "https://github.com/sudodoki/copy-to-clipboard/tree/ca33966a5e030c7d18bd3b193654eb2e59c86e04",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "countries-and-timezones@3.9.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/countries-and-timezones/-/countries-and-timezones-3.9.0.tgz",
+      "sha256": "63eed89bab607187c7e72dab64c09764dfb6349f0345a2dd270f3f6b51406d50",
+      "bytes": 109840,
+      "source": "https://github.com/manuelmhtr/countries-and-timezones/tree/792249a9e68de26d8800aa64b8fd3ccafce7b01f",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "csstype@3.2.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz",
+      "sha256": "f3501f8ee1c73f7568fecb22c11231162c0467e59262461da5579519307427a3",
+      "bytes": 138324,
+      "source": "https://github.com/frenic/csstype/tree/f2162b534ea539bb32cb26365aa2511ac391762d",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "date-fns@4.4.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz",
+      "sha256": "eb106d1e9276213d6144b221c103e4abb7d92186734f7505f5a3860427b41a06",
+      "bytes": 1594616,
+      "source": "https://github.com/date-fns/date-fns/tree/cd53d2538cfa318404eff7ade6449b49bf34562e",
+      "evidence": "tag",
+      "tag": "v4.4.0"
+    },
+    {
+      "name": "dunder-proto@1.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz",
+      "sha256": "ed1342228c82c10df9921c59d684df516a0cd6ed25b61e5f9d6330895326cfdb",
+      "bytes": 5049,
+      "source": "https://github.com/es-shims/dunder-proto/tree/c6f4b69ab80c495777870f6a5f6a22db16ecaecb",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "es-define-property@1.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz",
+      "sha256": "5986b8b13121340a8b0d5c7d8f0f961aa80ef3a74515ca9cb7a78d86ed0385f7",
+      "bytes": 4431,
+      "source": "https://github.com/ljharb/es-define-property/tree/50ef129225ae17336a774f0eefc4e6bc88c79b8e",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "es-errors@1.3.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz",
+      "sha256": "d14dd1c35b4bd3b8aca3219fd3627eb7f3eb49cf6b4c8a7ca58b91fd7a190993",
+      "bytes": 5338,
+      "source": "https://github.com/ljharb/es-errors/tree/5599cf0ebe75cc3685445f83ca80207a357fdb12",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "es-object-atoms@1.1.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz",
+      "sha256": "f295c5df6751c65b4b9492b03c88fab5e13419de28a51ecdf17e693b4a421af0",
+      "bytes": 4820,
+      "source": "https://github.com/ljharb/es-object-atoms/tree/9e62644a85743af8a51d3e276bc40c3cd4cafcd1",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "function-bind@1.1.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz",
+      "sha256": "704402651b02a1454f17d445fc7dd716efc282d059407126d58ef30a47e807aa",
+      "bytes": 9799,
+      "source": "https://github.com/Raynos/function-bind/tree/40197beb5f4cf89dd005f0b268256c1e4716ea81",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "get-intrinsic@1.3.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz",
+      "sha256": "662e27e54e00fe46fbb08f9f4aacb054e3695dbe72cc14b436613fbcfb780544",
+      "bytes": 13800,
+      "source": "https://github.com/ljharb/get-intrinsic/tree/9d747e0540e5e03421e7411b7946c23f4b010fd5",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "get-proto@1.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz",
+      "sha256": "eb2cc52afb1f1fd82c5fc2a58c2380f0f16fdcdb5631538f3c66887435d70681",
+      "bytes": 4474,
+      "source": "https://github.com/ljharb/get-proto/tree/1b92a72e80c026d391589a807272c50469d37c43",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "gopd@1.2.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz",
+      "sha256": "d536d0de4dd285dc1468fbb7f39334a47ee0eec9c27f9b626a6e71466c9fda82",
+      "bytes": 4584,
+      "source": "https://github.com/ljharb/gopd/tree/7f867f97d7c895a982a3b631287fd2c36d39c2ff",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "has-symbols@1.1.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz",
+      "sha256": "4460c7532f28b8df2ddc9a1ec17816d43c24d4b9591dc6c5936b82f7f86ae7c5",
+      "bytes": 8059,
+      "source": "https://github.com/inspect-js/has-symbols/tree/270f0a67b5f4cb12715e0a84e672aaee64d1b4f1",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "hasown@2.0.4",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz",
+      "sha256": "e9d2b03f95573600e1c13124ce618e3142ed2c538d164595bedcd4408b8a4e4c",
+      "bytes": 4608,
+      "source": "https://github.com/inspect-js/hasOwn/tree/97f3a857d30d06e4081626ea6e5e3c00023627ff",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "ipaddr.js@2.4.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.4.0.tgz",
+      "sha256": "c44e3cdd05be3747a867233e0c77d0cf950e51b60fc5e1aa72b4514a32073958",
+      "bytes": 15374,
+      "source": "https://github.com/whitequark/ipaddr.js/tree/61bd6dfd22a53c7d7c044aefe3acad4b0dd7f197",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "js-yaml@4.3.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.3.tgz",
+      "sha256": "a8204ded396592e771777d42bf8772892b99cb5c785bff889e7a430cf761fb3c",
+      "bytes": 229948,
+      "source": "https://github.com/nodeca/js-yaml/tree/ea935ddd194d273e74d9351b0dcde17f5b4bf8e4",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "math-intrinsics@1.1.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz",
+      "sha256": "b8c2c35575493dc086df88cfc468a9e2651b6617336480ab3f00fcf853f443a7",
+      "bytes": 6355,
+      "source": "https://github.com/es-shims/math-intrinsics/tree/84ffc824e044a91da1b847bde30c0286519eabf1",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "nanoid@5.1.16",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/nanoid/-/nanoid-5.1.16.tgz",
+      "sha256": "d3fd9cbdc9e6c8f9617a92e6b06a308c56a62c744f748e393d10203866c1b3f8",
+      "bytes": 4839,
+      "source": "https://github.com/ai/nanoid/tree/6ccc67bbaba71d3d77a21d9b636f4171a268ce49",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "object-inspect@1.13.4",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz",
+      "sha256": "8324967a3afd8a45b0401e3554aebc1843f493bec46a89a7ce8cf072e62e90bf",
+      "bytes": 28026,
+      "source": "https://github.com/inspect-js/object-inspect/tree/21bdaa07377a2d605ba78c774f4aa0381daf0425",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "perfect-freehand@1.2.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/perfect-freehand/-/perfect-freehand-1.2.3.tgz",
+      "sha256": "060048047071b6ffb2170c8b867ba995f365ec811dc32435574d3d5f7625981f",
+      "bytes": 31363,
+      "source": "https://github.com/steveruizok/perfect-freehand/tree/f56f097e0e211fffa1601b93883e4d9f9dccf122",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "proxy-compare@3.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/proxy-compare/-/proxy-compare-3.0.1.tgz",
+      "sha256": "63185c203ae2455051663caa18aa68a020d4469349e58d6b3dabdd2db0dee3e3",
+      "bytes": 10290,
+      "source": "https://github.com/dai-shi/proxy-compare/tree/8016638b1c7444515c22189b7c3d7b80e68304d7",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "proxy-memoize@3.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/proxy-memoize/-/proxy-memoize-3.0.1.tgz",
+      "sha256": "5067d8a4ce521fb8e637ff4b5a4ee55fc28122f99aa70ed6bbbf4f7196db1be9",
+      "bytes": 8699,
+      "source": "https://github.com/dai-shi/proxy-memoize/tree/1e2de8500d98a67b9a18e827344066ce3adba948",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "qs@6.17.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/qs/-/qs-6.17.2.tgz",
+      "sha256": "7afc507f045587df06d49857fbb06ad65433edbfaf4fd35f68301b517574d624",
+      "bytes": 118230,
+      "source": "https://github.com/ljharb/qs/tree/4250edaae73315825c221b700f372ec7f086855e",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "seroval-plugins@1.6.12",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/seroval-plugins/-/seroval-plugins-1.6.12.tgz",
+      "sha256": "4a3c5649e2cfae3884623db9c157429d7cdee4d1f35c755d48c650a8933fcaec",
+      "bytes": 10741,
+      "source": "https://github.com/lxsmnsyc/seroval/tree/5be9899845f229957146bfb0806e73e370ab5e18",
+      "evidence": "tag",
+      "tag": "seroval-plugins@1.6.12"
+    },
+    {
+      "name": "seroval@1.6.12",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/seroval/-/seroval-1.6.12.tgz",
+      "sha256": "70dee01aa3e6de44ada88fc05d59525e40770daf8f9507262ca0660297ffd6a8",
+      "bytes": 96572,
+      "source": "https://github.com/lxsmnsyc/seroval/tree/5be9899845f229957146bfb0806e73e370ab5e18",
+      "evidence": "tag",
+      "tag": "seroval@1.6.12"
+    },
+    {
+      "name": "side-channel-list@1.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz",
+      "sha256": "793c94ac215be772757045f8804406578b8cbc1bda7e1cde23011f9145af74f7",
+      "bytes": 6135,
+      "source": "https://github.com/ljharb/side-channel-list/tree/0d8f74e4b2ee518b682cbf859b3ec7b8a6ec48f0",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "side-channel-map@1.0.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz",
+      "sha256": "3b256b6421300bcc962d891b1588fd4b64e84e339b9c29f78c61b72f2a7116d6",
+      "bytes": 5280,
+      "source": "https://github.com/ljharb/side-channel-map/tree/c14f8ee78a05007b6604d88c6219fe4303e693a3",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "side-channel-weakmap@1.0.2",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz",
+      "sha256": "3b2a54f0c5e7ad898c8f0ffda2a6805fb2cc5d68f53addf0b4a9ec0db9d0d06e",
+      "bytes": 5442,
+      "source": "https://github.com/ljharb/side-channel-weakmap/tree/ca1790715cf6f3cb35a4acd4fd0731790f9814b3",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "side-channel@1.1.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz",
+      "sha256": "e6edbc8f203901612a3cd938f940ed520333923986d5427b95c87aa1882e7bd5",
+      "bytes": 8083,
+      "source": "https://github.com/ljharb/side-channel/tree/3d260956bc92a85f140352bd814dc5c9d31fc65a",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "solid-js@1.9.21",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/solid-js/-/solid-js-1.9.21.tgz",
+      "sha256": "a81e6007c2365eb16dfa8ffb79be54b7120c5071b44002a31175873fc443d9f8",
+      "bytes": 216680,
+      "source": "https://github.com/solidjs/solid/tree/cc3747eb0f99c9099159001c89cfe9399de9c596",
+      "evidence": "tag",
+      "tag": "solid-js@1.9.21"
+    },
+    {
+      "name": "solid-transition-group@0.3.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/solid-transition-group/-/solid-transition-group-0.3.0.tgz",
+      "sha256": "e435557d65cc28d85cd01d6fcd8d23f7f857043ff92647ad4bf3cfafe52d0d5d",
+      "bytes": 6597,
+      "source": "https://github.com/solidjs/solid-transition-group/tree/fdb911f017ddfad6bc6c3a7ab0cef0ec205971c7",
+      "evidence": "version-history"
+    },
+    {
+      "name": "toggle-selection@1.0.6",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/toggle-selection/-/toggle-selection-1.0.6.tgz",
+      "sha256": "c4537a15bc273c755ab6dcd8df8de87df05dccc7e11190c0c25d13e7b368172b",
+      "bytes": 1780,
+      "source": "https://github.com/sudodoki/toggle-selection/tree/466460c75ca40630d8de940490718247fce79a3e",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "tslib@2.8.1",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
+      "sha256": "66f635d5eeabae44807534976913a102cf615b9a045368359c9f79ae6ee2119e",
+      "bytes": 18477,
+      "source": "https://github.com/Microsoft/tslib/tree/d72d6f70b36286bc3f94a3dda1e64dcb568b1370",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "uqr@0.1.3",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/uqr/-/uqr-0.1.3.tgz",
+      "sha256": "5636ef70bfb9f2685d885a4c0fbfe53fec9d6e8346361bd3f149146f1a9ec1af",
+      "bytes": 20726,
+      "source": "https://github.com/unjs/uqr/tree/23ac4e3c7a172da8f5f9e619ba6fa07394d9fd52",
+      "evidence": "tag",
+      "tag": "v0.1.3"
+    },
+    {
+      "name": "valibot@1.6.0",
+      "type": "npm",
+      "url": "https://registry.npmjs.org/valibot/-/valibot-1.6.0.tgz",
+      "sha256": "711b096a8b1bdb28cdde10a40e3121b8ceb1bbd5193c483810806ae7c888a89c",
+      "bytes": 193008,
+      "source": "https://github.com/open-circle/valibot/tree/8bf78616c34fb9d2fa15eae497f4877f1af8335b",
+      "evidence": "npm-gitHead"
+    },
+    {
+      "name": "Go 1.27.5",
+      "type": "runtime",
+      "url": "https://go.dev/dl/go1.27.5.src.tar.gz",
+      "sha256": "72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779",
+      "bytes": 35216288
+    }
+  ]
+}

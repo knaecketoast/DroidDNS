@@ -1,0 +1,52 @@
+DroidDNS 0.4.12-dev
+Copyright © 2026 DroidDNS contributors
+AdGuard Home v1.0.2 · © 2018–2026 AdGuard Home
+
+Deutsch
+
+DroidDNS ist ein unabhängiges, nichtkommerzielles Gemeinschaftsprojekt.
+Wir bieten DroidDNS kostenlos an. Alle können mitarbeiten und eigene
+Versionen entwickeln.
+
+DroidDNS enthält eine am 20. Dezember 2026 für Android angepasste Fassung
+von AdGuard Home. Die Änderungen betreffen Port 53, den Serverstart,
+die Anmeldung, die Netzwerkgrenzen, die Sprache und die Darstellung
+der Weboberfläche.
+
+Du darfst DroidDNS unter den Bedingungen der GNU General Public License,
+Version 3, nutzen, ändern und weitergeben. Das gilt auch für kommerzielle
+Nutzung und entgeltliche Weitergabe durch Dritte. Es besteht keine
+Gewährleistung, soweit gesetzlich zulässig. Die Lizenzen und Urheberrechte
+der einzelnen Bestandteile bleiben bestehen.
+
+English
+
+DroidDNS is an independent, non-commercial community project. We offer
+DroidDNS free of charge. Everyone is welcome to contribute and create forks.
+
+DroidDNS includes a version of AdGuard Home modified for Android on
+20 December 2026. Changes include port 53 handling, server startup,
+authentication, network access, and the language and appearance
+of the web interface.
+
+You may use, modify and redistribute DroidDNS under the terms of the GNU
+General Public License, version 3. This includes commercial use and
+redistribution for a fee by third parties. There is no warranty to the
+extent permitted by applicable law. Individual components retain their
+respective licenses and copyright notices.
+
+Lizenztexte und Quellenhinweise / License texts and source information
+
+GNU GPL v3                         LICENSE
+Overview and modifications        THIRD_PARTY_NOTICES.md
+Apache License 2.0                 licenses/Apache-2.0.txt
+Android                            licenses/android/NOTICES.txt
+Native code                        licenses/native/NOTICES.txt
+Engine and web interface           engine/THIRD_PARTY.txt
+Additional notices and data        licenses/engine/ADDITIONAL-NOTICES.txt
+Mozilla Public License 2.0         licenses/engine/MPL-2.0.txt
+Rubik                              engine/rubik/LICENSE
+toggle-selection                   engine/toggle-selection/LICENSE
+
+Verweise auf Build-Dateien beziehen sich auf das Quellpaket.
+Links to build files refer to the source package.

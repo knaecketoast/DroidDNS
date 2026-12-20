@@ -1,0 +1,6 @@
+<resources>
+    <string name="lan_admin_title">Manage AdGuard Home over HTTPS on your network</string>
+    <string name="lan_admin_scope">When enabled, all devices on this subnet can reach the sign-in page on port 8443 until you stop the service. Only use this on a trusted network.</string>
+    <string name="lan_admin_unconfirmed">The HTTPS connection has not been verified yet. Use local administration for now.</string>
+    <string name="lan_admin_verify">The certificate is self-signed. Compare its SHA-256 fingerprint in your browser with the one shown here. Only enter your password if they match exactly.</string>
+</resources>

@@ -1,0 +1,1826 @@
+{
+  "binaries": [
+    {
+      "abi": "arm64-v8a",
+      "sha256": "e6855ba77d44f44e881bc86135967035a4d4be6a15f133bdb71499f8344571e1",
+      "bindSha256": "f9fd6aa42e9817469e1bc0ad7cb706eccbc30785ca542fda49fee0d6addcae6b"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "sha256": "296ef89a48e036f61f12323c47cc8e2d39cb9731bde23b3a30df7d2daf439b5b",
+      "bindSha256": "2cc56a815076f797a566ee4c6f79a19bfd0558d97cd9623d6d42d03621a62ae7"
+    },
+    {
+      "abi": "x86_64",
+      "sha256": "be17462b1d293fe720e71431a4cc17bb33a1b9246751a96ec615c0ee5f5b9397",
+      "bindSha256": "678b113a1ce65caea29b8d89d3f7946caba4efc60d6ae39d1abaed9b0ea542f0"
+    }
+  ],
+  "androidIntegration": {
+    "upstreamDnsproxyZipSHA256": "9f3a80e40a5fc34ab50f855741258c93deca3120595580f8f93f334ef0d31f1e",
+    "sources": [
+      {
+        "name": "engine/port53/target.go",
+        "sha256LF": "e0a8a37c14d32e81d0e907713635bf9a70086e061cd64a107acdf0daf42fb4d6"
+      },
+      {
+        "name": "engine/port53/proxy_android.go",
+        "sha256LF": "58702ea596c1865372fb76ab6c9ef2ac41442d3caa7c3eeaa91846ad2044654f"
+      },
+      {
+        "name": "engine/port53/bind_android.go",
+        "sha256LF": "1875859548cecf983d3131ba89beacdc97666a3bcc96b4362cbf30effc6d6abc"
+      },
+      {
+        "name": "engine/port53/session.go",
+        "sha256LF": "34c52f3ff21350593cd7304d7c2b96a3b210231890775414d6543503c9a4d824"
+      },
+      {
+        "name": "engine/language/language.go",
+        "sha256LF": "03f9b9e7b577d39e867c18bcffbf7b53846d1d6cf56458af79da4a4b10d30741"
+      },
+      {
+        "name": "engine/language/open_linux.go",
+        "sha256LF": "4b6d431610b7bf3f4a896a2c344e8b8681010cff0009e0fccad0d8d4e5766bb5"
+      },
+      {
+        "name": "engine/language/build-web.mjs",
+        "sha256LF": "7d46c3968dd15cea8cca1da44511ba1e1ed7decdb83dfe55da6b87ef8821f7a2"
+      },
+      {
+        "name": "engine/language/web-loader.cjs",
+        "sha256LF": "039691d3f082e04b0c6288474f1421811847bcf3b83e371cc064eb93fd4e2513"
+      },
+      {
+        "name": "scripts/Build-Engine.ps1",
+        "sha256LF": "45f74e89f81fa5842d7074e455b3049ac06bb656c9de32b16d0bfa96a75f378f"
+      },
+      {
+        "name": "root-helper/bind53.c",
+        "sha256LF": "134f9bc14284394f0cbd2e473527bc951ccfdc581669265a123183304e5fac18"
+      },
+      {
+        "name": "scripts/Build-BindHelper.ps1",
+        "sha256LF": "ed94ef83ec4a7a7e3eeeee83b3a2e7551779976f5dd0336719925d630e0074b7"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "github.com/AdguardTeam/AdGuardHome",
+      "version": "v1.0.2",
+      "revision": "f22b1d1a1418189d6d2b07742f25df6fc3c4b32b",
+      "license": "GPL-3.0",
+      "patches": [
+        {
+          "name": "adguardhome-v1.0.2.patch",
+          "sha256": "ab203e50e105c8ab70969c00a391bc927a34d30237a778091d10db3a9d46a977"
+        },
+        {
+          "name": "adguardhome-v1.0.2-dependencies.patch",
+          "sha256": "b54a61569e53c65a5a4d8dabdae7efc3d6f7a130b646eb3b7043c668e53c880e"
+        },
+        {
+          "name": "adguardhome-v1.0.2-lan.patch",
+          "sha256": "99a093586387d246425949e12715f8eb69fd7eddeed70abe7028830a869c0466"
+        }
+      ],
+      "notices": [
+        "3743f7a4ab5132f7dbeb88e68097657ab8374e74b46b6402efbe80ccfb1b6488"
+      ]
+    },
+    {
+      "name": "go",
+      "version": "1.27.5",
+      "license": "BSD-3-Clause",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "name": "Rubik",
+      "version": "2.101",
+      "license": "OFL-1.1",
+      "licenseSource": "https://github.com/google/fonts/blob/096e136d61e4e0cf9aff11d38eb2cc73c07381b1/ofl/rubik/OFL.txt",
+      "notices": [
+        "f8a66d85f263683cd071838e5b5bffd26bbb0d10602e73a39c29c58fe330caf7"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/AdguardTeam/dnscrypt",
+      "version": "v0.0.3",
+      "integrity": "h1:o2Zg+/CRCPS2lPobMzYs59aE3RNdMKfOBk34bPbbUbg=",
+      "notices": [
+        "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/AdguardTeam/dnsproxy",
+      "version": "v0.87.0",
+      "integrity": "h1:/bM3EnzKvkomSe3DA79yAVreD7VTGHByJsniyVXSF2A=",
+      "notices": [
+        "5c39a4a620f0cf49cabf7aaabebef630774f7004b216bc6f20360bdb2708a8d6"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/AdguardTeam/golibs",
+      "version": "v0.35.22",
+      "integrity": "h1:edAfdoDjGHE2WHbHg3Xcg0xRp2/JXjo5rpCSdFWALuM=",
+      "notices": [
+        "79d0fc44716007dddc375601bca8879ad45bc1165bf9342b7a16572b4f41abe8"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/AdguardTeam/urlfilter",
+      "version": "v0.23.4",
+      "integrity": "h1:3cwt5xj7lpK2t3sWtr9WI8mmsKP+RtpkdnEy7lrn8cg=",
+      "notices": [
+        "3743f7a4ab5132f7dbeb88e68097657ab8374e74b46b6402efbe80ccfb1b6488"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/NYTimes/gziphandler",
+      "version": "v1.1.1",
+      "integrity": "h1:ZUDjpQae29j0ryrS0u/B8HZfJBtBQHjqw2rQ2cqUQ3I=",
+      "notices": [
+        "68efcd9216d518923b110ac6a1fbd6704cd113a7a93a03d8c8a90bd3f3ad2b2c"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/ameshkov/dnsstamps",
+      "version": "v1.0.3",
+      "integrity": "h1:Srzik+J9mivH1alRACTbys2xOxs0lRH9qnTA7Y1OYVo=",
+      "notices": [
+        "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/beefsack/go-rate",
+      "version": "v0.0.0-20220214233405-116f4ca011a0",
+      "integrity": "h1:0b2vaepXIfMsG++IsjHiI2p4bxALD1Y2nQKGMR5zDQM=",
+      "notices": [
+        "761c75e37d9d882497884a4ec38b8bc48686d8c24ec44da2f6333b20cb5ecfd4"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/bluele/gcache",
+      "version": "v0.0.2",
+      "integrity": "h1:WcbfdXICg7G/DGBh1PFfcirkWOQV+v077yF1pSy3DGw=",
+      "notices": [
+        "2537979efaae05b2d10d4ddf08f064f6cc8d8127b05257f881764180db981870"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/c2h5oh/datasize",
+      "version": "v0.0.0-20231215233829-aa82cc1e6500",
+      "integrity": "h1:6lhrsTEnloDPXyeZBvSYvQf8u86jbKehZPVDDlkgDl4=",
+      "notices": [
+        "ce7d918f6fa5c7b9d57810461810fed25dc17c95f83f786c4d5460463c71c41f"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/digineo/go-ipset/v2",
+      "version": "v2.2.1",
+      "integrity": "h1:k6skY+0fMqeUjjeWO/m5OuWPSZUAn7AucHMnQ1MX77g=",
+      "notices": [
+        "2d71a7907fe5952f484f514728b9f40dcd7bf40cda93ceccf8a24bf5a1c22222"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/fsnotify/fsnotify",
+      "version": "v1.10.1",
+      "integrity": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=",
+      "notices": [
+        "076e4adf22f8e461ac25b8d0952cea9ad63af2aad8441300af4955c771470ca8"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/go-ping/ping",
+      "version": "v1.2.0",
+      "integrity": "h1:vsJ8slZBZAXNCK4dPcI2PEE9eM9n9RbXbGouVQ/Y4yQ=",
+      "notices": [
+        "1fc18b1e17e3946adf68a4aeb2c38bfd6770ac9b23b0a392314bc3b0fc72a8d1"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/google/go-cmp",
+      "version": "v0.7.0",
+      "integrity": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=",
+      "notices": [
+        "f1286018d7d5a6d9779cff5fc511957e59bb6662893933c73fd650e148e90222"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/google/gopacket",
+      "version": "v1.1.19",
+      "integrity": "h1:ves8RnFZPGiFnTS0uPQStjwru6uO6h+nlr9j6fL7kF8=",
+      "notices": [
+        "09ae2b251a331cd96516de7b5d093552591b94e1dbeab9ba1933527e1755e9bb"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/google/renameio/v2",
+      "version": "v2.0.2",
+      "integrity": "h1:qKZs+tfn+arruZZhQ7TKC/ergJunuJicWS6gLDt/dGw=",
+      "notices": [
+        "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/google/uuid",
+      "version": "v1.6.0",
+      "integrity": "h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=",
+      "notices": [
+        "321fb0f91d22066280c16c283b4a52e20e0e356ebc78409b321aff26d7cd33d1"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/gopacket/gopacket",
+      "version": "v1.8.0",
+      "integrity": "h1:1kiBo8+AXwzvqRBpJ01HvU6GQsb0oPK10tLJpuutEiw=",
+      "notices": [
+        "09ae2b251a331cd96516de7b5d093552591b94e1dbeab9ba1933527e1755e9bb"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/insomniacslk/dhcp",
+      "version": "v0.0.0-20261014062924-c6bb46ad3f3a",
+      "integrity": "h1:07pMKu9gWaSFnDe817VcMl14qJfWCz1vm3uB+7YmyPE=",
+      "notices": [
+        "5553b78ad446ca799defa389560ac4f35f06636dc78e041eb28ea2c41ae33a7e"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/kardianos/service",
+      "version": "v1.2.4",
+      "integrity": "h1:XNlGtZOYNx2u91urOdg/Kfmc+gfmuIo1Dd3rEi2OgBk=",
+      "notices": [
+        "64850f09a213e50147d4fe63761d36a2cb7ff89830107eaae4c5d28d0e4f9bf0"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/mdlayher/ethernet",
+      "version": "v0.0.0-20220221185849-529eae5b6118",
+      "integrity": "h1:2oDp6OOhLxQ9JBoUuysVz9UZ9uI6oLUbvAZu0x8o+vE=",
+      "notices": [
+        "14d8cf12d018e457b5ee473cbccfec6bca4cac1f86a9241d9e91e3091687158a"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/mdlayher/netlink",
+      "version": "v1.11.2",
+      "integrity": "h1:HKh2jqe+omdSWcQ88nrT7INE61B0NXfiSPFdgL4YbNI=",
+      "notices": [
+        "b1d59a7e3e99611d794fc8de40de6dea9662e90a9e9c514d816c9bf725b7743d"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/mdlayher/packet",
+      "version": "v1.2.0",
+      "integrity": "h1:SX7/oY0+nkKo7p4Sv30+TIc3YuWgvDEf0eucTXRyPqk=",
+      "notices": [
+        "865217e6030f5c76d7e41dd20d9a4f558331914d2ce8670baaf6f4f768d06299"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/mdlayher/socket",
+      "version": "v0.8.0",
+      "integrity": "h1:1lIVvHAs3sT623kPkPDa+I0nLVusskwnpWzp6ZUcNyc=",
+      "notices": [
+        "41e5a8b386296f2e54c74f1a6dd7032f2ab6bf2a267f088bbd12ef6d7f8e5505"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/miekg/dns",
+      "version": "v1.1.73",
+      "integrity": "h1:uhT8nJxmTrPJYClxVxTCX+CVn6qnzSiybRk72Z6DgrE=",
+      "notices": [
+        "146ac4c42fa83eee27b41d1eeb7d3c2b6bef638b81b13b4fce871349ac6b6808"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/patrickmn/go-cache",
+      "version": "v2.1.0+incompatible",
+      "integrity": "h1:HRMgzkcYKYpi3C8ajMPV8OFXaaRUnok+kx1WdO15EQc=",
+      "notices": [
+        "37cd256b2ac3eab8ceb0d7ea25f3e791cf7af3e4e0eaccb2cf67366904372d1b"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/pierrec/lz4/v4",
+      "version": "v4.1.33",
+      "integrity": "h1:GjG1TJ1V4IzKP8L96muuuDNpTwd7D+l2ccXrjAbe014=",
+      "notices": [
+        "1e0a2fcecf563ad774acc35e7511dbefe6bbfc83605c3af94d3945da9fcacffe"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/pkg/errors",
+      "version": "v0.9.1",
+      "integrity": "h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=",
+      "notices": [
+        "c68524917d51c4123530c3ea44f5ec758f3f4970ccf9be237cf421acff9be96f"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/quic-go/qpack",
+      "version": "v0.6.0",
+      "integrity": "h1:g7W+BMYynC1LbYLSqRt8PBg5Tgwxn214ZZR34VIOjz8=",
+      "notices": [
+        "bfabadaee20f16ccc01b7283f2ef9b70912b0e7b2e6b4e1f793d20bc2cd2e0cd"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/quic-go/quic-go",
+      "version": "v0.65.0",
+      "integrity": "h1:BJQSjdTvLPLmWtaCupUphRbgxgpZhdO/GMpr9Eoe3B4=",
+      "notices": [
+        "c814ce0cbc906b56e7cda75a5e2322eeec890462a1c3c2f415daca12b12d0be7"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/robfig/cron/v3",
+      "version": "v3.0.1",
+      "integrity": "h1:WdRxkvbJztn8LMz/QEvLN5sBU+xKpSqwwUO1Pjr4qDs=",
+      "notices": [
+        "f784720fc6aaf6d854aa013ff8ef45c436eb0894a85e9ebff549d5c1441f7d60"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/stretchr/testify",
+      "version": "v1.12.1",
+      "integrity": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+      "notices": [
+        "236e316e07c85275b6f67e8280e347ea0f3620f2498b3d8eaf3229d26512586a"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/ti-mo/netfilter",
+      "version": "v0.5.3",
+      "integrity": "h1:ikzduvnaUMwre5bhbNwWOd6bjqLMVb33vv0XXbK0xGQ=",
+      "notices": [
+        "799d74096c5ab4058561d31c0fa854fef68b83d4aefdaefa23f71196882a3968"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/u-root/uio",
+      "version": "v0.0.0-20240224005618-d2acac8f3701",
+      "integrity": "h1:pyC9PaHYZFgEKFdlp3G8RaCKgVpHZnecvArXvPXcFkM=",
+      "notices": [
+        "8a5fedfbeb2c80c91d0be267172533d717cdcf0fc697d30932063caade6cfaa0"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "go.etcd.io/bbolt",
+      "version": "v1.5.0",
+      "integrity": "h1:S7GAl7Fxv12yohbwFfIbQCGDWbQbtDGPET4P/bD4lxU=",
+      "notices": [
+        "ff1dc88f0d5c4b800b8051f6cec800842a1c79fafefa58077367d6ec894a0b9a"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "integrity": "h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=",
+      "notices": [
+        "ad456c7bd0029fd09d22666d45c74136ae590c2ff88bb4fed8596eca838d8c81",
+        "2f98f631d8368007c773bd80bf13f9351669e90146d34a24609920052d2fed5f"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "go.yaml.in/yaml/v4",
+      "version": "v4.0.0",
+      "integrity": "h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=",
+      "notices": [
+        "36b23aba612ea4ce2cfee31ab95003373bc01917dc14af7115a1c431990b33bc",
+        "4ab3e8fb0f5eafa64bfa1548ce9af3a1cd94b85a9ad8a21bb15335d352efafc6"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/crypto",
+      "version": "v0.60.0",
+      "integrity": "h1:ZZMKc4TJTB73XU6H3cfAlI5bOWTnn47DUwAop52Vv/I=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/exp",
+      "version": "v0.0.0-20261119141654-b15d094f3610",
+      "integrity": "h1:bT3evuloD7Y8n1TA3NUVVL51/Y4GsLNTHmqiQkViumw=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/net",
+      "version": "v0.64.0",
+      "integrity": "h1:53ifrhEzp+ONK30skBCpjs0ucZyn/eIpWUhqQQjrFNM=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "integrity": "h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/sys",
+      "version": "v0.50.0",
+      "integrity": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "golang.org/x/text",
+      "version": "v0.44.0",
+      "integrity": "h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=",
+      "notices": [
+        "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287",
+        "2728f4d067c60d35428020435045d9a8340391082b792d9529fa52bfa4f40993"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "gonum.org/v1/gonum",
+      "version": "v0.17.0",
+      "integrity": "h1:VbpOemQlsSMrYmn7T2OUvQ4dqxQXU+ouZFQsZOx50z4=",
+      "notices": [
+        "b44d9e394ba3efc15de4e5a8ebd843bd8d6325f6ffbb0a4ff6db7181aa15dda3"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "gopkg.in/natefinch/lumberjack.v2",
+      "version": "v2.2.1",
+      "integrity": "h1:bBRl1b0OH9s/DuPhuXpNl+VtCaJXFZ5/uEFST95x9zc=",
+      "notices": [
+        "3ef0cda801e92a6a444c7f1aa31792a6e80f12ba271b68e2d7907fc40c5e6452"
+      ]
+    },
+    {
+      "ecosystem": "go",
+      "name": "howett.net/plist",
+      "version": "v1.0.1",
+      "integrity": "h1:37GdZ8tP09Q35o9ych3ehygcsL+HqKSwzctveSlarvM=",
+      "notices": [
+        "d589ec7bf60f9adfa879e90ac6ae5e76194cab7b0f5c935953c5018f1ab1404f"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@adguard/translate",
+      "version": "1.0.2",
+      "integrity": "sha512-TeQV4ngse/fcpFDCrtU5VqjZfQsdytSuGT8wF4biIM6c6v6W/tkUdrTDhNItq126hAZe65V8QgipTAp8qHdeZw==",
+      "license": "MIT",
+      "notices": [
+        "2b0b5e40560c67b2ff823eb1add2328cf02c40d3030231f2e5fa0d2d07ecdd9b"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@ark-ui/solid",
+      "version": "5.37.1",
+      "integrity": "sha512-0/X+mcQyFbbfICmd4LMUR/bR45f1WOmlXFzYCBNU8AQLidCu8Sd6UFdjSOuXwjgenkYRYHOqxXW2vvzNQxg7XQ==",
+      "license": "MIT",
+      "notices": [
+        "79b785fa354653d999c03d40631ceaaa9725a569658f7bb91d9bcd17727a82ff"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@floating-ui/core",
+      "version": "1.7.5",
+      "integrity": "sha512-1Ih4WTWyw0+lKyFMcBHGbb5U5FtuHJuujoyyr5zTaWS5EYMeT6Jb2AuDeftsCsEuchO+mM2ij5+q9crhydzLhQ==",
+      "license": "MIT",
+      "notices": [
+        "6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@floating-ui/dom",
+      "version": "1.7.6",
+      "integrity": "sha512-9gZSAI5XM36880PPMm//9dfiEngYoC6Am2izES1FF406YFsjvyBMmeJ2g4SAju3xWwtuynNRFL2s9hgxpLI5SQ==",
+      "license": "MIT",
+      "notices": [
+        "6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@floating-ui/utils",
+      "version": "0.2.11",
+      "integrity": "sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==",
+      "license": "MIT",
+      "notices": [
+        "6c1117dc530c1ffcffb309e6bd53f333c2620453285327bde5ce91516eee1011"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@internationalized/date",
+      "version": "3.12.2",
+      "integrity": "sha512-FY1Y+H64NDs+HAF6omlnWxm3mEpfgaCSWtL5l551ZZfImA+kGjPFgrnJrGjH6lfmLL0g8Z/mBu1R3kufeCp6Jw==",
+      "license": "Apache-2.0",
+      "notices": [
+        "d65afe250336f799c2e02470a2d054e143b411b5acd9534a80b529f2b7820479"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@internationalized/number",
+      "version": "3.6.6",
+      "integrity": "sha512-iFgmQaXHE0vytNfpLZWOC2mEJCBRzcUxt53Xf/yCXG93lRvqas237i3r7X4RKMwO3txiyZD4mQjKAByFv6UGSQ==",
+      "license": "Apache-2.0",
+      "notices": [
+        "d65afe250336f799c2e02470a2d054e143b411b5acd9534a80b529f2b7820479"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@kurkle/color",
+      "version": "0.3.4",
+      "integrity": "sha512-M5UknZPHRu3DEDWoipU6sE8PdkZ6Z/S+v4dD+Ke8IaNlpdSQah50lz1KtcFBa2vsdOnwbbnxJwVM4wty6udA5w==",
+      "license": "MIT",
+      "notices": [
+        "5c0d10d97a1ef013b539fdc469101161bda35e558ba1b4092e21a94cac61a3d8"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@modular-forms/solid",
+      "version": "0.25.1",
+      "integrity": "sha512-issNZ3xl4tj+1K7KT4dNTQaRq5SmVUXgUPeGTMjtrAzCeTnwM/u6vUxSuTY2bcMw4GzTxreFXLx1xMMhrFkt0A==",
+      "license": "MIT",
+      "notices": [
+        "355f48e9bf6e813a4a55a536ad30fc8ef34c3473a521429f599e16bbe7dadff9"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@solid-primitives/keyed",
+      "version": "1.5.3",
+      "integrity": "sha512-zNadtyYBhJSOjXtogkGHmRxjGdz9KHc8sGGVAGlUABkE8BED2tbIZoxkwSqzOwde8OcUEH0bb5DLZUWIMvyBSA==",
+      "license": "MIT",
+      "notices": [
+        "c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@solid-primitives/refs",
+      "version": "1.1.3",
+      "integrity": "sha512-aam02fjNKpBteewF/UliPSQCVJsIIGOLEWQOh+ll6R/QePzBOOBMcC4G+5jTaO75JuUS1d/14Q1YXT3X0Ow6iA==",
+      "license": "MIT",
+      "notices": [
+        "c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@solid-primitives/transition-group",
+      "version": "1.1.2",
+      "integrity": "sha512-gnHS0OmcdjeoHN9n7Khu8KNrOlRc8a2weETDt2YT6o1zeW/XtUC6Db3Q9pkMU/9cCKdEmN4b0a/41MKAHRhzWA==",
+      "license": "MIT",
+      "notices": [
+        "c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@solid-primitives/utils",
+      "version": "6.4.0",
+      "integrity": "sha512-AeGTBg8Wtkh/0s+evyLtP8piQoS4wyqqQaAFs2HJcFMMjYAtUgo+ZPduRXLjPlqKVc2ejeR544oeqpbn8Egn8A==",
+      "license": "MIT",
+      "notices": [
+        "c6d67da3ac65d0575d116165e1df5f391859e8d6a86e65cb8b1f890719ed47f9"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@solidjs/router",
+      "version": "0.15.4",
+      "integrity": "sha512-WOpgg9a9T638cR+5FGbFi/IV4l2FpmBs1GpIMSPa0Ce9vyJN7Wts+X2PqMf9IYn0zUj2MlSJtm1gp7/HI/n5TQ==",
+      "license": "MIT",
+      "notices": [
+        "5f679427d1c408cdb5b7d02474f161d14d6a04bfa015b3a04a637f8662679811"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@swc/helpers",
+      "version": "0.5.23",
+      "integrity": "sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==",
+      "license": "Apache-2.0",
+      "notices": [
+        "565427e6ed70fd16ebfe8c3a99d64cc00242c3af2b2dbf5883ee9e245557268c"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/accordion",
+      "version": "1.41.2",
+      "integrity": "sha512-7G//V7svGGT8k5avw7bbQvbRC0Q/9QtX51b4iyAB1alR9E5mFd6Ch8q4njwcXClMQ7xePS3jUfVnzVGiRInEiQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/anatomy",
+      "version": "1.41.2",
+      "integrity": "sha512-Fm9hqdrvaCzCsdcf19G8WZxYtHElKltkGHdhqMEt4XU+ULTr1DK7KbOtDDv9J27CuzqSLALUz5QfRjPftoKHwg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/angle-slider",
+      "version": "1.41.2",
+      "integrity": "sha512-+7bZHAZx0MEbjTMr2tD+meFJ0EJwFfUEcTqmdLzFGr/ySAMCWlcadDBz+ZmrSn03aKLps8FxliVLzsFJNgUqIQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/aria-hidden",
+      "version": "1.41.2",
+      "integrity": "sha512-qEcYmwlQr3qjA0T/IZ5a/o7fRUxfQ14tXjAFhR3GXCtxBKaqS+wnq/LN09Xw4bin3QWTINU+Z0oXFs9spWtNwA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/async-list",
+      "version": "1.41.2",
+      "integrity": "sha512-NZZEIGFdeDp2uHjsLVegLAGJOYGwI9HPJI1V2c/P1TQmfmrfWyWELAvnnW4kWYVUKYD9TxKQkm6LvqpHrQzgfQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/auto-resize",
+      "version": "1.41.2",
+      "integrity": "sha512-CYq+JQ1TTkEiK7OcNcMTS0f4wFvtmManvUltije5o50gDQ7vFYA81oQh4A9pAB1keUi9Zv06CNefFARaTcne5w==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/avatar",
+      "version": "1.41.2",
+      "integrity": "sha512-+4K0tRtIQysMGuERh5JRmn46uq7gJ6IjJd5DKj74VBtVVY8T6HGk0D0DZxmOIgADHP1qSvowLDoOX8kUyBHarQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/carousel",
+      "version": "1.41.2",
+      "integrity": "sha512-H6sDxyWIzkvtHN4M/BYvFy7pi8j+kLEtfPZvgNl2+gRnfAHVK9/XqpoUsjw1DAo5Fh25pPuaTnh52Kml9OK0iA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/cascade-select",
+      "version": "1.41.2",
+      "integrity": "sha512-dBByZmIAJU/B+YIAzczng05lCJXEwEm4df6GmUZtioKHZdeN+WEKUP4qzFDFZdytXympGfJCIBvtgf87gACYVQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/checkbox",
+      "version": "1.41.2",
+      "integrity": "sha512-aQ5dZWHUHRIw4cbLtzrR+dc8M0N6wSiiCml/zbU3ciHOTBXSrs2rKnp/L99xhi97Lj2uCEhpIZ704Ou/MjGuCg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/clipboard",
+      "version": "1.41.2",
+      "integrity": "sha512-FM+PNGEeY+YpF1dVr9d8kg3DQM66LRnkR4Mva1oprqnrCXTYWj+k7uig893ubSG2xw1GO5b/WJd27kSmNoKnmw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/collapsible",
+      "version": "1.41.2",
+      "integrity": "sha512-uMIp4rqd3iI6VFPMAOcbu9dh9WV4l85nNPYQiBtMKRHgbkfaZdfzF+E+NX3KquIeHW6JiBFUiIyCU0Sf2Cscdw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/collection",
+      "version": "1.41.2",
+      "integrity": "sha512-ZZWuvfPZI8ccWd4aLpuU47k1jSc9eO+F3FM3iBJuvgegCH6g3+HDEwGN6wdePHnYfv7zyIKCGKr816zXcIWQbw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/color-picker",
+      "version": "1.41.2",
+      "integrity": "sha512-UynyJ/bTBeSlq6ziHr9GVrFycDjVxfLFIb8Aivu/XvihrAAvkhXUxwy+1ax+hj7peGlTY590xoQAvQixV+McBA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/color-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-Lsi5c2ztGZqud0oeDtAn3xFhgrYMaeaz1zi4p+mr0zXOuQNuZzfsrJ0stQ45s8L/xT8UJtGhYyEVy1+xjE4ARA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/combobox",
+      "version": "1.41.2",
+      "integrity": "sha512-V9jQteyQHs8ZNQx/FcA98P1NVZas/yjiW1V7s4L+h8MnRS3AK97+FAHAT83KCiZ34/vkpLF6ZEHI2zkcQpNXcg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/core",
+      "version": "1.41.2",
+      "integrity": "sha512-xXTN3zKwOtMI4+5dG2cG+T1B4WR3X9alXiYaPJKaGd4N2eYRj9JEPte3Hv9gtFm+RM0b9VIwksHEg25rqE4apw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/date-input",
+      "version": "1.41.2",
+      "integrity": "sha512-J8PdpEpM9TBxZBEE8/Nxi39LNJOZY7lilTbgcDABR5uiviZUk5++5GSdUTspcjFUIXx5SvqmdCk2RF7hsUEHVQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/date-picker",
+      "version": "1.41.2",
+      "integrity": "sha512-j9LaznCV4QCfrq/y/mNAN9XgIRFFg+414TxGT4TK8mfWouIaFvxEoKdGP0l/LL4DFv1NRDaRdSBBcw3eXtMVnA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/date-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-jdcWLa5fYLTsvGWJkx4v/9Hzqf6UHdvJDeP6NxHpwoEmzYy7+AghYKBNSnRrJIBCQJgl1vM9OkpMvYrLNHr9jw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/dialog",
+      "version": "1.41.2",
+      "integrity": "sha512-t1N72snpFGiKj7cg2PivPdsy+X1YdgXPv7bzovpqjMLy0kN+gYTPoV1Iy/hQA+g021dz9XGgXzkDuU45sJqsFA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/dismissable",
+      "version": "1.41.2",
+      "integrity": "sha512-hO/tFhRZ7S+LOOljGOQJIubbc3MXg41+iWR1yUXKl76cAenbxaCit1LZmUCwQPvRN0GndK6bDQo5ETjHZz/k7A==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/dom-query",
+      "version": "1.41.2",
+      "integrity": "sha512-+eBk1nlJA312mNmY/GSThLRwcCRqMIL+A1pLsWvTlQLQjmH1/UxoAuv6l2yvRCT33XmC8FBlBIKnXhOCpDvIZA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/drawer",
+      "version": "1.41.2",
+      "integrity": "sha512-aJql6L0cfHd1wXbemfLcNnjqTA/CbwVgQdWEVn5Qci6zhy4UJXPQeBBfxfgPgEOAbW60gL/gaaXG3d9Vx6+6oA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/editable",
+      "version": "1.41.2",
+      "integrity": "sha512-loTM1lrHBBqYfR8SJZrYayVdWHMpXCLVir+aDTQ8/d4bb/Gfl/L8CJNs3BRj3yt9zvLoWTLO+4LOY3hLyQSR2w==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/file-upload",
+      "version": "1.41.2",
+      "integrity": "sha512-WFwIaKvHpCUjyYMvp42VoydT1WIP5DhDlpmG/nrF4i0ro7pLGb1A4dvyBrAfGcozCB88yR1y1iZKPDY1I9/uUw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/file-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-Ih+8ULbId0M+CFR4IsqG5y/0VLCk2l+1rgPH+21L40dlSB6z6qKSP2tG7W69Cj2/3vryZsn67ibn26iCPG/vOw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/floating-panel",
+      "version": "1.41.2",
+      "integrity": "sha512-nJP3oZ4YrJh+7H5YdwNccSzPGXFqjQN1ujZ/xGDhegjz4XtL48QMFnAasxlRI8VGjse9Tj8VXlQZxXPrASGzlA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/focus-trap",
+      "version": "1.41.2",
+      "integrity": "sha512-3QTtGUjFU2OLbyrDlyoYWvKZecCmtn/+bsfsHW159jJHiEGHVYK6CY8AI1ePsMk9gVay48bXh008j+lVli7gAw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/focus-visible",
+      "version": "1.41.2",
+      "integrity": "sha512-oRjwtgafUdGVwLJUN6mKsnBQbez/CHYAPkPg1FxOnr5GFpEpr8oMTOZJ3wdPM2U1ynS9QnUUu/sXc3KQv/jX0Q==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/highlight-word",
+      "version": "1.41.2",
+      "integrity": "sha512-95zcZKqNrL7JlqAckfzHa+LRbnfoz1lj6skUhq/uHSnni1vH6+8fNWT8ruo9G7vpGopbyRmmcie5p41SbAwQjQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/hover-card",
+      "version": "1.41.2",
+      "integrity": "sha512-Xn9RVzgTkKaVzyJTDdBJiXmCleNi1/hmW8z73tC0vOiQvSSvPejg/JkzqTOLFODvQHK3NOw54QHZvmjYp9Mubw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/i18n-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-f1xqaEY79awBxgUyjFso0UEpIoEHZq+zRvB0nUVFHJRW7Ds/QhaFHKSRnf2QBTlP/ObvCT225R+piNAAc17Aaw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/image-cropper",
+      "version": "1.41.2",
+      "integrity": "sha512-750aT4U+J/TJw/Z1QVoLU9JG0luCtf9CyvShtJFIxeS+i25aUoBI9pOKgSFABsOutIqNJTPq4gYpqtuxFjSxRw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/interact-outside",
+      "version": "1.41.2",
+      "integrity": "sha512-dM4Fn9iyqQeqkCMRYZP+bAgWEPKRVQRqMmcPsN0OXBhhFKC31Em15LTIZXaOtVKAjH+iwx+UvSYFRiWwEjkOEA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/json-tree-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-gNaOzsbCwmTd2HM3/u0xQdWX5UDBfl8tCXFavzbamkFH0iYQOXJb7cqUXBVuI4KScIbHPCKwrzZjqA5Sg9qzAQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/listbox",
+      "version": "1.41.2",
+      "integrity": "sha512-iDGrZleP3ui2Q6Jgmr9RYlbd7njdJHs8Qb3IJrSIZBIeYyYmFvVUfAFjk0g/z/amjTx6uYxRASWSPy/RETd4ug==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/live-region",
+      "version": "1.41.2",
+      "integrity": "sha512-7ubIW5AQt1wx9S/gFN+rU4TyvuFWJrL/DhnDWPNlH5g3luDVHSNeYGeeqf4d4tkcibtpYZa0pg9CbXxRxrfwVA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/marquee",
+      "version": "1.41.2",
+      "integrity": "sha512-cT77aMhrtAK3oe2O6+X3TLtQs8wupdPUtZgHMWVxCcQOwagrk7RUBEQwU3Cx7cTswpBdTKSuDYgUggfgCs96wg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/menu",
+      "version": "1.41.2",
+      "integrity": "sha512-wwix8hcAUSi0scpWXCiDppfdZV01Za8nN0gqLt9GdhCiVSlr0rs9pK1ROgPKJTyc43UZfyFPqtTWVHvEHMM70w==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/navigation-menu",
+      "version": "1.41.2",
+      "integrity": "sha512-aROB9CHzskZpnoFuGFkp7dbkZdsXvp2nxQgsgld02I1sDqiwcQd+YMdB0/6Ik0oz6X8I70RKdUuQM9WQFQfDnA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/number-input",
+      "version": "1.41.2",
+      "integrity": "sha512-QoQWCiVHO+ciUbq8uL8Kxhtk4o3UpwzYpJkfsOfitzsZoYpPc7V/A6+n5yABV2SOwpqBODwNASZdxiEa60kfow==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/pagination",
+      "version": "1.41.2",
+      "integrity": "sha512-vZTxz4DrIDfedMcTjDeEkOc1iXD9wkP8eKuEcDieHOodnjSnNNwtmoFw5DCWv+yEa/TByIamXBZ8ZxHY144JgA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/password-input",
+      "version": "1.41.2",
+      "integrity": "sha512-OWKFl0S12Qnlf4R4WbMCJ/YU0kGfezm5tP0UiyubMO/Fixv6H0twDFaJSPg2F6POv5uomCcGubc1H7gO+fIhsQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/pin-input",
+      "version": "1.41.2",
+      "integrity": "sha512-Wrn3YDbmWL3qvUIzN4QyLO7PzEhunX7z8DwBpmrK04p7HxR9pniTLVIPk27xk2MzyAPYcl4mwd9/Mc88tBxHsg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/popover",
+      "version": "1.41.2",
+      "integrity": "sha512-h/LlVMIERM+NWzYV0ZHURlJuaqkT8XxwyEV96XfVzjknDRFNoPSl5IttVYtoaPoUqC0p/Y4oTSiee4mUZKOLHw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/popper",
+      "version": "1.41.2",
+      "integrity": "sha512-Iz4D5YAIiIPn4IHGjhX3QatR/RyGaDt43lBSZv0RYcPQYtFg9sUuek3wizjW9qXgdvItevvNMqRdpl7f3es09g==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/presence",
+      "version": "1.41.2",
+      "integrity": "sha512-OhOLPAf/DYPmgoEntrlrf3LOrkwA+Y0J3K03NXHXPnkRB7h8jyIbHqzHS0jRTb1pvsO2P/yowRyoYtptY2Zmog==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/progress",
+      "version": "1.41.2",
+      "integrity": "sha512-SnzrqN+Z568NoO4rrgjrIc/S4EXMEne5CDgWwt2kQ8yq9VysdH8TtHAjyciFRIio7cdgEZNHKw9jSccpMWgRwA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/qr-code",
+      "version": "1.41.2",
+      "integrity": "sha512-+JLswCNnzf58aQTaX0SMUA9wRC8Hb/a/ZveJIXTz6853Siemay2HqOqB2WQIeF33HNldUFD/a4+4Q8ugg93ubA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/radio-group",
+      "version": "1.41.2",
+      "integrity": "sha512-EZjos61jKHZlNw8ez80vG2T9gUwpooxcVpYOKS2hyhuEXn3wEoefS5v1WFbmpoA/8TUpUQnYxisAeNuQfEQCuQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/rating-group",
+      "version": "1.41.2",
+      "integrity": "sha512-SbJP4HiK5XRy/oC3xRowjZOCThq1n/QA2Z/XAkvKLJArVQCYjrH3MoWwWvMVNfNC5+ZJluborR2AGF7tlVLzxA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/rect-utils",
+      "version": "1.41.2",
+      "integrity": "sha512-GWBTamaMLMG1p7Fe6V0dsXeTEmk+tqG3ciovzmjxURCJ3Yq2EkAMRhS0v5DG0oo+PyrPEIzEWukGBQkh/XRgYQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/remove-scroll",
+      "version": "1.41.2",
+      "integrity": "sha512-ieIrOgPKlCikAGEBIboQJoU7oxrL5BEY670tDOu7Eg7rNOdAwGXLEKPX2A/q+lREhOiVYjx0D3//vHTvdte80Q==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/scroll-area",
+      "version": "1.41.2",
+      "integrity": "sha512-hJFAwfIFuS7XmNsS3nB5rPm9OWXfB4d98sID7fjurcaZtDH5LqFriqfXhceNvs7rz7K4f/u8rufXrb6tcvATIA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/scroll-snap",
+      "version": "1.41.2",
+      "integrity": "sha512-+70Al6LSASyEZtFyyffUJlDbE88KgYJDud05z8oZTqyEOLlTqnlSNkXq/P3siO7r3sNykg9H+TmAKn+/dVSKuw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/select",
+      "version": "1.41.2",
+      "integrity": "sha512-3wGaKABILexoNBJ1bJiHqLLTctR/VMZaNA4cyKiqZeBEWtAkdMhgyY2xKobrP6KtUTqAeUFNVSTu4yCDrAQnUw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/signature-pad",
+      "version": "1.41.2",
+      "integrity": "sha512-iNrOxY4gtqhsZdXYvlhF7s+LiOvwV7/kBpNnq8tJ1oYhgTs8wvKtJHrP86/CR05irEXQTaLfmeAJZuBEys9iRA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/slider",
+      "version": "1.41.2",
+      "integrity": "sha512-mKK2BwoDbIGxAdkdKkPZJA1SHtEQt3lS9hJ6WghefYU2vyd0BXoIKvcDV3xJOzly5LXYhH5cJITn6JtGK8353A==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/solid",
+      "version": "1.41.2",
+      "integrity": "sha512-EyHtNpnDcVveJIRiK9WXjGWBYBRozJUXMYmdm24mnuCgPaKgvkOEY42lEYqbgF+YgUJ8BjE67Mhby0EjcM1HEg==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/splitter",
+      "version": "1.41.2",
+      "integrity": "sha512-Ubp4hkmzvVysU31jCINYbBXVqruu7rEPGqugWMzeXC5Hwda648aHpbg4Jix/wRtaGLjsyh6KOVEwAmoJU9NwhQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/steps",
+      "version": "1.41.2",
+      "integrity": "sha512-m0t2r8+FWwa2b2aU5JiNrHVdYHyNZYHK0G3Tq9lCOSQoDeoJIkyta+sIVehLVSY+0Ba9kOlkRUmYLbsnfXaW+Q==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/store",
+      "version": "1.41.2",
+      "integrity": "sha512-dVZF7E1ezXzynrKhMH3rfSr2rBbCfvTjvXbXz7//1PNULuq58UU5dG93V+9l834npCZxI2+PrpY45wZLJPTsIA==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/switch",
+      "version": "1.41.2",
+      "integrity": "sha512-qHbQK95UUHN0tj+bf9LLphLcMo/uTg2Pvs0c1Gs03Zh4g3NtHf0uYIhMZKYlCH0hNVlKrmdzLKWgeoDxv9gySw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/tabs",
+      "version": "1.41.2",
+      "integrity": "sha512-7YVj2mCcxRbn1wMXP9anaTOVf+J0fa5uaPScr8e4+e2xc+/1WKzqN6V8IDeKS5wV/xzi1r3Ny307sX7Xz4ZJVQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/tags-input",
+      "version": "1.41.2",
+      "integrity": "sha512-aIPEndSO+9LHxyoXLUr0Uttxw2cYMyDuii5w50wn/N7lFJD49U3Sj+6XaB/oJSbDAwn10WrsRDtb7Gs2kmU+Qw==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/timer",
+      "version": "1.41.2",
+      "integrity": "sha512-PRYLWaip0+1FeVGEMNk5wMGAAIYgBIWwulZ4U5I+2Ayjohzp2NUAfwJ3sqoYvRrfjNYUNAPdU4eGu1zetC+oVQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/toast",
+      "version": "1.41.2",
+      "integrity": "sha512-+F3PsAo6EIz4rh73IOMCb/+FOUp7e3VjUY2q5sdU4IbfOzJBIbVSJxn0PQmHkuxkzWdCom0Lv0qSPFg/UTplnQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/toggle",
+      "version": "1.41.2",
+      "integrity": "sha512-EFB9pb3pEtwXt7RSivVLWXV64dKUF8gsn75tt8TbYBgfy+zW85MsRLu8U48TXZN5teQWAKKNujr9bxQsW/CWvQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/toggle-group",
+      "version": "1.41.2",
+      "integrity": "sha512-C6wn3A89h24hTs0BN9ryEuKatfR493u7QqxS06TeK9oI/KZBvm5Rwm8FPHSUJvsUTkAkow4PsXC0Ra19duzEdQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/tooltip",
+      "version": "1.41.2",
+      "integrity": "sha512-68okWJCFXfW8r0h97kEcU2yKPkq6e0S6QkiYh09ifMXoYjrQw/shPol8PgrS1poqKJigUWtsKm+bw73abhMn3w==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/tour",
+      "version": "1.41.2",
+      "integrity": "sha512-Q7UsvuHYYBo1Cs4b4OS0e/D8lxd2GpSRII93s5BQPi5HTcBjaWhVysAykmCFbat6Z56z0NBmFHNdhZ8oVPls1A==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/tree-view",
+      "version": "1.41.2",
+      "integrity": "sha512-QNi0VpV+RyzF4NP72+kSleUpauF9SMAzOAe59nxvs8jAUHqV5diDCInnbQos4+cyFDXFzGq3lElot26A1yI+7Q==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/types",
+      "version": "1.41.2",
+      "integrity": "sha512-L6CNvK06lIVpy0X8eG3kbDIx8Uuv+3KHElxXYSzRXSJ7/OLCv1sTRgEvnxNtdIWOrksGgxF4JtT7PXtoClGqNQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@zag-js/utils",
+      "version": "1.41.2",
+      "integrity": "sha512-Yj8FSrR7vGA6ahUhjrThfHAF+PM2Y1Yv2lkXkqZZd60mPBhixcot1+SHOfEMV63JimQcWrmQ8QbeYYMmF+ZpLQ==",
+      "license": "MIT",
+      "notices": [
+        "43f337219e14b10e4a21673907440ee635b04c5fbdf760bcc52df7362ee04456"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "argparse",
+      "version": "2.0.1",
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "license": "Python-2.0",
+      "notices": [
+        "8cb1adb54549bbffc30325e4a0a245978750efb5f150d684b700e1f92e0ebfcc"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "integrity": "sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "call-bound",
+      "version": "1.0.4",
+      "integrity": "sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "chart.js",
+      "version": "4.5.1",
+      "integrity": "sha512-GIjfiT9dbmHRiYi6Nl2yFCq7kkwdkp1W/lp2J99rX0yo9tgJGn3lKQATztIjb5tVtevcBtIdICNWqlq5+E8/Pw==",
+      "license": "MIT",
+      "notices": [
+        "a118d9aa1d34217030b1cdc0951bb7eb150092b55fbdf7687f92374071485e57"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "clsx",
+      "version": "2.1.1",
+      "integrity": "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==",
+      "license": "MIT",
+      "notices": [
+        "3d5b63706380c8c746b862cba2ff5eb9fefd7fc81fbfac2964006c3f319573d2"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "copy-to-clipboard",
+      "version": "3.3.3",
+      "integrity": "sha512-2KV8NhB5JqC3ky0r9PMCAZKbUHSwtEo4CwCs0KXgruG43gX5PMqDEBbVU4OUzw2MuAWUfsuFmWvEKG5QRfSnJA==",
+      "license": "MIT",
+      "notices": [
+        "5149051aed807f78acfbf9a43ac66368374a8fa1f9dfc092b73de5a67d42673a"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "countries-and-timezones",
+      "version": "3.9.0",
+      "integrity": "sha512-3upkVtUfZgdp5xOQI/Deg1ye73ae6bygJMO4UvtUi6wLjwcj7cBqx2PzSZ1VL8i5iveBbjhsQp2Judx7kPKivA==",
+      "license": "MIT",
+      "notices": [
+        "454eb4425cf4382d5d0f9057cde81e429b3f95082b8a54d1192ae3c1a31af2d3"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "csstype",
+      "version": "3.2.3",
+      "integrity": "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==",
+      "license": "MIT",
+      "notices": [
+        "6a972b33787e14304b4cfca68387f8644d11788a5d551731196b8e64dd9f0431"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "date-fns",
+      "version": "4.4.0",
+      "integrity": "sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==",
+      "license": "MIT",
+      "notices": [
+        "e09ccac2a81189df86a236db919e824b0e68dbb7082016a6b0cef4255c5f9908"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dunder-proto",
+      "version": "1.0.1",
+      "integrity": "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==",
+      "license": "MIT",
+      "notices": [
+        "42fbee6b9cc2d44bbb5d831882e4fff369b9f77e1d459aa027b04d673eeaf927"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "integrity": "sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "integrity": "sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "es-object-atoms",
+      "version": "1.1.2",
+      "integrity": "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==",
+      "license": "MIT",
+      "notices": [
+        "741668cc22140f4a3837acf3feb70734fb4f2b04403455c5c31acc3882aa92d0"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "get-intrinsic",
+      "version": "1.3.0",
+      "integrity": "sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==",
+      "license": "MIT",
+      "notices": [
+        "006a2e42087fe23821b76fdea304cc8ec0ea8f8851256fe12d3b7f8f766e4003"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "get-proto",
+      "version": "1.0.1",
+      "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==",
+      "license": "MIT",
+      "notices": [
+        "c09860913a77771e9c16b6a50ea8483880b6b9561be8226e052b80fbcf738102"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "gopd",
+      "version": "1.2.0",
+      "integrity": "sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==",
+      "license": "MIT",
+      "notices": [
+        "3f7cd27a6e506293b5ee0b0ed266d54a9407690293651369a8c1f211eaaac11f"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "has-symbols",
+      "version": "1.1.0",
+      "integrity": "sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==",
+      "license": "MIT",
+      "notices": [
+        "fdb3f0dc5ffa977dbc1724c0a54911666b5f1c50d9aceec9756d271cf4320abe"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hasown",
+      "version": "2.0.4",
+      "integrity": "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==",
+      "license": "MIT",
+      "notices": [
+        "928a86b1d2984fd8ca1e148ef9c3b80ec4ee5e452aa58b0fda60a8f46f8c7dc6"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ipaddr.js",
+      "version": "2.4.0",
+      "integrity": "sha512-9VGk3HGanVE6JoZXHiCpnGy5X0jYDnN4EA4lntFPj+1vIWlFhIylq2CrrCOJH9EAhc5CYhq18F2Av2tgoAPsYQ==",
+      "license": "MIT",
+      "notices": [
+        "ad66ea5b7919ff9ec5a234a131e09ca4ac761bacb9d2c840f2d2c5d1691ee5e1"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-yaml",
+      "version": "4.3.3",
+      "integrity": "sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==",
+      "license": "MIT",
+      "notices": [
+        "bd470a9114ffb0c125553667203e65dce3ed50a339a3f5c43de24e225c040b7a"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "math-intrinsics",
+      "version": "1.1.0",
+      "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==",
+      "license": "MIT",
+      "notices": [
+        "42fbee6b9cc2d44bbb5d831882e4fff369b9f77e1d459aa027b04d673eeaf927"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoid",
+      "version": "5.1.16",
+      "integrity": "sha512-kVrnsrJqMR8+oLJnGEmSWw9BivK5mt7H3FZatVRjrc5wGqFYuBxX1yG7+A7Gi5AefkX6t/oCkizcQgpu0cY1dQ==",
+      "license": "MIT",
+      "notices": [
+        "9dbc0bfac235665cd12801d7e08d9cdc6964abbf01d5c9e6483086fcde7cc81a"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "object-inspect",
+      "version": "1.13.4",
+      "integrity": "sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew==",
+      "license": "MIT",
+      "notices": [
+        "dd58f6060d93276dff4ee03dfb9204e5bc859b58b530c401b7ade2282411969d"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "perfect-freehand",
+      "version": "1.2.3",
+      "integrity": "sha512-bHZSfqDHGNlPpgH2yxXgPHlQSPpEbo+qg7li0M78J9vNAi2yjwLeA4x79BEQhX44lEWpCLSFCeRZwpw0niiXPA==",
+      "license": "MIT",
+      "notices": [
+        "203d0f7677652d86ad1681faae0731c86509d132f546e3174161208080e0b3f5"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "proxy-compare",
+      "version": "3.0.1",
+      "integrity": "sha512-V9plBAt3qjMlS1+nC8771KNf6oJ12gExvaxnNzN/9yVRLdTv/lc+oJlnSzrdYDAvBfTStPCoiaCOTmTs0adv7Q==",
+      "license": "MIT",
+      "notices": [
+        "f57c69ece298dfec6ee6b28b4cabec8c4a78d93112190c969370afc56053e780"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "proxy-memoize",
+      "version": "3.0.1",
+      "integrity": "sha512-VDdG/VYtOgdGkWJx7y0o7p+zArSf2383Isci8C+BP3YXgMYDoPd3cCBjw0JdWb6YBb9sFiOPbAADDVTPJnh+9g==",
+      "license": "MIT",
+      "notices": [
+        "f57c69ece298dfec6ee6b28b4cabec8c4a78d93112190c969370afc56053e780"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "qs",
+      "version": "6.17.2",
+      "integrity": "sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==",
+      "license": "BSD-3-Clause",
+      "notices": [
+        "14d069c68fe75baa060fc5991d6e9e6ef4821a4f2092bd0861afa3be34dc379b"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "seroval",
+      "version": "1.6.12",
+      "integrity": "sha512-CqbIVfk/7GL3ITwZI55lcPbpQbjHZ2DD5cUj4iH7E9YsCfHNJV1mx7yNp86Z84w5IpmkZZS/2s5vPOWmVWSdQg==",
+      "license": "MIT",
+      "notices": [
+        "2bd8a2c61751fc47dcd214f864b6fcdbcb518995fbf497c81a06c3bfe8d1d9d4"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "seroval-plugins",
+      "version": "1.6.12",
+      "integrity": "sha512-+reiwp/lYxiyctSrdvX7OQ1YLrcbWYgBiZrhSFL+V43b0/DGRLNVSDyZINbQe+tWplPOI2fw2dPrdv6hcc09kQ==",
+      "license": "MIT",
+      "notices": [
+        "2bd8a2c61751fc47dcd214f864b6fcdbcb518995fbf497c81a06c3bfe8d1d9d4"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "side-channel",
+      "version": "1.1.1",
+      "integrity": "sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==",
+      "license": "MIT",
+      "notices": [
+        "7ae85337f5499c2338a73aa7fea5fd4f9b6787bf6d2d2cc93d8100d1a1b53525"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "side-channel-list",
+      "version": "1.0.1",
+      "integrity": "sha512-mjn/0bi/oUURjc5Xl7IaWi/OJJJumuoJFQJfDDyO46+hBWsfaVM65TBHq2eoZBhzl9EchxOijpkbRC8SVBQU0w==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "side-channel-map",
+      "version": "1.0.1",
+      "integrity": "sha512-VCjCNfgMsby3tTdo02nbjtM/ewra6jPHmpThenkTYh8pG9ucZ/1P8So4u4FGBek/BjpOVsDCMoLA/iuBKIFXRA==",
+      "license": "MIT",
+      "notices": [
+        "3df72862fb6dc141ca353b587ef1000832784160195073506daf8a56417144c7"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "side-channel-weakmap",
+      "version": "1.0.2",
+      "integrity": "sha512-WPS/HvHQTYnHisLo9McqBHOJk2FkHO/tlpvldyrnem4aeQp4hai3gythswg6p01oSoTl58rcpiFAjF2br2Ak2A==",
+      "license": "MIT",
+      "notices": [
+        "7ae85337f5499c2338a73aa7fea5fd4f9b6787bf6d2d2cc93d8100d1a1b53525"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "solid-js",
+      "version": "1.9.21",
+      "integrity": "sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ==",
+      "license": "MIT",
+      "notices": [
+        "48ef7328a3c5607f41e91cad943ceb8b2e9fc5db2e03997c0dc25651064b839d"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "solid-transition-group",
+      "version": "0.3.0",
+      "integrity": "sha512-gzFbtxkEnA8Hgi7UzmEjPPRl4rodoKLs+AGIXA7kJgjOr4j4qFRw39npu+WpdNSDV7aDKr+K0LFcoT9Kbm5PBA==",
+      "license": "MIT",
+      "notices": [
+        "2ab4097df1142953e0914ff01a73811f8832c2bf25d55a13948616e66f5e100d"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "toggle-selection",
+      "version": "1.0.6",
+      "integrity": "sha512-BiZS+C1OS8g/q2RRbJmy59xpyghNBqrr6k5L/uKBGRsTfxmu3ffiRnd8mlGPUVayg8pvfi5urfnu8TU7DVOkLQ==",
+      "license": "MIT",
+      "licenseSource": "https://github.com/sudodoki/toggle-selection/blob/538dc4e9de40b8aee41f1e9066a4c5de3f4adc0a/LICENSE",
+      "notices": [
+        "5149051aed807f78acfbf9a43ac66368374a8fa1f9dfc092b73de5a67d42673a"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tslib",
+      "version": "2.8.1",
+      "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==",
+      "license": "0BSD",
+      "notices": [
+        "0e8d2550baea17eb3072c4f919b36fbf9852bb49dba948549872e713863c0834"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "uqr",
+      "version": "0.1.3",
+      "integrity": "sha512-0rjE8iEJe4YmT9TOhwsZtqCMRLc5DXZUI2UEYUUg63ikBkqqE5EYWaI0etFe/5KUcmcYwLih2RND1kq+hrUJXA==",
+      "license": "MIT",
+      "notices": [
+        "1d786ea25d67f612b02dd2bb05039a8b74c0162b51eb91929808ea538aeac503"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "valibot",
+      "version": "1.6.0",
+      "integrity": "sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==",
+      "license": "MIT",
+      "notices": [
+        "e2f74372dc02603e12f705cd91472d97e701dfe180c91abc1833ce4e7c3a0e5b"
+      ]
+    }
+  ],
+  "unmatched": []
+}

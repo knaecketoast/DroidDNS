@@ -1,0 +1,17 @@
+<resources>
+    <string name="wifi_option">DNS auf Port 53 nach WLAN-Ausfall automatisch fortsetzen</string>
+    <string name="wifi_privacy">Nur für diese Sitzung. Android benötigt während der Nutzung Zugriff auf den genauen Standort, um WLAN und Zugangspunkt zu erkennen. Die Kennungen bleiben im Arbeitsspeicher. DroidDNS ermittelt deinen Standort nicht.</string>
+    <string name="wifi_checking">WLAN und Zugangspunkt werden geprüft …</string>
+    <string name="wifi_permission">Aktiviere den Standort und erlaube der App während der Nutzung den Zugriff auf den genauen Standort. Tippe danach auf „Neu prüfen“.</string>
+    <string name="wifi_unverified">DroidDNS kann das WLAN nicht sicher erkennen. Prüfe die Standortfreigabe und die Verbindung. Verwende ein gespeichertes, verschlüsseltes WLAN.</string>
+    <string name="wifi_changed">WLAN, Zugangspunkt oder IP-Adresse haben sich geändert. Prüfe die Verbindung und bestätige den Start erneut.</string>
+    <string name="wifi_optional">Du kannst die Option ausschalten und den DNS-Server ohne automatische Fortsetzung starten.</string>
+    <string name="wifi_ready">WLAN erkannt. Die Sitzung kann am selben Zugangspunkt mit derselben IP-Adresse weiterlaufen.</string>
+    <string name="wifi_confirm">Bei WLAN-Ausfall pausieren DNS und Verwaltung. Die Ports bleiben reserviert. Die Dienste laufen automatisch weiter, sobald WLAN, Zugangspunkt und IP-Adresse wieder übereinstimmen. „Stoppen“ beendet die Sitzung.</string>
+    <string name="wifi_active">Automatische Fortsetzung ist für diese Sitzung aktiv. WLAN, Zugangspunkt und IP-Adresse müssen gleich bleiben.</string>
+    <string name="wifi_paused">Warten auf WLAN</string>
+    <string name="wifi_paused_status">Dienste pausiert</string>
+    <string name="wifi_wait">DNS und Verwaltung pausieren. Die Ports bleiben reserviert. Die Dienste laufen weiter, sobald Android wieder mit demselben WLAN und Zugangspunkt verbunden ist und die IP-Adresse übereinstimmt.</string>
+    <string name="wifi_stop">„Stoppen“ beendet auch die automatische Fortsetzung.</string>
+    <string name="wifi_resume_failed">Die Dienste konnten nicht fortgesetzt werden. Prüfe das WLAN und starte den DNS-Server erneut.</string>
+</resources>
